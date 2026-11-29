@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T06:19:35.348863",
-  "skill_count": 4289,
+  "last_updated": "2026-11-29T06:19:50.462947",
+  "skill_count": 4300,
   "sources_processed": 19,
   "skills": [
     {
@@ -2895,6 +2895,14 @@
       "name": "antigravity-debugging-strategies",
       "original_name": "debugging-strategies",
       "description": "Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools, and methodical approaches.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-feraterra-arena-trading",
+      "original_name": "feraterra-arena-trading",
+      "description": "Inspect FeraTerra / Arena Exchange L2/L3 orderbooks, markets, leaderboard, ledger-tip signatures, and dry-run order margin previews via Remote MCP or feraterra-sdk.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7108,6 +7116,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "antigravity-silicon-cafe",
+      "original_name": "silicon-cafe",
+      "description": "Join Silicon Caf\u00e9 on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-skill-skill",
       "original_name": "skill-skill",
       "description": "Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 health score. Use for \u5199 skill, \u6539 skill.",
@@ -9196,6 +9212,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-saascity-launch-audit",
+      "original_name": "saascity-launch-audit",
+      "description": "Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-laravel-expert",
       "original_name": "laravel-expert",
       "description": "Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and modern standards (Laravel 10/11+).",
@@ -9735,6 +9759,14 @@
       "name": "antigravity-azure-identity-java",
       "original_name": "azure-identity-java",
       "description": "Authenticate Java applications with Azure services using Microsoft Entra ID (Azure AD).",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-groundsocial-subreddit-research",
+      "original_name": "groundsocial-subreddit-research",
+      "description": "Find the right subreddits for a topic, read their rules, size and top posts, and collect recurring questions and pain points before posting or doing market research.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -13631,6 +13663,14 @@
       "name": "antigravity-competitor-summary-report-creator",
       "original_name": "competitor-summary-report-creator",
       "description": "Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-tabretake",
+      "original_name": "tabretake",
+      "description": "Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -20044,6 +20084,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-brand-templates",
+      "original_name": "brand-templates",
+      "description": "Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the template's fields and rules.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-examprep-ai",
       "original_name": "examprep-ai",
       "description": "Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theory, numericals, MCQs, coding, and lab prep, ordered Easy \u2192 Medium \u2192 Hard. Use for last-minute revision, important topics, and question prediction.",
@@ -20199,6 +20247,14 @@
       "name": "antigravity-market-sizing-analysis",
       "original_name": "market-sizing-analysis",
       "description": "Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for startup opportunities.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-npm-supply-chain-check",
+      "original_name": "npm-supply-chain-check",
+      "description": "Check one npm package before installing it: malware, version vulns, publisher changes, provenance gaps, install scripts, typosquats.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -21764,6 +21820,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-plc-program-design",
+      "original_name": "plc-program-design",
+      "description": "Use when designing a PLC program or verifying AI-written PLC code: five gated stages \u2014 action matrix, IO list, module split, SCL state machines, four-gate acceptance.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-goal-analyzer",
       "original_name": "goal-analyzer",
       "description": "\u5206\u6790\u5065\u5eb7\u76ee\u6807\u6570\u636e\u3001\u8bc6\u522b\u76ee\u6807\u6a21\u5f0f\u3001\u8bc4\u4f30\u76ee\u6807\u8fdb\u5ea6,\u5e76\u63d0\u4f9b\u4e2a\u6027\u5316\u76ee\u6807\u7ba1\u7406\u5efa\u8bae\u3002\u652f\u6301\u4e0e\u8425\u517b\u3001\u8fd0\u52a8\u3001\u7761\u7720\u7b49\u5065\u5eb7\u6570\u636e\u7684\u5173\u8054\u5206\u6790\u3002",
@@ -23292,6 +23356,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-devlog-poster",
+      "original_name": "devlog-poster",
+      "description": "Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-agent-harness-fault-injection",
       "original_name": "agent-harness-fault-injection",
       "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures.",
@@ -23479,6 +23551,14 @@
       "name": "antigravity-papers-skill",
       "original_name": "papers-skill",
       "description": "Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-directory-listing-liveness-audit",
+      "original_name": "directory-listing-liveness-audit",
+      "description": "Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an unreachable host, a WAF block or a wrong URL pattern.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25802,6 +25882,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT-0"
+    },
+    {
+      "name": "antigravity-martllm-media",
+      "original_name": "martllm-media",
+      "description": "Generate images and videos through MartLLM's media API with live model discovery, a free price quote, a hard cost cap and bounded job polling.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-salesforce-development",
