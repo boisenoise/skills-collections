@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-01 06:29 UTC*
+*Last updated: 2026-12-02 06:27 UTC*
 
-Total skills: **4315**
+Total skills: **4330**
 
 ## Skills by Source
 
@@ -1537,6 +1537,7 @@ Total skills: **4315**
 | `antigravity-assay` | Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every... |
 | `antigravity-asset-inventory` | Maintain IT asset inventory and configuration management database. Track hardware, software, and clo... |
 | `antigravity-asset-it-management` | Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry... |
+| `antigravity-ast-grep-codemods` | Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call... |
 | `antigravity-astro` | Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framewor... |
 | `antigravity-astropy` | Astropy is the core Python package for astronomy, providing essential functionality for astronomical... |
 | `antigravity-async-python-patterns` | Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent p... |
@@ -1597,6 +1598,7 @@ Total skills: **4315**
 | `antigravity-ax-extract-workflow` | Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool... |
 | `antigravity-axiom` | First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief /... |
 | `antigravity-axonx` | Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspectin... |
+| `antigravity-axum-development` | Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed ... |
 | `antigravity-azd-deployment` | Prepare and verify authorized Azure Container Apps deployments with azd. Use for azure.yaml, Bicep, ... |
 | `antigravity-azure-ai-agents-persistent-dotnet` | Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with thre... |
 | `antigravity-azure-ai-agents-persistent-java` | Azure AI Agents Persistent SDK for Java. Low-level SDK for creating and managing AI agents with thre... |
@@ -1770,6 +1772,7 @@ pipelines, and system utilities.... |
 | `antigravity-billing-automation` | Master automated billing systems including recurring billing, invoice generation, dunning management... |
 | `antigravity-binary-analysis-patterns` | Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, ... |
 | `antigravity-binary-diff` | Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, a... |
+| `antigravity-biome-toolchain` | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from un... |
 | `antigravity-biopython` | Biopython is a comprehensive set of freely available Python tools for biological computation. It pro... |
 | `antigravity-bitbucket-automation` | Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube ... |
 | `antigravity-blitz-copy` | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise... |
@@ -2316,6 +2319,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-dropbox-automation` | Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rub... |
 | `antigravity-dropthehassle-publish` | Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, ... |
 | `antigravity-dsh-deepread` | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge... |
+| `antigravity-duckdb-analytics` | Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partiti... |
 | `antigravity-duplicate-content-checker` | Duplicate Content Checker. Use when working with two or more texts or accessible pages. |
 | `antigravity-dwarf-expert` | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard... |
 | `antigravity-dx-optimizer` | Developer Experience specialist. Improves tooling, setup, and workflows. Use for requested project s... |
@@ -2332,6 +2336,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-ebpf-observability` | Use eBPF for deep kernel-level observability — trace syscalls, network flows, and application behavi... |
 | `antigravity-ecl-harness-engineer` | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, l... |
 | `antigravity-ecommerce-listing-image-set` | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted wor... |
+| `antigravity-edgrapi` | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAs... |
 | `antigravity-edr-bypass-re` | Review EDR telemetry and known defense-evasion classes using offline evidence and controlled defensi... |
 | `antigravity-effect-smol-ai-docs` | Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage. |
 | `antigravity-effect-smol-bundle-analysis` | Compare Effect bundle fixtures across revisions and identify verified changes in bytes and compositi... |
@@ -2575,6 +2580,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-geo-schema` | Schema.org structured data audit and generation optimized for AI discoverability — detect, validate,... |
 | `antigravity-geo-technical` | Technical SEO audit with GEO-specific checks — crawlability, indexability, security, performance, SS... |
 | `antigravity-geoffrey-hinton` | Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, coautor do traba... |
+| `antigravity-geospatial-python` | Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS... |
 | `antigravity-get-seen-in-replies` | Write a reply to someone else's tweet that is worth reading on its own. Use when someone asks what t... |
 | `antigravity-getyoutubetranscript` | Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel vide... |
 | `antigravity-gh-attach` | Upload and download GitHub user-attachments (screenshots, PDFs, zips, videos) from the terminal; use... |
@@ -2914,6 +2920,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-kimi-delegate` | Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user explicitly requests it, while... |
 | `antigravity-klaviyo-automation` | Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign message... |
 | `antigravity-knowledge-base` | Knowledge base register: article title, category, department, owner, tags, summary, linked SOP, audi... |
+| `antigravity-korean-text-qa` | Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spa... |
 | `antigravity-kotler-macro-analyzer` | Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits. |
 | `antigravity-kotlin-coroutines-expert` | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and... |
 | `antigravity-kpi-dashboard-design` | Comprehensive patterns for designing effective Key Performance Indicator (KPI) dashboards that drive... |
@@ -3444,7 +3451,7 @@ structures, and modern OOP features. U... |
 | `antigravity-pipecat-friday-agent` | Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini... |
 | `antigravity-pipedrive-automation` | Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and p... |
 | `antigravity-pitch-psychologist` | Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when ... |
-| `antigravity-pixeltable` | Build Pixeltable apps for multimodal RAG, video and image search, audio transcription, agent memory,... |
+| `antigravity-pixeltable` | Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-cal... |
 | `antigravity-placecall` | Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, t... |
 | `antigravity-plaid-fintech` | Expert patterns for Plaid API integration including Link token flows, transactions sync, identity ve... |
 | `antigravity-plan-ledger-tasks-yylo` | Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger ta... |
@@ -3547,6 +3554,7 @@ structures, and modern OOP features. U... |
 | `antigravity-prompt-library` | A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://gi... |
 | `antigravity-pronounce-word` | Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation di... |
 | `antigravity-proof-kb` | Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on s... |
+| `antigravity-property-based-testing` | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invaria... |
 | `antigravity-protect-mcp-governance` | Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and E... |
 | `antigravity-protocol-reverse` | Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, ... |
 | `antigravity-protocol-reverse-engineering` | Comprehensive techniques for capturing, analyzing, and documenting network protocols for security re... |
@@ -3700,6 +3708,7 @@ coll... |
 | `antigravity-runaway-guard` | Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension al... |
 | `antigravity-runbook-creation` | Create operational runbooks and standard operating procedures. Document troubleshooting guides and r... |
 | `antigravity-rust-async-patterns` | Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use... |
+| `antigravity-rust-migration` | Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibilit... |
 | `antigravity-rust-pro` | Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready sy... |
 | `antigravity-saas-authorization` | Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or 'is this secure'... |
 | `antigravity-saas-multi-tenant` | Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries,... |
@@ -3707,6 +3716,7 @@ coll... |
 | `antigravity-saas-pricing-strategist` | Design, optimize, and test pricing strategies for SaaS products using data-driven frameworks, compet... |
 | `antigravity-saas-security-posture` | Audit and harden your SaaS tool stack |
 | `antigravity-saascity-launch-audit` | Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status ... |
+| `antigravity-safari-extension-expert` | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS an... |
 | `antigravity-saga-orchestration` | Patterns for managing distributed transactions and long-running business processes. |
 | `antigravity-salary-benchmarking` | Salary benchmark register: role, department and grade against market and internal minimum, median an... |
 | `antigravity-salary-wage-accounting` | Payroll register: gross, allowances, TDS and provident fund deductions, net pay, payment date and st... |
@@ -3908,6 +3918,7 @@ Plans content calendars and ident... |
 | `antigravity-social-post-writer-seo` | Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram... |
 | `antigravity-social-proof-architect` | Select and place genuine testimonials, case studies, and other proof when an audience needs evidence... |
 | `antigravity-socialclaw` | Agent-first social media publishing skill — schedule and publish posts across the listed platforms (... |
+| `antigravity-socialmediascraper-request-planning` | Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover op... |
 | `antigravity-software-architecture` | Guide for quality focused software architecture. This skill should be used when users want to write ... |
 | `antigravity-solidity-security` | Master smart contract security best practices, vulnerability prevention, and secure Solidity develop... |
 | `antigravity-solidping` | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read result... |
@@ -3934,6 +3945,8 @@ Plans content calendars and ident... |
 | `antigravity-sql-optimization-patterns` | Diagnose slow SQL with query plans, preserve query results, and verify indexing or query changes aga... |
 | `antigravity-sql-pro` | Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques... |
 | `antigravity-sql-sentinel` | Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse hea... |
+| `antigravity-sqlalchemy-alembic` | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async Missin... |
+| `antigravity-sqlite-development` | Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign k... |
 | `antigravity-sqlmap-database-pentesting` | Provide systematic methodologies for automated SQL injection detection and exploitation using SQLMap... |
 | `antigravity-square-automation` | Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search ... |
 | `antigravity-squirrel` | Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade doc... |
@@ -4020,8 +4033,10 @@ calculations
 | `antigravity-talivia-agent-kit` | Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website chan... |
 | `antigravity-talking-avatar-video` | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on... |
 | `antigravity-tanstack-query-expert` | Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale ... |
+| `antigravity-tapline-search-api` | Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON thr... |
 | `antigravity-task-intelligence` | Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relev... |
 | `antigravity-tastegate` | Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: ren... |
+| `antigravity-tauri-development` | Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope wi... |
 | `antigravity-tavily-web` | Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you n... |
 | `antigravity-tax-register` | Tax register: sales and purchase tax, withholding deducted and received, net payable, filing due dat... |
 | `antigravity-tcm-constitution-analyzer` | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 |

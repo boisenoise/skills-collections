@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T06:29:18.737963",
-  "skill_count": 4315,
+  "last_updated": "2026-12-02T06:27:31.016068",
+  "skill_count": 4330,
   "sources_processed": 19,
   "skills": [
     {
@@ -3836,6 +3836,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-sqlalchemy-alembic",
+      "original_name": "sqlalchemy-alembic",
+      "description": "Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogenerate diffs.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-azure-cosmos-py",
       "original_name": "azure-cosmos-py",
       "description": "Azure Cosmos DB SDK for Python (NoSQL API). Use for document CRUD, queries, containers, and globally distributed data.",
@@ -5087,6 +5095,14 @@
       "name": "antigravity-agentflow",
       "original_name": "agentflow",
       "description": "Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, deterministic quality gates, adversarial review, per-task cost tracking, and recoverable pipeline design.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-property-based-testing",
+      "original_name": "property-based-testing",
+      "description": "Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI seeds.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -6526,7 +6542,7 @@
     {
       "name": "antigravity-pixeltable",
       "original_name": "pixeltable",
-      "description": "Build Pixeltable apps for multimodal RAG, video and image search, audio transcription, agent memory, embeddings stored with the data, incremental pipelines, dataset versioning, and tool-calling agents.",
+      "description": "Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -7503,6 +7519,14 @@
       "name": "antigravity-azure-ai-projects-dotnet",
       "original_name": "azure-ai-projects-dotnet",
       "description": "Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, connections, datasets, deployments, evaluations, and indexes.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-rust-migration",
+      "original_name": "rust-migration",
+      "description": "Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -8775,6 +8799,14 @@
       "name": "antigravity-brand-growth-system-builder",
       "original_name": "brand-growth-system-builder",
       "description": "Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, content, or cloud-planning workflows.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-socialmediascraper-request-planning",
+      "original_name": "socialmediascraper-request-planning",
+      "description": "Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credits.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10980,6 +11012,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-axum-development",
+      "original_name": "axum-development",
+      "description": "Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless oneshot tests.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-googlesheets-automation",
       "original_name": "googlesheets-automation",
       "description": "Automate Google Sheets operations (read, write, format, filter, manage spreadsheets) via Rube MCP (Composio). Read/write data, manage tabs, apply formatting, and search rows programmatically.",
@@ -11127,6 +11167,14 @@
       "name": "antigravity-ai-engineer",
       "original_name": "ai-engineer",
       "description": "Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, multimodal AI, agent orchestration, and enterprise AI integrations.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-sqlite-development",
+      "original_name": "sqlite-development",
+      "description": "Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -12127,6 +12175,14 @@
       "name": "antigravity-competitor-alternatives",
       "original_name": "competitor-alternatives",
       "description": "You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-duckdb-analytics",
+      "original_name": "duckdb-analytics",
+      "description": "Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14700,6 +14756,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-edgrapi",
+      "original_name": "edgrapi",
+      "description": "Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-markstream-angular",
       "original_name": "markstream-angular",
       "description": "Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, and optional peer features.",
@@ -16087,6 +16151,14 @@
       "name": "antigravity-ai-wrapper-product",
       "original_name": "ai-wrapper-product",
       "description": "Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc. ) into focused tools people will pay for. Not just \"ChatGPT but different\" - products that solve specific problems with AI.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-ast-grep-codemods",
+      "original_name": "ast-grep-codemods",
+      "description": "Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify YAML rules.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19772,6 +19844,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-geospatial-python",
+      "original_name": "geospatial-python",
+      "description": "Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon-lat flips, invalid geometries, and misaligned raster-vector clips.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-hybrid-cloud-architect",
       "original_name": "hybrid-cloud-architect",
       "description": "Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware).",
@@ -20972,6 +21052,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-tauri-development",
+      "original_name": "tauri-development",
+      "description": "Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-sops-encryption",
       "original_name": "sops-encryption",
       "description": "Encrypt files and configs with Mozilla SOPS.",
@@ -22164,6 +22252,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-tapline-search-api",
+      "original_name": "tapline-search-api",
+      "description": "Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline REST API. Use when the user chooses Tapline and TAPLINE_API_KEY is set.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-monte-carlo-push-ingestion",
       "original_name": "monte-carlo-push-ingestion",
       "description": "Review and adapt warehouse metadata, lineage and query-log collection templates for an explicitly authorized Monte Carlo destination.",
@@ -22335,6 +22431,14 @@
       "name": "antigravity-dotnet-backend",
       "original_name": "dotnet-backend",
       "description": "Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-korean-text-qa",
+      "original_name": "korean-text-qa",
+      "description": "Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -24108,6 +24212,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-biome-toolchain",
+      "original_name": "biome-toolchain",
+      "description": "Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware checks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-apify-ultimate-scraper",
       "original_name": "apify-ultimate-scraper",
       "description": "Select a candidate Apify Actor for the requested extraction after checking its current schema, provenance, pricing and limits. The Actor table is a historical shortlist, not a verified availability or best-choice guarantee.",
@@ -24559,6 +24671,14 @@
       "name": "antigravity-protocol-reverse",
       "original_name": "protocol-reverse",
       "description": "Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, and PCAP-driven protocol recovery.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-safari-extension-expert",
+      "original_name": "safari-extension-expert",
+      "description": "Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test native messaging.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
