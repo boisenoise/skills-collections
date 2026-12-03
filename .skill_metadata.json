@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02T06:27:31.016068",
-  "skill_count": 4330,
+  "last_updated": "2026-12-03T06:28:00.578421",
+  "skill_count": 4360,
   "sources_processed": 19,
   "skills": [
     {
@@ -2124,6 +2124,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-stac-catalog-validation",
+      "original_name": "stac-catalog-validation",
+      "description": "Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-app-lifecycle",
       "original_name": "app-lifecycle",
       "description": "Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when.",
@@ -3020,6 +3028,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-rust-cargo-feature-unification",
+      "original_name": "rust-cargo-feature-unification",
+      "description": "Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-traderspy-position-check",
       "original_name": "traderspy-position-check",
       "description": "Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. Reports only; never tells the user to close or add.",
@@ -3415,6 +3431,14 @@
       "name": "antigravity-mcp-tool-developer",
       "original_name": "mcp-tool-developer",
       "description": "Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishing.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-avro-schema-evolution-audit",
+      "original_name": "avro-schema-evolution-audit",
+      "description": "Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and direction rules.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -3983,6 +4007,14 @@
       "name": "antigravity-shopify-development",
       "original_name": "shopify-development",
       "description": "Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-oci-image-platform-audit",
+      "original_name": "oci-image-platform-audit",
+      "description": "Audit local OCI Image Layout v1.1.1 directories offline for index/manifest media types, blob digests and sizes, platform vs. config OS/arch/variant alignment, and non-image artifacts.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5039,6 +5071,14 @@
       "name": "antigravity-frontend-mobile-development-component-scaffold",
       "original_name": "frontend-mobile-development-component-scaffold",
       "description": "Scaffold React and React Native components with TypeScript, accessibility, tests, styles, and documentation.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-sqlx-sqlite-transactions",
+      "original_name": "sqlx-sqlite-transactions",
+      "description": "Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7092,6 +7132,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-wasm-component-wit-compatibility",
+      "original_name": "wasm-component-wit-compatibility",
+      "description": "Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-fp-ts-errors",
       "original_name": "fp-ts-errors",
       "description": "Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when implementing error handling patterns with fp-ts.",
@@ -7535,6 +7583,14 @@
       "name": "antigravity-directory-listing-liveness-audit",
       "original_name": "directory-listing-liveness-audit",
       "description": "Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an unreachable host, a WAF block or a wrong URL pattern.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-http-range-response-testing",
+      "original_name": "http-range-response-testing",
+      "description": "Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -8063,6 +8119,14 @@
       "name": "antigravity-turborepo-caching",
       "original_name": "turborepo-caching",
       "description": "Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-terraform-provider-lock-platform-audit",
+      "original_name": "terraform-provider-lock-platform-audit",
+      "description": "Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10340,9 +10404,25 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-fda-483-readiness",
+      "original_name": "fda-483-readiness",
+      "description": "Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-terraform-aws",
       "original_name": "terraform-aws",
       "description": "Provision AWS infrastructure with Terraform. Create modules, manage state, and implement IaC best practices. Use when deploying AWS resources declaratively.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-sse-reconnect-replay-testing",
+      "original_name": "sse-reconnect-replay-testing",
+      "description": "Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10575,6 +10655,14 @@
       "name": "antigravity-antigravity-skill-orchestrator",
       "original_name": "antigravity-skill-orchestrator",
       "description": "A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent-memory-mcp, and prevents skill overuse for simple tasks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-design-token-alias-validation",
+      "original_name": "design-token-alias-validation",
+      "description": "Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing targets, and type mismatches.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -11135,6 +11223,14 @@
       "name": "antigravity-hugging-face-datasets",
       "original_name": "hugging-face-datasets",
       "description": "Create and manage datasets on Hugging Face Hub. Supports initializing repos, defining configs/system prompts, streaming row updates, and SQL-based dataset querying/transformation. Designed to work alongside HF MCP server for comprehensive dataset workflows.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-npm-package-exports-audit",
+      "original_name": "npm-package-exports-audit",
+      "description": "Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -12332,6 +12428,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-ai-video-pricing",
+      "original_name": "ai-video-pricing",
+      "description": "Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "CC-BY-4.0"
+    },
+    {
       "name": "antigravity-opentofu-migration",
       "original_name": "opentofu-migration",
       "description": "Migrate from Terraform to OpenTofu with state compatibility, provider registry setup, and CI/CD pipeline updates. Use when adopting the open-source Terraform fork or evaluating license-free IaC.",
@@ -12607,6 +12711,14 @@
       "name": "antigravity-azure-communication-chat-java",
       "original_name": "azure-communication-chat-java",
       "description": "Build real-time chat applications with thread management, messaging, participants, and read receipts.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-kubernetes-crd-storage-version-audit",
+      "original_name": "kubernetes-crd-storage-version-audit",
+      "description": "Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -13567,6 +13679,14 @@
       "name": "antigravity-remotion-interactivity",
       "original_name": "remotion-interactivity",
       "description": "Structure Remotion markup for interactivity",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-git-brief",
+      "original_name": "git-brief",
+      "description": "Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups, HMAC-signed team webhooks, and moderated community feedback triage from git repositories.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -15228,6 +15348,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-multi-layer-seo-governance",
+      "original_name": "multi-layer-seo-governance",
+      "description": "Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status discipline, and audit triage.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-testing-patterns",
       "original_name": "testing-patterns",
       "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.",
@@ -16100,6 +16228,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-onnx-opset-compatibility-audit",
+      "original_name": "onnx-opset-compatibility-audit",
+      "description": "Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numerical assertions, and custom-op limits offline.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-scroll-experience",
       "original_name": "scroll-experience",
       "description": "Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web experiences. Like NY Times interactives, Apple product pages, and award-winning web experiences.",
@@ -16847,6 +16983,14 @@
       "name": "antigravity-azure-monitor-opentelemetry-exporter-java",
       "original_name": "azure-monitor-opentelemetry-exporter-java",
       "description": "Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azure Monitor/Application Insights.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-geoparquet-metadata-validation",
+      "original_name": "geoparquet-metadata-validation",
+      "description": "Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow column types, geometry types, CRS semantics, and bbox.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -17652,6 +17796,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-optimize-react",
+      "original_name": "optimize-react",
+      "description": "Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-advanced-evaluation",
       "original_name": "advanced-evaluation",
       "description": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.",
@@ -17959,6 +18111,14 @@
       "name": "antigravity-tdd-workflows",
       "original_name": "tdd-workflows",
       "description": "Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle)",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-prometheus-alert-rule-testing",
+      "original_name": "prometheus-alert-rule-testing",
+      "description": "Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -18924,9 +19084,25 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-epistemic-claim-hygiene",
+      "original_name": "epistemic-claim-hygiene",
+      "description": "Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or retired to prevent stale figures and false precision.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-event-staffing-compliance",
       "original_name": "event-staffing-compliance",
       "description": "Assess worker-classification and compliance risk for temporary event staffing in the US and Canada \u2014 W-2 vs 1099, misclassification penalties, joint-employer liability, COI, and wage/hour rules. Includes live state-by-state lookups via MCP.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-rust-yrs-shared-map-identity",
+      "original_name": "rust-yrs-shared-map-identity",
+      "description": "Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19166,7 +19342,7 @@
     {
       "name": "antigravity-setsuzei-japan-tax-savings",
       "original_name": "setsuzei-japan-tax-savings",
-      "description": "Estimate how much Japanese income and resident tax a freelancer can still save before year-end (furusato nozei limit, iDeCo, mutual aid, blue-return deduction) by running the setsuzei CLI.",
+      "description": "Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus medical and life-insurance deductions and tax-return fields.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -20604,6 +20780,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-dotlottie-bundle-validation",
+      "original_name": "dotlottie-bundle-validation",
+      "description": "Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-10-andruia-skill-smith",
       "original_name": "10-andruia-skill-smith",
       "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y l\u00edmites, valida la estructura y prepara una PR.",
@@ -22012,6 +22196,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-netcdf-cf-time-audit",
+      "original_name": "netcdf-cf-time-audit",
+      "description": "Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, and round-trips.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-alternatives-pages",
       "original_name": "alternatives-pages",
       "description": "Create \"[Competitor] alternative\" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms.",
@@ -22796,6 +22988,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-rust-tokio-cancellation-safe-io",
+      "original_name": "rust-tokio-cancellation-safe-io",
+      "description": "Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-instructree",
       "original_name": "instructree",
       "description": "Map, explain, and lint repository-scoped coding-agent instructions before changing code.",
@@ -23292,6 +23492,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-icalendar-recurrence-audit",
+      "original_name": "icalendar-recurrence-audit",
+      "description": "Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-agent-orchestrator",
       "original_name": "agent-orchestrator",
       "description": "Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry management.",
@@ -23391,6 +23599,14 @@
       "name": "antigravity-uxui-principles",
       "original_name": "uxui-principles",
       "description": "Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-epub-accessibility-audit",
+      "original_name": "epub-accessibility-audit",
+      "description": "Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment targets, a11y metadata, lang, and alt text.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -24047,6 +24263,14 @@
       "name": "antigravity-frontend-slides",
       "original_name": "frontend-slides",
       "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-iceberg-snapshot-maintenance-review",
+      "original_name": "iceberg-snapshot-maintenance-review",
+      "description": "Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags, parent lineage, and ref expiry rules.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25412,6 +25636,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-research-dataset-discovery",
+      "original_name": "research-dataset-discovery",
+      "description": "Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-advogado-criminal",
       "original_name": "advogado-criminal",
       "description": "Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal.",
@@ -26055,6 +26287,14 @@
       "name": "antigravity-llm-inference-scaling",
       "original_name": "llm-inference-scaling",
       "description": "Auto-scale LLM inference clusters on Kubernetes using KEDA, custom GPU metrics, and horizontal pod autoscaling.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-rust-tree-sitter-queries",
+      "original_name": "rust-tree-sitter-queries",
+      "description": "Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
