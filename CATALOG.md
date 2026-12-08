@@ -1,6 +1,6 @@
 # Skills Catalog
 
-*Last updated: 2026-12-07 06:29 UTC*
+*Last updated: 2026-12-08 06:21 UTC*
 
 Total skills: **4493**
 
@@ -4309,7 +4309,7 @@ calculations
 | `antigravity-twilio-communications` | Build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and use... |
 | `antigravity-twitter-automation` | Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Alw... |
 | `antigravity-typescript-advanced-types` | Comprehensive guidance for mastering TypeScript's advanced type system including generics, condition... |
-| `antigravity-typescript-expert` | TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimiza... |
+| `antigravity-typescript-expert` | TypeScript and JavaScript expert. Use when diagnosing TypeScript compiler errors or slow type checks... |
 | `antigravity-typescript-isolated-declaration-exports` | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a d... |
 | `antigravity-typescript-pro` | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type system... |
 | `antigravity-ui-a11y` | Audit a component or page for accessibility issues and fix them |

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:29:35.858846",
+  "last_updated": "2026-12-08T06:21:02.104808",
   "skill_count": 4493,
   "sources_processed": 19,
   "skills": [
@@ -17166,7 +17166,7 @@
     {
       "name": "antigravity-typescript-expert",
       "original_name": "typescript-expert",
-      "description": "TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling.",
+      "description": "TypeScript and JavaScript expert. Use when diagnosing TypeScript compiler errors or slow type checks, migrating JavaScript to TypeScript, enabling strict mode, setting up monorepo project references, or configuring TypeScript tooling.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
