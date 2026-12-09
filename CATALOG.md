@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-08 06:21 UTC*
+*Last updated: 2026-12-09 06:24 UTC*
 
-Total skills: **4493**
+Total skills: **4495**
 
 ## Skills by Source
 
@@ -2439,6 +2439,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-executing-plans` | Use when you have a written implementation plan to execute in a separate session with review checkpo... |
 | `antigravity-expense-accounting` | Expense accounting register: expense number and date, payee with PAN and VAT, bill reference, docume... |
 | `antigravity-expense-management` | Expense claim register: claim id, employee and department, amount and tax, approver and level, categ... |
+| `antigravity-experimental-thesis-supreme` | Plan or review a quantitative empirical thesis, from study design and sample size to reproducible an... |
 | `antigravity-explain-interface` | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
 | `antigravity-explain-like-socrates` | Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help un... |
 | `antigravity-expo-animation` | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. |
@@ -3469,6 +3470,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-organization-design` | Org structure register: department, type, parent, head, location, approved against actual headcount,... |
 | `antigravity-os-scripting` | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers ... |
 | `antigravity-osint-methodology` | Comprehensive OSINT methodology for external red-team operations and authorized attack-surface asses... |
+| `antigravity-osint-recon-opsec` | Audit personal or organizational digital exposure from a handle, domain, contact detail, or file and... |
 | `antigravity-oss-hunter` | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. |
 | `antigravity-osterwalder-canvas-architect` | Iterative consultant agent for building and validating logically consistent 9-block Business Model C... |
 | `antigravity-ot-ics` | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial pr... |

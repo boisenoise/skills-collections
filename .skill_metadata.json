@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T06:21:02.104808",
-  "skill_count": 4493,
+  "last_updated": "2026-12-09T06:24:58.269430",
+  "skill_count": 4495,
   "sources_processed": 19,
   "skills": [
     {
@@ -9383,6 +9383,14 @@
       "name": "antigravity-busybox-on-windows",
       "original_name": "busybox-on-windows",
       "description": "How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-osint-recon-opsec",
+      "original_name": "osint-recon-opsec",
+      "description": "Audit personal or organizational digital exposure from a handle, domain, contact detail, or file and verify OPSEC fixes for profiles, breaches, PDFs, and metadata.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27218,6 +27226,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
+    },
+    {
+      "name": "antigravity-experimental-thesis-supreme",
+      "original_name": "experimental-thesis-supreme",
+      "description": "Plan or review a quantitative empirical thesis, from study design and sample size to reproducible analysis, evidence-backed chapters, and final verification.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "CC-BY-NC-4.0"
     },
     {
       "name": "antigravity-penetration-testing",
