@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T06:24:42.961409",
-  "skill_count": 4572,
+  "last_updated": "2026-12-12T06:22:28.722780",
+  "skill_count": 4613,
   "sources_processed": 19,
   "skills": [
     {
@@ -2500,6 +2500,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-video-annotator",
+      "original_name": "video-annotator",
+      "description": "Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or ranges, verify v1 vs v2 pixel diffs, run FFmpeg QC, and export EDL/FCPXML.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-deployment-validation-config-validate",
       "original_name": "deployment-validation-config-validate",
       "description": "Validate application configurations with schemas, configuration tests, and checks for security and environment consistency.",
@@ -4356,6 +4364,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-trtc-ai-realtime-interpreter",
+      "original_name": "trtc-ai-realtime-interpreter",
+      "description": "Build real-time AI interpretation powered by Tencent Cloud TRTC Conversational AI (voice-first).",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-uiverify-triage-visual-changes",
       "original_name": "uiverify-triage-visual-changes",
       "description": "Triage a UI Verify visual regression build from your coding agent over MCP: sort changed screenshots into regressions, intended changes and noise, then accept baselines.",
@@ -4876,6 +4892,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-vidmoat-editing",
+      "original_name": "vidmoat-editing",
+      "description": "Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify the saved edit against the brief.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "CC-BY-4.0"
+    },
+    {
       "name": "antigravity-acceptance-orchestrator",
       "original_name": "acceptance-orchestrator",
       "description": "Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention.",
@@ -5023,6 +5047,14 @@
       "name": "antigravity-bdistill-knowledge-extraction",
       "original_name": "bdistill-knowledge-extraction",
       "description": "Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-task-archive",
+      "original_name": "task-archive",
+      "description": "Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-session debugging, design, and review workflows resume cleanly.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5516,6 +5548,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-vidnavigator-watch",
+      "original_name": "vidnavigator-watch",
+      "description": "Watch an online video by link: read what it says and shows, scene by scene with on-screen text, and answer with timestamps. YouTube, TikTok, Instagram, X and more.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-awareness-stage-mapper",
       "original_name": "awareness-stage-mapper",
       "description": "Map audience awareness stages to messaging strategy when planning a campaign, offer, or persuasion sequence.",
@@ -5660,6 +5700,22 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-suprsonic-web-data",
+      "original_name": "suprsonic-web-data",
+      "description": "Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails through the Suprsonic API with one key.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-eu-web-compliance",
+      "original_name": "eu-web-compliance",
+      "description": "Heuristic static scanner and implementation patterns for Next.js, React, and HTML frontends targeting GDPR/CNIL consent gating, EAA/WCAG 2.1 AA, and EU legal footers.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-arrowspace",
       "original_name": "arrowspace",
       "description": "Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity misses latent structure in your embeddings.",
@@ -5695,6 +5751,14 @@
       "name": "antigravity-test-driven-development",
       "original_name": "test-driven-development",
       "description": "Use a failing behavioral test to guide a feature or bug fix, then implement and refactor with relevant regression checks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-chat-ohos",
+      "original_name": "trtc-chat-ohos",
+      "description": "HarmonyOS NEXT / OpenHarmony ArkTS Chat UI for TUIKit AtomicX: existing app or demo integration, customization, troubleshooting, demo data and capability boundaries.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5860,6 +5924,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-surfaceloom-verify",
+      "original_name": "surfaceloom-verify",
+      "description": "Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-azure-communication-sms-java",
       "original_name": "azure-communication-sms-java",
       "description": "Send SMS messages with Azure Communication Services SMS Java SDK. Use when implementing SMS notifications, alerts, OTP delivery, bulk messaging, or delivery reports.",
@@ -5887,6 +5959,14 @@
       "name": "antigravity-accessibility-compliance-accessibility-audit",
       "original_name": "accessibility-compliance-accessibility-audit",
       "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-whisperx-diarized-captions",
+      "original_name": "whisperx-diarized-captions",
+      "description": "Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, generating speaker-labeled 9:16 safe-zone ASS/SRT captions with FFmpeg.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7900,6 +7980,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-suzhe-ui",
+      "original_name": "suzhe-ui",
+      "description": "Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "antigravity-hunt-dom",
       "original_name": "hunt-dom",
       "description": "Hunt client-side DOM vulnerabilities",
@@ -8087,6 +8175,14 @@
       "name": "antigravity-azure-ai-voicelive-dotnet",
       "original_name": "azure-ai-voicelive-dotnet",
       "description": "Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-dark-money",
+      "original_name": "dark-money",
+      "description": "Route a Dark Money member's purchase through a tracked cashback link so they earn cashback at 200+ online stores.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -9559,6 +9655,14 @@
       "name": "antigravity-busybox-on-windows",
       "original_name": "busybox-on-windows",
       "description": "How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-shapers-x402",
+      "original_name": "shapers-x402",
+      "description": "Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateless Base USDC x402 endpoints.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -11548,6 +11652,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-duckdb-timestamptz-day-bounds",
+      "original_name": "duckdb-timestamptz-day-bounds",
+      "description": "Fix DuckDB TIMESTAMPTZ filters whose results change with the session time zone. Define calendar-day bounds explicitly and verify DST and boundary rows.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-seo-images",
       "original_name": "seo-images",
       "description": "Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, and CLS prevention. Use when user says \"image optimization\", \"alt text\", \"image SEO\", \"image size\", or \"image audit\".\n",
@@ -11919,6 +12031,14 @@
       "name": "antigravity-ai-dev-jobs-mcp",
       "original_name": "ai-dev-jobs-mcp",
       "description": "Search indexed AI and ML jobs, inspect listings and employers, match roles, and view salary and market stats via AI Dev Jobs MCP",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-ai-oral-coach",
+      "original_name": "trtc-ai-oral-coach",
+      "description": "Build an AI English speaking coach powered by Tencent Cloud TRTC Conversational AI (voice-first).",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -12844,12 +12964,28 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-trtc-call",
+      "original_name": "trtc-call",
+      "description": "Integrate TRTC Call (TUICallKit) into a Flutter or native iOS Swift app: 1v1 and group audio/video calls, embedding a call button in IM chat, feature extension and troubleshooting.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-smart-contract-formal-verification",
       "original_name": "smart-contract-formal-verification",
       "description": "Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, and symbolic execution checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
+    },
+    {
+      "name": "antigravity-hermes-rubric-assessment-gate",
+      "original_name": "hermes-rubric-assessment-gate",
+      "description": "Gate saved Hermes Rubric 1.2.3 assessments offline on evidence coverage and a caller-defined score threshold, with JUnit output for CI.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
     },
     {
       "name": "antigravity-identity-access-management",
@@ -13351,6 +13487,14 @@
       "name": "antigravity-firmware-pentest",
       "original_name": "firmware-pentest",
       "description": "Firmware penetration testing following the OWASP FSTM nine-stage flow: extraction, EMBA automation, Firmadyne/QEMU emulation, AFL++ fuzzing, and hands-on exploitation in authorized labs.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trading-overfitting-dsr-validator",
+      "original_name": "trading-overfitting-dsr-validator",
+      "description": "Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14711,6 +14855,14 @@
       "name": "antigravity-nx-workspace-patterns",
       "original_name": "nx-workspace-patterns",
       "description": "Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing build caching, or implementing affected commands.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc",
+      "original_name": "trtc",
+      "description": "Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/docs.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -18324,6 +18476,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-cutline-drops",
+      "original_name": "cutline-drops",
+      "description": "Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 verification requires explicit approval.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-s3-multipart-checksum-audit",
       "original_name": "s3-multipart-checksum-audit",
       "description": "Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests.",
@@ -18500,6 +18660,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-sql-running-totals-tied-order",
+      "original_name": "sql-running-totals-tied-order",
+      "description": "Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row order, partition, and report cutoff.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-what-could-break",
       "original_name": "what-could-break",
       "description": "Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use before any multi-file edit or an edit to a shared path.",
@@ -18631,6 +18799,14 @@
       "name": "antigravity-agent-manager-skill",
       "original_name": "agent-manager-skill",
       "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-python-sqlite-batch-returning",
+      "original_name": "python-sqlite-batch-returning",
+      "description": "Fix Python sqlite3 batches that write rows but discard RETURNING records. Collect generated values and verify the transaction result.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19524,6 +19700,14 @@
       "license": "MIT-0"
     },
     {
+      "name": "antigravity-dev-session",
+      "original_name": "dev-session",
+      "description": "Implement a single approved increment on its own branch and report the agreed acceptance checks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-agent-memory-mcp",
       "original_name": "agent-memory-mcp",
       "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions).",
@@ -19943,6 +20127,14 @@
       "name": "antigravity-azure-resource-manager-sql-dotnet",
       "original_name": "azure-resource-manager-sql-dotnet",
       "description": "Azure Resource Manager SDK for Azure SQL in .NET.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-plan-session",
+      "original_name": "plan-session",
+      "description": "Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -20391,6 +20583,14 @@
       "name": "antigravity-blog-title-generator",
       "original_name": "blog-title-generator",
       "description": "Blog Title Generator. Use when working with topic or page summary.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-wp-acf-to-blocks",
+      "original_name": "wp-acf-to-blocks",
+      "description": "Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Bindings while preserving existing post metadata.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -21244,6 +21444,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-trtc-push",
+      "original_name": "trtc-push",
+      "description": "Integrate and troubleshoot TIMPush (Tencent Cloud IM Push) on Android, iOS, Flutter, uni-app, HarmonyOS and server APIs: vendor channels, APNs, badges, console limits and 800006 errors.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-conductor-revert",
       "original_name": "conductor-revert",
       "description": "Git-aware undo by logical work unit (track, phase, or task)",
@@ -21359,6 +21567,14 @@
       "name": "antigravity-tmux",
       "original_name": "tmux",
       "description": "Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-ai-service",
+      "original_name": "trtc-ai-service",
+      "description": "Build AI customer service powered by Tencent Cloud TRTC Conversational AI (voice-first).",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -21551,6 +21767,14 @@
       "name": "antigravity-plan-ledger-tasks-yylo",
       "original_name": "plan-ledger-tasks-yylo",
       "description": "Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger tasks when the user explicitly asks to plan or register work.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-chat",
+      "original_name": "trtc-chat",
+      "description": "Chat (IM) integration domain skill for Vue 3 Web: full/direct chat integration (Path A/B/C/D), customization and troubleshooting. Entered via the root trtc dispatcher after product=chat routing.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -22028,6 +22252,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-trtc-sdk-log-analysis",
+      "original_name": "trtc-sdk-log-analysis",
+      "description": "Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-effect-smol-performance-analysis",
       "original_name": "effect-smol-performance-analysis",
       "description": "Compare Effect runtime performance or TypeScript checker cost with matched fixtures and repeatable measurements.",
@@ -22300,6 +22532,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-accept-session",
+      "original_name": "accept-session",
+      "description": "Independently verify one increment against its agreed scope and Definition of Done.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-growth-engine",
       "original_name": "growth-engine",
       "description": "Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral programs e aquisicao organica.",
@@ -22540,6 +22780,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-python-sqlite-transaction-control",
+      "original_name": "python-sqlite-transaction-control",
+      "description": "Fix partial SQLite writes in Python after an error. Trace sqlite3 autocommit and executescript boundaries, then verify rollback from a separate connection.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-sops-encryption",
       "original_name": "sops-encryption",
       "description": "Encrypt files and configs with Mozilla SOPS.",
@@ -22591,6 +22839,14 @@
       "name": "antigravity-godot-gdscript-patterns",
       "original_name": "godot-gdscript-patterns",
       "description": "Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-three-session-setup",
+      "original_name": "three-session-setup",
+      "description": "Set up templates for separate planning, implementation and acceptance sessions in an existing repository.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -23284,6 +23540,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-trtc-chat-android",
+      "original_name": "trtc-chat-android",
+      "description": "Android Chat (IM) integration for TUIKit: View/Compose UI integration, customization, troubleshooting, demo data and capability boundaries.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-screen-reader-testing",
       "original_name": "screen-reader-testing",
       "description": "Practical guide to testing web applications with screen readers for comprehensive accessibility validation.",
@@ -23391,6 +23655,14 @@
       "name": "antigravity-gitlab-ci-patterns",
       "original_name": "gitlab-ci-patterns",
       "description": "Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-docs",
+      "original_name": "trtc-docs",
+      "description": "Check Tencent RTC pricing, quotas, errors, API usage, product comparisons and migration decisions against official documentation.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -23639,6 +23911,14 @@
       "name": "antigravity-baseline-ui",
       "original_name": "baseline-ui",
       "description": "Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-conference",
+      "original_name": "trtc-conference",
+      "description": "Build a TRTC Conference Web app step by step: capability overview, scenario matching, integration mode selection, screen sharing, in-meeting chat, feature extension and troubleshooting.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -24364,6 +24644,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-trtc-voice-ai-starter",
+      "original_name": "trtc-voice-ai-starter",
+      "description": "Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-architecture-decision-records",
       "original_name": "architecture-decision-records",
       "description": "Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions.",
@@ -24615,6 +24903,14 @@
       "name": "antigravity-istio-traffic-management",
       "original_name": "istio-traffic-management",
       "description": "Comprehensive guide to Istio traffic management for production service mesh deployments.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-greatpages-landing-page",
+      "original_name": "greatpages-landing-page",
+      "description": "Creates, redesigns and publishes high-converting landing pages on GreatPages through its MCP server. Use for lead capture, sales, local business, event and launch pages.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -26167,6 +26463,14 @@
       "name": "antigravity-ffuf-web-fuzzing",
       "original_name": "ffuf-web-fuzzing",
       "description": "Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-sqlite-versioned-write-conflicts",
+      "original_name": "sqlite-versioned-write-conflicts",
+      "description": "Prevent stale reads from overwriting newer SQLite changes. Use versioned conditional writes and verify the conflict path with separate connections.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27844,6 +28148,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-drawio-diagrams",
+      "original_name": "drawio-diagrams",
+      "description": "Use when creating, validating, or re-exporting editable .drawio architecture, DFD, sequence, and slide diagrams with non-crossing orthogonal routing and native CLI export.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-competitor-gap-analyzer",
       "original_name": "competitor-gap-analyzer",
       "description": "Competitor Gap Analyzer. Use when working with your offering and at least one competitor profile.",
@@ -28156,9 +28468,25 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-eu-einvoicing-en16931-compliance",
+      "original_name": "eu-einvoicing-en16931-compliance",
+      "description": "Audit and convert European EN 16931 B2B e-invoices (Factur-X PDF/A-3, XRechnung 3.0, Peppol BIS 3.0 UBL), EU VAT/VIES Art. 138, and ISO 20022 SEPA pain.001 XML.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-nodejs-best-practices",
       "original_name": "nodejs-best-practices",
       "description": "Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-trtc-chat-ios",
+      "original_name": "trtc-chat-ios",
+      "description": "Integrate or troubleshoot Tencent TUIChatKit for iOS, tracing UIKit and SwiftUI components, configuration and source changes.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
