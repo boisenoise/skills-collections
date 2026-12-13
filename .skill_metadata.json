@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T06:22:28.722780",
+  "last_updated": "2026-12-13T06:22:23.545870",
   "skill_count": 4613,
   "sources_processed": 19,
   "skills": [
@@ -2062,7 +2062,7 @@
     {
       "name": "antigravity-gdpr-compliance",
       "original_name": "gdpr-compliance",
-      "description": "Implement GDPR data protection requirements. Configure consent management, data subject rights, and privacy by design. Use when processing EU personal data.",
+      "description": "Prepare a GDPR evidence review. Map personal data processing, document legal bases and consent, and plan access requests (DSARs) and processor agreement checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -2102,7 +2102,7 @@
     {
       "name": "antigravity-codebase-cleanup-refactor-clean",
       "original_name": "codebase-cleanup-refactor-clean",
-      "description": "You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainability, and performance.",
+      "description": "Prioritize technical debt across a codebase. Plan incremental refactors across modules, identify duplication and verify behavior after each change.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -2638,7 +2638,7 @@
     {
       "name": "antigravity-error-diagnostics-smart-debug",
       "original_name": "error-diagnostics-smart-debug",
-      "description": "Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence.",
+      "description": "Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -3502,7 +3502,7 @@
     {
       "name": "antigravity-supabase-postgres-best-practices",
       "original_name": "supabase-postgres-best-practices",
-      "description": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.",
+      "description": "Use the Supabase agent-skills reference files for Postgres query plans, indexes, connection pooling and row-level security reviews.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -4150,7 +4150,7 @@
     {
       "name": "antigravity-incident-management",
       "original_name": "incident-management",
-      "description": "Implement incident management processes and escalation procedures. Configure on-call schedules and post-incident reviews. Use when managing production incidents.",
+      "description": "Coordinate service outages and on-call response. Assign severity, escalate to owners, run an incident room and write a postmortem. Use incident-response for suspected security breaches.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -4254,7 +4254,7 @@
     {
       "name": "antigravity-zambo",
       "original_name": "zambo",
-      "description": "Connect an agent to Zambo: 153 tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work done.",
+      "description": "Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work done.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5062,7 +5062,7 @@
     {
       "name": "antigravity-longbridge-research",
       "original_name": "longbridge-research",
-      "description": "Curated upstream guidance for Longbridge Research; use when the workflow matches the user goal.",
+      "description": "Inspect analyst ratings, earnings estimates and company events with Longbridge research tools.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5078,7 +5078,7 @@
     {
       "name": "antigravity-longbridge-derivatives",
       "original_name": "longbridge-derivatives",
-      "description": "Curated upstream guidance for Longbridge Derivatives; use when the workflow matches the user goal.",
+      "description": "Read option chains, implied volatility and Greeks using Longbridge derivatives data.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5086,7 +5086,7 @@
     {
       "name": "antigravity-apify-integration-development",
       "original_name": "apify-integration-development",
-      "description": "Curated upstream guidance for Apify Integration Development; use when the workflow matches the user goal.",
+      "description": "Design an Apify Actor integration for another application, from choosing the integration pattern to handling run results.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -5774,7 +5774,7 @@
     {
       "name": "antigravity-rclone-cli",
       "original_name": "rclone-cli",
-      "description": "Rclone command-line cloud storage manager reference and usage guide. Use this skill whenever the user mentions rclone, or any task involving terminal-based cloud file operations such as upload, download, sync, copy, move, mount, or remote management.",
+      "description": "Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify endpoints, direction and deletion risks before running a command.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -6262,7 +6262,7 @@
     {
       "name": "antigravity-makepad-2-0-widgets",
       "original_name": "makepad-2-0-widgets",
-      "description": "Makepad 2.0 guidance for widgets; use when building or debugging Makepad UI code.",
+      "description": "Choose and configure Makepad 2.0 widgets, including virtualized lists, using the installed widget API.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -6478,7 +6478,7 @@
     {
       "name": "antigravity-code-refactoring-context-restore",
       "original_name": "code-refactoring-context-restore",
-      "description": "Resume interrupted project work from a handoff and current checkout evidence; reconcile completed work, pending changes and existing user constraints.",
+      "description": "Compatibility alias of context-management-context-restore. Resume interrupted project work from handoff notes and current checkout evidence.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -6574,7 +6574,7 @@
     {
       "name": "antigravity-code-showcase-testing-patterns",
       "original_name": "code-showcase-testing-patterns",
-      "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.",
+      "description": "Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or repeated setup. Build reusable factories and verify visible behavior after a press.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -6646,7 +6646,7 @@
     {
       "name": "antigravity-pci-dss-compliance",
       "original_name": "pci-dss-compliance",
-      "description": "Implement PCI DSS requirements for payment card data. Configure cardholder data environment and security controls. Use when processing payment cards.",
+      "description": "Prepare a PCI DSS assessment of a cardholder data environment. Scope payment flows and review segmentation, encryption, monitoring and supporting evidence with the assessor.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7246,7 +7246,7 @@
     {
       "name": "antigravity-huggingface-community-evals",
       "original_name": "huggingface-community-evals",
-      "description": "Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal.",
+      "description": "Evaluate Hugging Face Hub models with Inspect using local GPU inference or explicitly approved remote providers.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7286,7 +7286,7 @@
     {
       "name": "antigravity-hipaa-compliance",
       "original_name": "hipaa-compliance",
-      "description": "Implement HIPAA security and privacy rules. Configure PHI protections and BAA requirements. Use when handling healthcare data.",
+      "description": "Organize a HIPAA safeguard review for protected health information (PHI). Map administrative, physical and technical controls to evidence, track agreements and identify gaps for review.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7670,7 +7670,7 @@
     {
       "name": "antigravity-eas-observe",
       "original_name": "eas-observe",
-      "description": "Curated upstream guidance for Eas Observe; use when the workflow matches the user goal.",
+      "description": "Investigate Expo app startup, navigation and custom event performance using EAS Observe.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7926,7 +7926,7 @@
     {
       "name": "antigravity-api-designer",
       "original_name": "api-designer",
-      "description": "Generates complete, production-ready REST API endpoint specifications for any system or domain the user describes.",
+      "description": "Design a REST API from requirements. Use for resource boundaries, endpoint contracts, pagination, errors and request or response examples.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -9086,7 +9086,7 @@
     {
       "name": "antigravity-performance-testing-review-multi-agent-review",
       "original_name": "performance-testing-review-multi-agent-review",
-      "description": "Review a defined code diff from relevant correctness, authorization and performance perspectives; delegate only when authorized and reproduce findings centrally.",
+      "description": "Compatibility alias of error-debugging-multi-agent-review. Review a code diff from multiple perspectives and delegate only when authorized.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -9926,7 +9926,7 @@
     {
       "name": "antigravity-2slides-ppt-generator",
       "original_name": "2slides-ppt-generator",
-      "description": "AI-powered presentation generation via the 2slides API \u2014 create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use for any \"make slides\", \"create a deck\", or \"slides from this document\" request.",
+      "description": "AI-powered presentation generation via the 2slides API \u2014 create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use when the user chooses 2slides and authorizes sending the source material to this service.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10150,7 +10150,7 @@
     {
       "name": "antigravity-monte-carlo-analyze-root-cause",
       "original_name": "monte-carlo-analyze-root-cause",
-      "description": "Curated upstream guidance for Monte Carlo Analyze Root Cause; use when the workflow matches the user goal.",
+      "description": "Trace a Monte Carlo data incident through upstream dependencies and recent changes to test possible causes.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -10238,7 +10238,7 @@
     {
       "name": "antigravity-skill-developer",
       "original_name": "skill-developer",
-      "description": "Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, using an illustrative custom hook architecture and concise progressive disclosure and progressive disclosure pattern.",
+      "description": "Design Claude Code skills and troubleshoot trigger rules for a custom hook system. Includes prompt and file examples for projects that implement their own hooks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10286,7 +10286,7 @@
     {
       "name": "antigravity-makepad-2-0-animation",
       "original_name": "makepad-2-0-animation",
-      "description": "Makepad 2.0 guidance for animation; use when building or debugging Makepad UI code.",
+      "description": "Implement Makepad 2.0 widget transitions and animator states using the syntax supported by the installed revision.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10550,7 +10550,7 @@
     {
       "name": "antigravity-image-studio",
       "original_name": "image-studio",
-      "description": "Studio de geracao de imagens inteligente \u2014 roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ilustracao/edicao). Detecta o tipo de imagem solicitada e escolhe o modelo ideal automaticamente.",
+      "description": "Escolha um gerador de imagens dispon\u00edvel conforme o estilo solicitado, as permiss\u00f5es e o or\u00e7amento. Confirme o destino antes de enviar arquivos privados.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -11150,7 +11150,7 @@
     {
       "name": "antigravity-loki-mode",
       "original_name": "loki-mode",
-      "description": "Historical 2.35.x multi-agent workflow for turning a scoped PRD into reviewed implementation; includes experimental runner and benchmark artifacts.",
+      "description": "Use when asked to build from a product spec or PRD with a multi-agent workflow. Plan one feature, coordinate task ownership, verify acceptance criteria and record continuity.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -11366,7 +11366,7 @@
     {
       "name": "antigravity-hf-cli",
       "original_name": "hf-cli",
-      "description": "Curated upstream guidance for Hf Cli; use when the workflow matches the user goal.",
+      "description": "Use the Hugging Face hf CLI to inspect Hub repositories, manage local downloads or prepare an authorized upload.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -11766,7 +11766,7 @@
     {
       "name": "antigravity-expo-animation",
       "original_name": "expo-animation",
-      "description": "Curated upstream guidance for Expo Animation; use when the workflow matches the user goal.",
+      "description": "Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -12798,7 +12798,7 @@
     {
       "name": "antigravity-longbridge-quant",
       "original_name": "longbridge-quant",
-      "description": "Curated upstream guidance for Longbridge Quant; use when the workflow matches the user goal.",
+      "description": "Analyze historical price series with Longbridge indicator scripts, quantitative methods and pairs analysis.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -12862,7 +12862,7 @@
     {
       "name": "antigravity-makepad-2-0-events",
       "original_name": "makepad-2-0-events",
-      "description": "Makepad 2.0 guidance for events; use when building or debugging Makepad UI code.",
+      "description": "Trace Makepad 2.0 widget actions, event routing and handlers when input does not reach the expected component.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -12918,7 +12918,7 @@
     {
       "name": "antigravity-monte-carlo-asset-health",
       "original_name": "monte-carlo-asset-health",
-      "description": "Curated upstream guidance for Monte Carlo Asset Health; use when the workflow matches the user goal.",
+      "description": "Assess a Monte Carlo data asset\u2019s freshness, alerts, monitoring coverage and upstream health.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -14030,7 +14030,7 @@
     {
       "name": "antigravity-backend-development-feature-development",
       "original_name": "backend-development-feature-development",
-      "description": "Orchestrate end-to-end backend feature development from requirements to deployment. Use when coordinating multi-phase feature delivery across teams and services.",
+      "description": "Plan and implement a backend feature across services, storage and rollout stages. Use for service contracts, migrations and compatibility checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14334,7 +14334,7 @@
     {
       "name": "antigravity-code-showcase-react-ui-patterns",
       "original_name": "code-showcase-react-ui-patterns",
-      "description": "Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states.",
+      "description": "Use when a React list flashes a loading spinner on refresh, error handling hides a retry, or a form accepts duplicate submissions. Includes a standalone React web example.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14382,7 +14382,7 @@
     {
       "name": "antigravity-diary",
       "original_name": "diary",
-      "description": "Unified Diary System: A context-preserving automated logger for multi-project development.",
+      "description": "Append a private daily project log. Use optional cross-project summaries, Notion sync or Obsidian backup only when requested. A local entry needs no cloud account.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14590,7 +14590,7 @@
     {
       "name": "antigravity-skill-router",
       "original_name": "skill-router",
-      "description": "Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill(s) from the installed library for their goal.",
+      "description": "Help someone choose between available skills or find a starting point for an unclear goal. Compare actual requirements, access and limitations before recommending a workflow.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14654,7 +14654,7 @@
     {
       "name": "antigravity-startup-metrics-framework",
       "original_name": "startup-metrics-framework",
-      "description": "Comprehensive guide to tracking, calculating, and optimizing key performance metrics for different startup business models from seed through Series A.",
+      "description": "Calculate startup metrics including CAC, LTV, payback, churn and revenue retention. Use for unit economics across business models from seed through Series A.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14694,7 +14694,7 @@
     {
       "name": "antigravity-makepad-2-0-layout",
       "original_name": "makepad-2-0-layout",
-      "description": "Makepad 2.0 guidance for layout; use when building or debugging Makepad UI code.",
+      "description": "Diagnose Makepad 2.0 sizing, flow, clipping and scrolling using Walk and Layout settings.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14998,7 +14998,7 @@
     {
       "name": "antigravity-gcp-audit-logs",
       "original_name": "gcp-audit-logs",
-      "description": "Configure GCP Cloud Audit Logs for compliance. Set up log routing and BigQuery analysis. Use when auditing GCP activity.",
+      "description": "Review Google Cloud Audit Logs, Data Access settings and export sinks. Use for Cloud Logging queries, BigQuery analysis and audit alerts in GCP.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -15454,7 +15454,7 @@
     {
       "name": "antigravity-azure-monitor-audit",
       "original_name": "azure-monitor-audit",
-      "description": "Configure Azure Monitor and Activity Log for auditing. Set up diagnostic settings and log analytics. Use when auditing Azure activity.",
+      "description": "Route Azure Activity Logs and resource diagnostics to Log Analytics. Use for Azure Monitor diagnostic settings, Azure Policy coverage, KQL investigations and alerts.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -15486,7 +15486,7 @@
     {
       "name": "antigravity-context-agent",
       "original_name": "context-agent",
-      "description": "Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e carrega briefing automatico na sessao seguinte.",
+      "description": "Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e permite carregar um briefing na sessao seguinte.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -15558,7 +15558,7 @@
     {
       "name": "antigravity-codebase-cleanup-deps-audit",
       "original_name": "codebase-cleanup-deps-audit",
-      "description": "You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for known vulnerabilities, licensing issues, outdated packages, and provide actionable remediation strategies.",
+      "description": "Prepare a dependency cleanup report with direct and transitive risks, license findings, upgrade priorities and unresolved follow-up tasks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -16062,7 +16062,7 @@
     {
       "name": "antigravity-last30days",
       "original_name": "last30days",
-      "description": "Research a topic from the last 30 days on Reddit + X + Web, summarize evidence, and write copy-paste-ready prompts for the user's target tool.",
+      "description": "Use for recent news, trending discussions, recommendations or tool-specific prompts from the last 30 days. Compare Reddit, X and web sources, verify dates and cite findings.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -16606,7 +16606,7 @@
     {
       "name": "antigravity-disaster-recovery",
       "original_name": "disaster-recovery",
-      "description": "Implement disaster recovery strategies and runbooks. Configure RPO/RTO targets and failover procedures. Use when planning for business continuity.",
+      "description": "Plan service recovery after an outage. Set RTO and RPO targets, compare recovery strategies and prepare AWS cross-region failover runbooks and recovery drills.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -17022,7 +17022,7 @@
     {
       "name": "antigravity-design-token-contrast",
       "original_name": "design-token-contrast",
-      "description": "Checks WCAG 2.2 contrast between the color tokens of a project (light and dark theme) and suggests the closest passing color that keeps the hue.",
+      "description": "Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for explicit pairs.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -17166,7 +17166,7 @@
     {
       "name": "antigravity-makepad-2-0-dsl",
       "original_name": "makepad-2-0-dsl",
-      "description": "Makepad 2.0 guidance for dsl; use when building or debugging Makepad UI code.",
+      "description": "Read and repair Makepad 2.0 UI declarations, property assignments and bindings in the project\u2019s DSL version.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -17518,7 +17518,7 @@
     {
       "name": "antigravity-audit-logging",
       "original_name": "audit-logging",
-      "description": "Implement centralized audit logging and SIEM integration. Configure log retention and security monitoring. Use when implementing audit trail requirements.",
+      "description": "Plan centralized audit logging and SIEM ingestion across hosts and applications. Choose events, structure JSON logs, configure forwarding and review retention.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -18254,7 +18254,7 @@
     {
       "name": "antigravity-aws-mcp-setup",
       "original_name": "aws-mcp-setup",
-      "description": "Configure AWS MCP servers for documentation search and API access. Use when setting up AWS MCP, configuring AWS documentation tools, troubleshooting MCP connectivity, or when user mentions aws-mcp, awsdocs, uvx setup, or MCP server configuration.",
+      "description": "Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review configuration or diagnose a connection.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -18550,7 +18550,7 @@
     {
       "name": "antigravity-meeting-distiller-pro",
       "original_name": "meeting-distiller-pro",
-      "description": "Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups. Never lose a meeting insight again.",
+      "description": "Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups, with gaps flagged for confirmation.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -18830,7 +18830,7 @@
     {
       "name": "antigravity-writing-guidelines",
       "original_name": "writing-guidelines",
-      "description": "Curated upstream guidance for Writing Guidelines; use when the workflow matches the user goal.",
+      "description": "Check prose against Vercel writing guidelines and report actionable edits with file and line references.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -18838,7 +18838,7 @@
     {
       "name": "antigravity-devcontainer-setup",
       "original_name": "devcontainer-setup",
-      "description": "Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use when adding devcontainer support to a project, setting up isolated development environments, or configuring sandboxed Claude Code workspaces.",
+      "description": "Draft a new devcontainer configuration for Python, Node, Rust or Go projects. Covers editor settings, language features and persistent volumes. The upstream template and setup helpers are not bundled.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19030,7 +19030,7 @@
     {
       "name": "antigravity-eas-app-stores",
       "original_name": "eas-app-stores",
-      "description": "Curated upstream guidance for Eas App Stores; use when the workflow matches the user goal.",
+      "description": "Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and submission checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19462,7 +19462,7 @@
     {
       "name": "antigravity-asset-inventory",
       "original_name": "asset-inventory",
-      "description": "Maintain IT asset inventory and configuration management database. Track hardware, software, and cloud resources. Use when managing IT assets.",
+      "description": "Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownership tags, configuration records and inventory coverage checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19710,7 +19710,7 @@
     {
       "name": "antigravity-agent-memory-mcp",
       "original_name": "agent-memory-mcp",
-      "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions).",
+      "description": "Guide to the external agentMemory MCP server and its dashboard for persistent, searchable agent knowledge. Requires a separate setup.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -20246,7 +20246,7 @@
     {
       "name": "antigravity-change-management",
       "original_name": "change-management",
-      "description": "Implement change management processes. Configure CAB reviews, change windows, and rollback procedures. Use when managing production changes.",
+      "description": "Review production change requests, classify risk and plan CAB approval, emergency changes and freeze exceptions. Use for change records and deployment traceability.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -20310,7 +20310,7 @@
     {
       "name": "antigravity-brand-guidelines-community",
       "original_name": "brand-guidelines-community",
-      "description": "To access Anthropic's official brand identity and style resources, use this skill.",
+      "description": "Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and typography only when that brand is requested.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -21246,7 +21246,7 @@
     {
       "name": "antigravity-vendor-management",
       "original_name": "vendor-management",
-      "description": "Implement vendor risk management programs. Assess third-party security and maintain vendor inventory. Use when managing supplier security.",
+      "description": "Assess third-party vendor risk. Tier suppliers, prepare due diligence questionnaires, track contract and SLA evidence and plan reassessments through offboarding.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -23438,7 +23438,7 @@
     {
       "name": "antigravity-full-stack-orchestration-full-stack-feature",
       "original_name": "full-stack-orchestration-full-stack-feature",
-      "description": "Use when working with full stack orchestration full stack feature",
+      "description": "Deliver a feature spanning an API and its consuming UI. Agree on the contract, test client and server together and plan a compatible rollout.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -23550,7 +23550,7 @@
     {
       "name": "antigravity-screen-reader-testing",
       "original_name": "screen-reader-testing",
-      "description": "Practical guide to testing web applications with screen readers for comprehensive accessibility validation.",
+      "description": "Test web forms and announcements with screen readers, including VoiceOver on Safari. Check navigation, ARIA and dynamic feedback.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -23902,7 +23902,7 @@
     {
       "name": "antigravity-meeting-notes",
       "original_name": "meeting-notes",
-      "description": "Turns raw meeting notes into structured minutes: conclusion first, then decisions / action items / open questions; every action item must have an owner and a deadline. Use when the user pastes meeting transcripts or rough notes and asks for minutes or a summary.",
+      "description": "Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without inventing commitments.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25062,7 +25062,7 @@
     {
       "name": "antigravity-python-development",
       "original_name": "python-development",
-      "description": "You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI, Django), type hint (Alias for python-development-python-scaffold)",
+      "description": "Alias for python-development-python-scaffold. Follow that guide to scaffold Python projects with uv, FastAPI or Django.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25110,7 +25110,7 @@
     {
       "name": "antigravity-app-store-optimization",
       "original_name": "app-store-optimization",
-      "description": "Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store",
+      "description": "Draft Apple App Store and Google Play metadata and analyze supplied reviews and performance data with local ASO calculators. Requires owner data for ranking and conversion analysis.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25534,7 +25534,7 @@
     {
       "name": "antigravity-incident-response",
       "original_name": "incident-response",
-      "description": "Handle security incidents with IR playbooks and procedures.",
+      "description": "Plan response to a suspected security incident. Triage scope, preserve evidence and coordinate containment and notifications. Use incident-management for routine service outages.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -26198,7 +26198,7 @@
     {
       "name": "antigravity-apify-ultimate-scraper",
       "original_name": "apify-ultimate-scraper",
-      "description": "Select a candidate Apify Actor for the requested extraction after checking its current schema, provenance, pricing and limits. The Actor table is a historical shortlist, not a verified availability or best-choice guarantee.",
+      "description": "Use when asked to scrape public posts, reviews or listings via Apify. Select an Actor, check its schema and costs, then run an approved extraction and export CSV or JSON.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27062,7 +27062,7 @@
     {
       "name": "antigravity-error-debugging-error-analysis",
       "original_name": "error-debugging-error-analysis",
-      "description": "You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solutions.",
+      "description": "Compatibility alias of error-diagnostics-error-analysis. Investigate distributed failures and trace incident causes from available telemetry.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27726,7 +27726,7 @@
     {
       "name": "antigravity-eas-hosting",
       "original_name": "eas-hosting",
-      "description": "Curated upstream guidance for Eas Hosting; use when the workflow matches the user goal.",
+      "description": "Deploy an Expo web export and API routes to EAS Hosting and distinguish preview deployments from production.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27910,7 +27910,7 @@
     {
       "name": "antigravity-datacircle",
       "original_name": "datacircle",
-      "description": "Every plan of every GTM API on datacircle.dev, as one file you download and query. Use the file to compare or price a GTM API.",
+      "description": "Compare GTM API plans from a dated Datacircle export, normalizing price, units, coverage and missing fields for a specified workload.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -28094,7 +28094,7 @@
     {
       "name": "antigravity-eas-simulator",
       "original_name": "eas-simulator",
-      "description": "Curated upstream guidance for Eas Simulator; use when the workflow matches the user goal.",
+      "description": "Run and interact with a remote iOS simulator or Android emulator on EAS infrastructure when local devices are unavailable.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -28854,7 +28854,7 @@
     {
       "name": "antigravity-access-review",
       "original_name": "access-review",
-      "description": "Conduct periodic access reviews and certifications. Implement access governance and recertification workflows. Use when managing access compliance.",
+      "description": "Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare evidence from approved exports.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -29014,7 +29014,7 @@
     {
       "name": "antigravity-codebase-cleanup-tech-debt",
       "original_name": "codebase-cleanup-tech-debt",
-      "description": "Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions.",
+      "description": "Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change history and prioritize improvements.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
