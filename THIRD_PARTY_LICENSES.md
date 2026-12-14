@@ -2,7 +2,7 @@
 
 This repository aggregates skills from multiple sources. Each skill retains its original license.
 
-*Last updated: 2026-12-13 06:22 UTC*
+*Last updated: 2026-12-14 06:33 UTC*
 
 ## Source Repositories
 
@@ -126,12 +126,12 @@ This repository aggregates skills from multiple sources. Each skill retains its 
 |---------|-------|
 | 3 clause BSD license | 1 |
 | 3-clause BSD license | 2 |
-| AGPL-3.0 | 4 |
+| AGPL-3.0 | 35 |
 | AGPL-3.0 (referencing Twitter's algorithm source) | 1 |
 | AGPL-3.0-only | 4 |
 | AGPL-3.0-or-later | 1 |
 | Apache License, Version 2.0 | 1 |
-| Apache-2.0 | 137 |
+| Apache-2.0 | 218 |
 | Apache-2.0 OR MIT | 1 |
 | Apache-2.0 license | 13 |
 | BSD license | 1 |
@@ -148,10 +148,10 @@ This repository aggregates skills from multiple sources. Each skill retains its 
 | FSL-1.1-ALv2 | 3 |
 | GPL-2.0 license | 1 |
 | GPL-3.0-only | 1 |
-| GPL-3.0-or-later | 1 |
+| GPL-3.0-or-later | 2 |
 | GPLv3 license | 1 |
 | LicenseRef-Treg | 7 |
-| MIT | 4281 |
+| MIT | 4472 |
 | MIT License | 4 |
 | MIT OR Apache-2.0 | 1 |
 | MIT license | 27 |

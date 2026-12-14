@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-13 06:22 UTC*
+*Last updated: 2026-12-14 06:33 UTC*
 
-Total skills: **4613**
+Total skills: **4917**
 
 ## Skills by Source
 
@@ -1293,7 +1293,9 @@ Total skills: **4613**
 | `antigravity-20-andruia-niche-intelligence` | Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplic... |
 | `antigravity-2slides-ppt-generator` | AI-powered presentation generation via the 2slides API — create slides from text, match a reference ... |
 | `antigravity-360-feedback-system` | 360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL,... |
+| `antigravity-3d-science-shorts` | Create vertical science explainers with living stills or local procedural 3D, timed English narratio... |
 | `antigravity-3d-web-experience` | Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, Rea... |
+| `antigravity-60fps-animation` | Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”. |
 | `antigravity-a2a` | Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the use... |
 | `antigravity-a2a-card-lint` | Lint an A2A card before publishing its discovery URL. |
 | `antigravity-a4a` | Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP... |
@@ -1308,6 +1310,7 @@ Total skills: **4613**
 | `antigravity-access-matrix` | Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier... |
 | `antigravity-access-review` | Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review p... |
 | `antigravity-accessibility-compliance-accessibility-audit` | Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-r... |
+| `antigravity-accessible-animation` | Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motio... |
 | `antigravity-accessible-list-reordering` | Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and sta... |
 | `antigravity-accesslint-audit` | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a ... |
 | `antigravity-accesslint-diff` | Diff a live page's accessibility violations against a baseline — by default compares uncommitted cha... |
@@ -1322,6 +1325,7 @@ Total skills: **4613**
 | `antigravity-activecampaign-automation` | Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, au... |
 | `antigravity-ad-campaign-analyzer` | Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests... |
 | `antigravity-ad-creative` | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar plat... |
+| `antigravity-ad-creative-video` | Use for ad creative video requests such as “make a video ad”, “create an animated ad”. |
 | `antigravity-add-app-clip` | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site... |
 | `antigravity-address-github-comments` | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CL... |
 | `antigravity-adhx` | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links ... |
@@ -1331,6 +1335,7 @@ Total skills: **4613**
 | `antigravity-advogado-criminal` | Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violenci... |
 | `antigravity-advogado-especialista` | Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes ofic... |
 | `antigravity-aegisops-ai` | Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost ch... |
+| `antigravity-after-effects` | Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut... |
 | `antigravity-agent-creator` | Create custom AI subagents with proper plugin structure, persona generation, and companion routing s... |
 | `antigravity-agent-evals` | Build automated evaluation suites for AI agents using golden datasets, rubrics, and regression gates... |
 | `antigravity-agent-evaluation` | Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or pro... |
@@ -1379,6 +1384,7 @@ Total skills: **4613**
 | `antigravity-ai-agents-architect` | Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning st... |
 | `antigravity-ai-analyzer` | AI驱动的综合健康分析系统，整合多维度健康数据、识别异常模式、整理风险因素、提供一般性健康信息。支持智能问答和AI健康报告生成。 |
 | `antigravity-ai-audiobook-narration` | Install and use the official AI Audiobook Generator package, pinned by digest, for paid hosted work ... |
+| `antigravity-ai-behavior-trees-utility-ai` | Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive comp... |
 | `antigravity-ai-blog-intro-writer` | AI Blog Intro Writer. Use when working with topic and article angle, or article draft. |
 | `antigravity-ai-code-generation-guardrails` | Use when reviewing AI-generated code before merge or execution: plan AST/security checks, isolated b... |
 | `antigravity-ai-code-review-triage` | Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detecti... |
@@ -1430,6 +1436,7 @@ Total skills: **4613**
 | `antigravity-alerting-oncall` | Set up alerting rules, configure on-call rotations, and manage incident response workflows. |
 | `antigravity-algolia-search` | Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and rel... |
 | `antigravity-algorithmic-art` | Algorithmic philosophies are computational aesthetic movements that are then expressed through code.... |
+| `antigravity-alpha-cutout` | Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready anima... |
 | `antigravity-alpha-vantage` | Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic i... |
 | `antigravity-alphasift` | Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and genera... |
 | `antigravity-alternatives-pages` | Create "[Competitor] alternative" and comparison pages for developer tools. Build honest, high-conve... |
@@ -1459,7 +1466,9 @@ Total skills: **4613**
 | `antigravity-animate` | Build purposeful web animations with appropriate tools, easing, duration, interruption, exits, and r... |
 | `antigravity-animate-expo` | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and dev... |
 | `antigravity-animated-github-profile` | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, a... |
+| `antigravity-animated-infographic` | Use for animated infographic requests such as “make an animated infographic”, “create an infographic... |
 | `antigravity-animation-performance` | Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for s... |
+| `antigravity-animation-principles` | Use for animation principles requests such as “make this animation feel natural”, “fix motion that f... |
 | `antigravity-animation-vocabulary` | Name a described animation effect using a reverse-lookup motion glossary. |
 | `antigravity-animejs-animation` | Advanced JavaScript animation library skill for creating complex, high-performance web animations. |
 | `antigravity-announcement-board` | Announcement board: author, category, department, priority, audience, publish and expiry dates, stat... |
@@ -1543,6 +1552,7 @@ Total skills: **4613**
 | `antigravity-article-illustrations` | Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and a... |
 | `antigravity-artifact-yylo` | Capture and retrieve durable YYLO Ledger artifact Records with intentional profiles, payload modes, ... |
 | `antigravity-asana-automation` | Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always s... |
+| `antigravity-ascii-animation` | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or l... |
 | `antigravity-asin-mcp` | Find Amazon ASINs, read current offers and price history, and manage a price watchlist with target-p... |
 | `antigravity-ask-copilot` | Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets w... |
 | `antigravity-ask-human-expert` | Ask real executives and domain experts a question through Instant Expert for a written answer or sho... |
@@ -1564,7 +1574,9 @@ Total skills: **4613**
 | `antigravity-attack-chain` | Authorized multi-stage attack-path planning and orchestration spanning reconnaissance, initial acces... |
 | `antigravity-attack-tree-construction` | Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, ident... |
 | `antigravity-attendance` | Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and ... |
+| `antigravity-audio-design` | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music... |
 | `antigravity-audio-transcriber` | Transform audio recordings into professional Markdown documentation with intelligent summaries using... |
+| `antigravity-audiogram` | Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”. |
 | `antigravity-audit-agent-run-evidence` | Use when an agent, harness, gateway, MCP workflow, or multi-step automation claims completion and th... |
 | `antigravity-audit-context-building` | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulner... |
 | `antigravity-audit-log` | Audit trail register: timestamp, user, module, record, action, field changed, old and new value, and... |
@@ -1774,7 +1786,9 @@ pipelines, and system utilities.... |
 | `antigravity-bdi-mental-states` | This skill should be used when the user asks to "model agent mental states", "implement BDI architec... |
 | `antigravity-bdistill-behavioral-xray` | X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning s... |
 | `antigravity-bdistill-knowledge-extraction` | Extract structured domain knowledge from AI models in-session or from local open-source models via O... |
+| `antigravity-be-delusional` | Rewrite a prompt around a measurable stretch goal, a hard constraint and a verification plan when th... |
 | `antigravity-beachhead-segment` | Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, wi... |
+| `antigravity-beat-sync-editing` | Use for beat sync editing requests such as “cut to the beat”, “fix the pacing”. |
 | `antigravity-beatra` | Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on t... |
 | `antigravity-beatra-ai-video-studio` | Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-vide... |
 | `antigravity-beautiful-prose` | A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use... |
@@ -1787,6 +1801,7 @@ pipelines, and system utilities.... |
 | `antigravity-better-typography` | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, trunc... |
 | `antigravity-better-ui` | Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows,... |
 | `antigravity-better-writing` | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it m... |
+| `antigravity-bevy-ecs` | Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States... |
 | `antigravity-bevy-ecs-expert` | Master Bevy's Entity Component System (ECS) in Rust, covering Systems, Queries, Resources, and paral... |
 | `antigravity-bifrost-gateway` | Run and configure Bifrost, the open-source AI gateway: one OpenAI-compatible API for 20+ LLM provide... |
 | `antigravity-bilig-workpaper` | Use formula-backed WorkPaper JSON and MCP tools for agent spreadsheet tasks without driving Excel or... |
@@ -1797,6 +1812,101 @@ pipelines, and system utilities.... |
 | `antigravity-biome-toolchain` | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from un... |
 | `antigravity-biopython` | Biopython is a comprehensive set of freely available Python tools for biological computation. It pro... |
 | `antigravity-bitbucket-automation` | Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube ... |
+| `antigravity-blender-analog-found-footage-horror` | Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfectio... |
+| `antigravity-blender-animation` | Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera... |
+| `antigravity-blender-anime-style` | Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouett... |
+| `antigravity-blender-apocalypse-worlds` | Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien ... |
+| `antigravity-blender-archviz` | Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composi... |
+| `antigravity-blender-asset-optimization` | Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, namin... |
+| `antigravity-blender-biome-worlds` | Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground... |
+| `antigravity-blender-body-horror-style` | Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral ma... |
+| `antigravity-blender-brutalist-mood` | Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete... |
+| `antigravity-blender-camera-cinematography` | Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot ... |
+| `antigravity-blender-cartoon-style` | Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silh... |
+| `antigravity-blender-character-archetypes` | Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knigh... |
+| `antigravity-blender-character-artist` | AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animatio... |
+| `antigravity-blender-chibi-style` | Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatom... |
+| `antigravity-blender-cloth-sim` | Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and ... |
+| `antigravity-blender-collision-proxy` | Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple col... |
+| `antigravity-blender-comic-book-style` | Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and hi... |
+| `antigravity-blender-compositing` | Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outp... |
+| `antigravity-blender-cosmic-eldritch-horror` | Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossi... |
+| `antigravity-blender-cozy-wholesome-mood` | Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes. |
+| `antigravity-blender-creature-artist` | AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable ana... |
+| `antigravity-blender-dark-gritty-mood` | Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction fo... |
+| `antigravity-blender-director` | Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disc... |
+| `antigravity-blender-dream-surreal-mood` | Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes. |
+| `antigravity-blender-dream-weirdcore-style` | Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, li... |
+| `antigravity-blender-environment-artist` | AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene compos... |
+| `antigravity-blender-export-pipeline` | Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, norm... |
+| `antigravity-blender-fantasy-worlds` | Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and ... |
+| `antigravity-blender-folk-horror-style` | Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and commun... |
+| `antigravity-blender-frutiger-aero-style` | Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimis... |
+| `antigravity-blender-genre-action-combat` | Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and ... |
+| `antigravity-blender-genre-card-party-idle` | Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm ... |
+| `antigravity-blender-genre-metroidvania-roguelike` | Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room mod... |
+| `antigravity-blender-genre-narrative-vn` | Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation ... |
+| `antigravity-blender-genre-open-world-sandbox` | Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, a... |
+| `antigravity-blender-genre-puzzle-platformer` | Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, ... |
+| `antigravity-blender-genre-racing-sports` | Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-sp... |
+| `antigravity-blender-genre-rpg` | Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads an... |
+| `antigravity-blender-genre-shooter` | Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender... |
+| `antigravity-blender-genre-soulslike` | Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire l... |
+| `antigravity-blender-genre-stealth` | Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and c... |
+| `antigravity-blender-genre-strategy-sim` | Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim,... |
+| `antigravity-blender-genre-survival` | Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props... |
+| `antigravity-blender-geometry-nodes` | Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cable... |
+| `antigravity-blender-godot-export` | Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and ... |
+| `antigravity-blender-hair-groom` | Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card wor... |
+| `antigravity-blender-hand-painted-style` | Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and st... |
+| `antigravity-blender-hard-surface` | AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechani... |
+| `antigravity-blender-hd-2d-style` | HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and the... |
+| `antigravity-blender-historical-worlds` | Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viki... |
+| `antigravity-blender-horror-style` | Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla... |
+| `antigravity-blender-indie-horror-aesthetics` | Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporat... |
+| `antigravity-blender-isometric-style` | Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera set... |
+| `antigravity-blender-lighting` | Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volume... |
+| `antigravity-blender-liminal-space-style` | Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong fa... |
+| `antigravity-blender-lod-pipeline` | Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via... |
+| `antigravity-blender-lookdev` | Look development loop for Blender assets combining materials, lighting, camera, and screenshot compa... |
+| `antigravity-blender-lowpoly-style` | Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fa... |
+| `antigravity-blender-manga-style` | Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screenton... |
+| `antigravity-blender-mascot-puppet-horror` | Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/f... |
+| `antigravity-blender-materials` | Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and... |
+| `antigravity-blender-meshy-3d` | Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing m... |
+| `antigravity-blender-minimalist-style` | Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and ... |
+| `antigravity-blender-modeler` | Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scen... |
+| `antigravity-blender-neon-retrofuturism` | Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, c... |
+| `antigravity-blender-noir-style` | Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome... |
+| `antigravity-blender-painterly-style` | Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pig... |
+| `antigravity-blender-physics-sim` | Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris... |
+| `antigravity-blender-pixel-art-style` | Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-r... |
+| `antigravity-blender-procedural-modeling` | Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-f... |
+| `antigravity-blender-prop-artist` | Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable... |
+| `antigravity-blender-psx-horror-style` | PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and p... |
+| `antigravity-blender-qa-review` | Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audi... |
+| `antigravity-blender-realistic-style` | Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, hig... |
+| `antigravity-blender-rendering` | Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, ... |
+| `antigravity-blender-retopology` | Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and... |
+| `antigravity-blender-retro-16bit-style` | Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sp... |
+| `antigravity-blender-retro-8bit-style` | Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constrai... |
+| `antigravity-blender-rigging` | Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, ... |
+| `antigravity-blender-scene-assembly` | Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization,... |
+| `antigravity-blender-sci-fi-punk-worlds` | Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, ... |
+| `antigravity-blender-sculpting` | Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha... |
+| `antigravity-blender-set-dressing` | Set dressing and environmental storytelling placement for interiors and exteriors using prop density... |
+| `antigravity-blender-stop-motion-craft-style` | Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physica... |
+| `antigravity-blender-stylized-style` | Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, ... |
+| `antigravity-blender-texture-workflow` | Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and text... |
+| `antigravity-blender-unity-export` | Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision... |
+| `antigravity-blender-unreal-export` | Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and sk... |
+| `antigravity-blender-uv-workflow` | Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modu... |
+| `antigravity-blender-vector-style` | Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clari... |
+| `antigravity-blender-vegetation-artist` | Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and ... |
+| `antigravity-blender-vehicle-artist` | Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with ... |
+| `antigravity-blender-vfx-fx` | Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX se... |
+| `antigravity-blender-visual-console-eras` | Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, a... |
+| `antigravity-blender-voxel-style` | Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, a... |
 | `antigravity-blitz-copy` | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise... |
 | `antigravity-blitz-seo` | Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant intern... |
 | `antigravity-block-ai-scrapers` | Protect authorized web routes against abusive automation with scoped rate limits, verified crawler h... |
@@ -1854,6 +1964,7 @@ pipelines, and system utilities.... |
 | `antigravity-brand-guidelines-anthropic` | To access Anthropic's official brand identity and style resources, use this skill. |
 | `antigravity-brand-guidelines-community` | Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and ... |
 | `antigravity-brand-kit-print-collateral` | Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode... |
+| `antigravity-brand-motion-guidelines` | Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion s... |
 | `antigravity-brand-perception-psychologist` | Audit visual, verbal, and behavioral brand signals and propose alignment changes when market percept... |
 | `antigravity-brand-templates` | Make an email, page or social image from a team's brand template with Hyper Elements, or write a tem... |
 | `antigravity-brand-vibes` | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into se... |
@@ -1915,14 +2026,17 @@ pipelines, and system utilities.... |
 | `antigravity-calc` | Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice C... |
 | `antigravity-calendly-automation` | Automate Calendly scheduling, event management, invitee tracking, availability checks, and organizat... |
 | `antigravity-calibrate-first` | Measure a dataset's detection floor before reading any trading-signal result, pre-register every tes... |
+| `antigravity-camera-systems` | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with ... |
 | `antigravity-candidate-talent-pool` | Candidate and prospect pool: contact details, experience, skills, consent status and date, referral ... |
 | `antigravity-canonical-tag-checker` | Canonical Tag Checker. Use when working with HTML and page URL, or accessible page URL. |
 | `antigravity-canonical-url-builder` | Canonical URL Builder. Use when working with preferred page URL and duplicate URL variants. |
 | `antigravity-canva-automation` | Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. ... |
 | `antigravity-canvas-design` | These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSE... |
 | `antigravity-capacity-workload-planner` | Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-a... |
+| `antigravity-caption-animation` | Use for caption animation requests such as “add animated captions”, “make TikTok captions”. |
 | `antigravity-capturekit-mcp` | Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary throu... |
 | `antigravity-carbonmark-carbon-retirement` | Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks... |
+| `antigravity-card-game` | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck z... |
 | `antigravity-career-ops` | Open-source AI job search agent for AI coding CLIs: evaluate offers, scan portals, tailor CVs, track... |
 | `antigravity-carrier-relationship-management` | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier perf... |
 | `antigravity-case-review` | Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-t... |
@@ -1941,6 +2055,7 @@ pipelines, and system utilities.... |
 | `antigravity-changelog-automation` | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use... |
 | `antigravity-changelog-entry` | Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or P... |
 | `antigravity-changelog-updates` | Create release notes and product updates that developers actually read and care about. This skill co... |
+| `antigravity-chart-animation` | Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”. |
 | `antigravity-chartquery-mcp` | Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (Z... |
 | `antigravity-chat-widget` | Build a real-time support chat system with a floating widget for users and an admin dashboard for su... |
 | `antigravity-chatcut-video-editor` | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by... |
@@ -1982,10 +2097,12 @@ pipelines, and system utilities.... |
 | `antigravity-claude-win11-speckit-update-skill` | Review updates to GitHub SpecKit on Windows 11 with PowerShell, preserving local templates and custo... |
 | `antigravity-clean-code` | This skill embodies the principles of "Clean Code" by Robert C. Martin (Uncle Bob). Use it to transf... |
 | `antigravity-clean-code-guard` | Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specif... |
+| `antigravity-clearprose-editorial` | Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates a... |
 | `antigravity-clearstream-sec-edgar-xbrl` | Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG ch... |
 | `antigravity-clerk-auth` | Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync |
 | `antigravity-clerk-production` | Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that do... |
 | `antigravity-clickup-automation` | Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team oper... |
+| `antigravity-client-revisions` | Use for client revisions requests such as “stop scope creep”, “limit revision rounds”. |
 | `antigravity-client-secret-exposure-audit` | Audit a deployed web app for secrets exposed to the browser: hardcoded API keys/tokens in JS, secret... |
 | `antigravity-clients-accounts` | Client and account register: contacts, billing address, tax ID and basis, payment terms, invoice tot... |
 | `antigravity-cline-delegate` | Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly requests it, while th... |
@@ -2034,6 +2151,7 @@ pipelines, and system utilities.... |
 | `antigravity-code-showcase-testing-patterns` | Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or r... |
 | `antigravity-code-simplification` | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use wh... |
 | `antigravity-code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving all funct... |
+| `antigravity-code-to-video-cpp` | Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ film... |
 | `antigravity-codebase-audit-pre-push` | Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issue... |
 | `antigravity-codebase-aware-ui-prompts` | Transform product requirements into precise, architecture-preserving UI implementation prompts for C... |
 | `antigravity-codebase-cleanup-deps-audit` | Prepare a dependency cleanup report with direct and transitive risks, license findings, upgrade prio... |
@@ -2050,6 +2168,7 @@ pipelines, and system utilities.... |
 | `antigravity-codex-subagent` | Launch Codex CLI as an isolated subagent for bounded coding, review, or verification tasks. |
 | `antigravity-cohesivity` | Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, L... |
 | `antigravity-cold-email` | Write B2B cold emails and follow-up sequences that earn replies. Use when creating outbound prospect... |
+| `antigravity-color-motion` | Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient b... |
 | `antigravity-comfyui-gateway` | REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rat... |
 | `antigravity-commandcode-delegate` | Delegate coding tasks to the Command Code CLI (`cmd`) only when the user explicitly requests it, whi... |
 | `antigravity-comment-to-dm-cta` | Plan the "Comment KEYWORD" CTA of an Instagram Reel (keyword, overlay, caption, DM copy), then, afte... |
@@ -2127,6 +2246,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-copywriting-psychologist` | Write or revise conversion copy using audience awareness, motivations, and credible proof when ads, ... |
 | `antigravity-core-components` | Adapt an existing project component library and design tokens to a UI change; inspect real exports, ... |
 | `antigravity-cost-optimization` | Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP. |
+| `antigravity-countdown-video` | Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat. |
 | `antigravity-coupler-marketing-analytics` | Analyze cross-channel marketing performance from live Coupler.io data through its hosted MCP server:... |
 | `antigravity-course-upskilling-requests` | Training request register: course, provider, cost, duration, budget line, the three approval steps, ... |
 | `antigravity-court` | Put an idea on trial: a prosecutor and a defense Claude argue, 12 juror sub-agents vote independentl... |
@@ -2136,14 +2256,17 @@ consistency, and correctness. Use after setu... |
 | `antigravity-create-branch` | Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new b... |
 | `antigravity-create-canvas` | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. |
 | `antigravity-create-design-md` | Create or update DESIGN.md from an existing product repository or public site, grounding design toke... |
+| `antigravity-create-game-assets` | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, ti... |
 | `antigravity-create-issue-gate` | Use when starting a new implementation task and an issue must be created with strict acceptance crit... |
 | `antigravity-create-pr` | Alias for pr-writer. Use when users explicitly ask for "create-pr" or reference the legacy skill nam... |
+| `antigravity-creative-brief` | Use for creative brief requests such as “write a creative brief”, “build a motion brief”. |
 | `antigravity-creative-psychology-hooks` | Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid... |
 | `antigravity-cred-omega` | CISO operacional enterprise para gestao total de credenciais e segredos. |
 | `antigravity-credit-cycle-analysis` | Debtor and creditor credit-cycle analysis: weighted collection or payment days, ageing buckets, cred... |
 | `antigravity-crewai` | Design role-based agents, tasks, crews, and flows with CrewAI. |
 | `antigravity-cro` | When the user wants to optimize, improve, or increase conversions on any marketing page or form — in... |
 | `antigravity-cron-doctor` | Diagnose and validate cron expressions before they ship. Catches the five silent death-traps: imposs... |
+| `antigravity-cross-border-landed-cost-2026` | Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare threshol... |
 | `antigravity-cross-chain-relayer-audit` | Cross-chain relayer bridge audit register: message hash verifications, replay protection nonces, val... |
 | `antigravity-cross-platform-contract-propagation-audit` | Use when auditing whether a field, enum, flag, or API contract propagates consistently across storag... |
 | `antigravity-cross-source-metric-reconciliation` | Use when two systems report different values for the same business metric and you must decide which ... |
@@ -2169,6 +2292,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-culture-retention` | Employee survey and retention register: engagement, growth, happiness, work-life balance and manager... |
 | `antigravity-curlshot` | Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the... |
 | `antigravity-cursor-delegate` | Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when the user explicitly request... |
+| `antigravity-cursor-rig` | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like ... |
 | `antigravity-customer-journey` | Map five customer awareness stages to realistic search queries, answer-engine prompts and content de... |
 | `antigravity-customer-psychographic-profiler` | Build an evidence-grounded customer profile of motivations, fears, identity, and trust barriers befo... |
 | `antigravity-customer-research` | When the user wants to conduct, analyze, or synthesize customer research. |
@@ -2238,6 +2362,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-defi-protocol-templates` | Implement DeFi protocols with educational templates for staking, AMMs, governance, and lending syste... |
 | `antigravity-defi-yield-strategy-allocator` | Multi-vault automated yield strategy allocation register: APY benchmarks, impermanent loss risk tier... |
 | `antigravity-define-my-content-pillars` | Find the three to five subjects someone can post about repeatedly, from what they have published and... |
+| `antigravity-defold-core` | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messagi... |
 | `antigravity-defuddle` | Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to... |
 | `antigravity-dei-dashboard` | Diversity, equity and inclusion dashboard: metric by department and period, value against target, gr... |
 | `antigravity-deja-handoff` | Build a structured continuation brief from a past local coding session so another AI coding agent ca... |
@@ -2305,8 +2430,10 @@ consistency, and correctness. Use after setu... |
 | `antigravity-devrel-content` | When the user wants to create technical content for developers including blog posts, tutorials, and ... |
 | `antigravity-diagnose-android-overheating` | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or a... |
 | `antigravity-diagnosing-bugs` | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug t... |
+| `antigravity-diagram-animation` | Use for diagram animation requests such as “animate this diagram”, “build a flowchart that reveals s... |
 | `antigravity-diagram-generator` | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or exis... |
 | `antigravity-dialectic-citation-guard` | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hall... |
+| `antigravity-dialogue-systems` | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines,... |
 | `antigravity-diary` | Append a private daily project log. Use optional cross-project summaries, Notion sync or Obsidian ba... |
 | `antigravity-diff-marketing` | Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social ... |
 | `antigravity-differential-review` | Security-focused code review for PRs, commits, and diffs. |
@@ -2382,6 +2509,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-eas-simulator` | Run and interact with a remote iOS simulator or Android emulator on EAS infrastructure when local de... |
 | `antigravity-eas-update-insights` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload... |
 | `antigravity-eas-workflows` | Use when writing or reviewing Expo EAS workflow YAML: inspect current schema and job syntax, validat... |
+| `antigravity-ebitengine-game` | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-... |
 | `antigravity-ebpf-observability` | Use eBPF for deep kernel-level observability — trace syscalls, network flows, and application behavi... |
 | `antigravity-ecl-harness-engineer` | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, l... |
 | `antigravity-ecommerce-listing-image-set` | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted wor... |
@@ -2468,6 +2596,8 @@ consistency, and correctness. Use after setu... |
 | `antigravity-experimental-thesis-supreme` | Plan or review a quantitative empirical thesis, from study design and sample size to reproducible an... |
 | `antigravity-explain-interface` | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
 | `antigravity-explain-like-socrates` | Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help un... |
+| `antigravity-explainer-video` | Use for explainer video requests such as “make an explainer video”, “a 30-second explainer”. |
+| `antigravity-exploded-view` | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged explo... |
 | `antigravity-expo-animation` | Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a ... |
 | `antigravity-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
 | `antigravity-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentio... |
@@ -2581,6 +2711,8 @@ consistency, and correctness. Use after setu... |
 | `antigravity-fp-ts-pragmatic` | A practical, jargon-free guide to fp-ts functional programming - the 80/20 approach that gets result... |
 | `antigravity-fp-ts-react` | Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Use when buildin... |
 | `antigravity-fp-types-ref` | Quick reference for fp-ts types. Use when user asks which type to use, needs Option/Either/Task deci... |
+| `antigravity-fps-shooter` | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage fall... |
+| `antigravity-frame-capture` | Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfec... |
 | `antigravity-framework-migration-code-migrate` | You are a code migration expert specializing in transitioning codebases between frameworks, language... |
 | `antigravity-framework-migration-deps-upgrade` | You are a dependency management expert specializing in safe, incremental upgrades of project depende... |
 | `antigravity-framework-migration-legacy-modernize` | Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gr... |
@@ -2610,7 +2742,14 @@ consistency, and correctness. Use after setu... |
 | `antigravity-full-output-enforcement` | Use when a task requires exhaustive unabridged output, complete files, or strict prevention of place... |
 | `antigravity-full-stack-orchestration-full-stack-feature` | Deliver a feature spanning an API and its consuming UI. Agree on the contract, test client and serve... |
 | `antigravity-fxmacrodata` | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates... |
+| `antigravity-game-ai` | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perce... |
 | `antigravity-game-development` | Game development orchestrator. Routes by platform, dimension, and engine fit (web 2D/3D, hybrid DOM+... |
+| `antigravity-game-docs` | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature not... |
+| `antigravity-game-feel` | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, ... |
+| `antigravity-game-jam` | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock,... |
+| `antigravity-game-ui-ux` | Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, ga... |
+| `antigravity-gamedev-performance-optimization` | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs G... |
+| `antigravity-gamedev-router` | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, E... |
 | `antigravity-gamification-engine` | Gamification points register: player and department, points balance and points earned this month, le... |
 | `antigravity-gbp-local-seo-intent` | Google Business Profile register: element, primary and supporting keywords, search intent, landing p... |
 | `antigravity-gcp-audit-logs` | Review Google Cloud Audit Logs, Data Access settings and export sinks. Use for Cloud Logging queries... |
@@ -2633,6 +2772,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-gemini-omni-flash-api` | Use this skill for generative video editing, text-to-video, image-referenced video generation, and f... |
 | `antigravity-geminiignore-finops` | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction... |
 | `antigravity-generate-nanobanana` | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Fla... |
+| `antigravity-generative-illustration` | Animate an original illustration with procedural shapes and layered motion while keeping its composi... |
 | `antigravity-geo-audit` | Full website GEO+SEO audit with parallel subagent delegation. |
 | `antigravity-geo-brand-mentions` | Brand mention and authority scanner for AI visibility. |
 | `antigravity-geo-citability` | AI citability scoring and optimization. |
@@ -2677,6 +2817,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-git-commit-message` | Generates conventional-commit messages from staged changes: type prefix + English imperative subject... |
 | `antigravity-git-hooks-automation` | Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code ... |
 | `antigravity-git-lfs-pointer-payload-audit` | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local pay... |
+| `antigravity-git-name-status-path-parsing` | Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change r... |
 | `antigravity-git-pr-review` | Generate a concise and structured PR description from commit history with minimal token usage |
 | `antigravity-git-pr-workflows-git-workflow` | Orchestrate review, tests, commits, branch pushes, and pull-request creation with parallel agents. U... |
 | `antigravity-git-pr-workflows-onboard` | You are an **expert onboarding specialist and knowledge transfer architect** with deep experience in... |
@@ -2723,8 +2864,26 @@ consistency, and correctness. Use after setu... |
 | `antigravity-goal-analyzer` | 分析健康目标数据、识别目标模式、评估目标进度,并提供个性化目标管理建议。支持与营养、运动、睡眠等健康数据的关联分析。 |
 | `antigravity-goal-instruction-writer` | Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, propo... |
 | `antigravity-goal-loop` | Draft and explain persistent goal-loop prompts for long-running agent work with clear stop condition... |
+| `antigravity-godogen-asset-gen` | Generate assets for a game, a video or any other project: images, transparent sprites and animated G... |
+| `antigravity-godogen-engine-guide` | Building on Godot 4 (C# or GDScript), Bevy, Babylon.js, three.js or HTML: which to choose, installin... |
+| `antigravity-godot-2d-movement` | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion... |
+| `antigravity-godot-3d-essentials` | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardM... |
 | `antigravity-godot-4-migration` | Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax change... |
+| `antigravity-godot-animation` | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create... |
+| `antigravity-godot-audio` | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, poly... |
+| `antigravity-godot-csharp` | C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], sig... |
+| `antigravity-godot-export` | Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line... |
+| `antigravity-godot-gdscript` | GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3... |
+| `antigravity-godot-gdscript-headless-testing` | Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on fa... |
 | `antigravity-godot-gdscript-patterns` | Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use wh... |
+| `antigravity-godot-multiplayer` | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and Mul... |
+| `antigravity-godot-nodes-scenes` | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for br... |
+| `antigravity-godot-physics` | Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals... |
+| `antigravity-godot-resources` | Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shar... |
+| `antigravity-godot-shaders` | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins... |
+| `antigravity-godot-signals-groups` | Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred co... |
+| `antigravity-godot-tilemap` | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling an... |
+| `antigravity-godot-ui-control` | Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighb... |
 | `antigravity-golang-pro` | Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production... |
 | `antigravity-google-analytics-automation` | Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funn... |
 | `antigravity-google-calendar-automation` | Plan and perform authorized Google Calendar workflows through an existing authenticated integration;... |
@@ -2755,6 +2914,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-growth-engine` | Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketin... |
 | `antigravity-growth-loops` | Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, ref... |
 | `antigravity-grpc-golang` | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designi... |
+| `antigravity-gsap-web` | Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”. |
 | `antigravity-guardrail-hooks` | An agent keeps breaking a rule ('it did it again', 'make this impossible', 'add a hook', 'my hook di... |
 | `antigravity-guest-post-price-check` | Price a guest post on a given site across link-building marketplaces before buying, and find sites b... |
 | `antigravity-guest-posting-opportunity-finder` | Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list. |
@@ -2956,6 +3116,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-ingest-youtube` | Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subtitle discovery, VTT ... |
 | `antigravity-inline-svg-fragment-ids` | Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance ID... |
 | `antigravity-inngest` | Inngest expert for serverless-first background jobs, event-driven workflows, and durable execution w... |
+| `antigravity-input-systems` | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered... |
 | `antigravity-instagram` | Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, ... |
 | `antigravity-instagram-automation` | Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insight... |
 | `antigravity-instructree` | Map, explain, and lint repository-scoped coding-agent instructions before changing code. |
@@ -2986,15 +3147,19 @@ consistency, and correctness. Use after setu... |
 | `antigravity-ios-redteam-pipeline` | End-to-end iOS red-team pipeline |
 | `antigravity-ios-review` | Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, ... |
 | `antigravity-ios-screens` | Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions ... |
+| `antigravity-iskillz` | Turn API docs (markdown, e.g. a mkdocs site, from a git repo or a local folder) into an installable ... |
 | `antigravity-iso27001-compliance` | Implement ISO 27001 Information Security Management System. Configure ISMS controls and risk managem... |
+| `antigravity-isometric-animation` | Use for isometric animation requests such as “make an isometric animation”, “build a 2.5D isometric ... |
 | `antigravity-issue-grievance-tracker` | Grievance register: issue type, raised by or anonymous, person or team concerned, department, date r... |
 | `antigravity-issues` | Interact with GitHub issues - create, list, and view issues. |
 | `antigravity-istio-traffic-management` | Comprehensive guide to Istio traffic management for production service mesh deployments. |
 | `antigravity-it-manager-hospital` | World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/... |
 | `antigravity-it-manager-pro` | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human... |
+| `antigravity-itch-publish` | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channe... |
 | `antigravity-iterate-pr` | Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or c... |
 | `antigravity-itil-expert` | Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native gover... |
 | `antigravity-java-pro` | Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Ex... |
+| `antigravity-javascript-animation` | Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation w... |
 | `antigravity-javascript-mastery` | 33+ essential JavaScript concepts every developer should know, inspired by [33-js-concepts](https://... |
 | `antigravity-javascript-pro` | Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops,... |
 | `antigravity-javascript-testing-patterns` | Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript applications... |
@@ -3034,7 +3199,9 @@ consistency, and correctness. Use after setu... |
 | `antigravity-keyword-roi-calculator` | Keyword ROI Calculator. Use when working with traffic estimate, conversion rate, value per conversio... |
 | `antigravity-keyword-share-estimator` | Keyword Share Estimator. Use when working with comparable visibility values for your domain and sele... |
 | `antigravity-keyword-suggestion-tool` | Keyword Suggestion Tool. Use when working with seed topic. |
+| `antigravity-kickinpon` | Compare public Kickinpon workflows by phase, check reported compatibility and prepare a local plan b... |
 | `antigravity-kimi-delegate` | Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user explicitly requests it, while... |
+| `antigravity-kinetic-typography` | Use for kinetic typography requests such as “animate a headline”, “make a kinetic typography video”. |
 | `antigravity-klaviyo-automation` | Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign message... |
 | `antigravity-knowledge-base` | Knowledge base register: article title, category, department, owner, tags, summary, linked SOP, audi... |
 | `antigravity-korean-text-qa` | Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spa... |
@@ -3069,6 +3236,38 @@ consistency, and correctness. Use after setu... |
 | `antigravity-latex-paper-conversion` | This skill should be used when the user asks to convert an academic paper in LaTeX from one format (... |
 | `antigravity-launch-check` | Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebas... |
 | `antigravity-launch-strategy` | You are an expert in SaaS product launches and feature announcements. Your goal is to help users pla... |
+| `antigravity-launch-video` | Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”. |
+| `antigravity-layer-guard` | Set up Layer Guard for AI coding tools when the user wants to reject misplaced new files before a wr... |
+| `antigravity-ldraw-aircraft` | Builds aircraft in any style: brief and datums, choosing a style, airframe topology (fuselage, wings... |
+| `antigravity-ldraw-animals-and-objects` | Design recognizable LDraw animals and objects from silhouette, joint placement and distinctive small... |
+| `antigravity-ldraw-buildings` | Builds buildings and streetscapes: the Copper Lane parameterized bookshop and house (storeys, roofs,... |
+| `antigravity-ldraw-cli-contracts` | CLI and output contracts: setup, review artifacts and failure behaviour, construction manuals (manua... |
+| `antigravity-ldraw-commands` | Choose an LDraw Nova command to find parts, inspect colors, build, validate or finalize a model. |
+| `antigravity-ldraw-connectors-and-snapping` | Connector evidence and snapping: LDCad shadow-library connectors loaded through pyldraw3, discoverin... |
+| `antigravity-ldraw-design-models` | Designs recognizable, varied models from a brief: silhouette and defining parts first, dedicated par... |
+| `antigravity-ldraw-engines` | Model piston and crank motion in a brick engine and check alignment through a full cycle. |
+| `antigravity-ldraw-find-constructions-and-parts` | Research before and during planning: find construction lessons with knowledge search and knowledge s... |
+| `antigravity-ldraw-fix-build-errors` | Reads and acts on build, review and validate diagnostics: checks_passed, errors with their placement... |
+| `antigravity-ldraw-flexible-parts` | Builds and repairs mounted flexible parts with LSynth: hoses, pneumatic tubes, cables, bands, chains... |
+| `antigravity-ldraw-format` | LDraw records, transforms and specification sources: line types 0-5 syntax, transform matrices and c... |
+| `antigravity-ldraw-inspection-boards` | Lay out multiple LDraw inspection views on a consistent board to compare pivots, colors and assembli... |
+| `antigravity-ldraw-lifts-and-linkages` | Technic lifts, links and indexed controls: orientation-preserving (parallelogram) lifts, paddles, pa... |
+| `antigravity-ldraw-motion-studies` | Mechanism relations and the optional motion study: interface graphs, partitioning by rigidity, choos... |
+| `antigravity-ldraw-nova` | Build and visually check a brick model from a brief with LDraw Nova, including a parts list, assembl... |
+| `antigravity-ldraw-pivots-and-connections` | Inspect brick connections and test candidate pivots with fixed-camera images at several angles. |
+| `antigravity-ldraw-ports-and-contracts` | Define mechanical interfaces for Technic modules and verify their joint contracts during assembly. |
+| `antigravity-ldraw-recipes-and-python` | Use Python and LDraw Xray recipes to highlight parts, ghost assemblies and inspect build steps. |
+| `antigravity-ldraw-reference` | Reference for the ldraw-nova command line and file formats: every ./ldraw-agent command and option, ... |
+| `antigravity-ldraw-render-views` | Renders a model or section with ldraw-xray render: --section, --view (home front back left right top... |
+| `antigravity-ldraw-review-and-deliver` | Reviews a built model visually and delivers it: review PLAN --outdir (BOM, previews, --views, --draf... |
+| `antigravity-ldraw-snot-construction` | Builds sideways (SNOT, studs not on top), the default construction for new models: choose a support ... |
+| `antigravity-ldraw-spacecraft` | Design an LDraw spacecraft around its silhouette, engine placement, cockpit and modular hull. |
+| `antigravity-ldraw-suspension-steering` | Check the motion of a brick steering rack or suspension through its range of travel. |
+| `antigravity-ldraw-technic` | Builds Technic models (beams, liftarms, pins, axles, gears, wheels) by naming ports: frame first, th... |
+| `antigravity-ldraw-transmissions` | Design and check a Technic gear train, including shaft spacing, ratios and support for worm drives. |
+| `antigravity-ldraw-vehicles` | Plan an LDraw vehicle around the wheelbase and body outline, then review the proportions and dedicat... |
+| `antigravity-ldraw-write-plans` | Writes model.plan.json (or a generate.py that emits it): sections, steps and placements with id, ref... |
+| `antigravity-ldraw-xray` | Inspect a brick model in LeoCAD with cutaways, stud maps, exploded views and pose comparisons. |
 | `antigravity-lead-magnets` | Plan and optimize lead magnets for email capture and lead generation. Use when designing gated conte... |
 | `antigravity-lead-signals` | Find and qualify public buying signals through Treg, rank fitting business accounts and optionally e... |
 | `antigravity-learn` | Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, ex... |
@@ -3087,6 +3286,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-leiloeiro-risco` | Analise de risco em leiloes de imoveis. Score 40 pontos, riscos juridicos/financeiros/operacionais, ... |
 | `antigravity-lemmaly` | Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, ... |
 | `antigravity-lesson-generator` | Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcar... |
+| `antigravity-level-design` | Engine-neutral level design with Godot checks: player metrics from the real controller, key and abil... |
 | `antigravity-lex` | Structured research aid for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding... |
 | `antigravity-lightning-architecture-review` | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze L... |
 | `antigravity-lightning-channel-factories` | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures,... |
@@ -3150,6 +3350,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-logic-review` | Find logic bugs in a single file or function via semi-formal execution tracing (Premises → Trace → D... |
 | `antigravity-logistics-exception-management` | Triage freight delays, damage, shortages, loss and carrier disputes; prepare evidence, recovery opti... |
 | `antigravity-lognorm` | Work a site's SEO and AI-visibility (GEO) backlog through the hosted LogNorm MCP server: audits, fix... |
+| `antigravity-logo-animation` | Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”. |
 | `antigravity-logo-image-design` | Brand asset register: asset type, format, dimensions and aspect ratio, colour mode, background varia... |
 | `antigravity-logo-to-stickers` | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories a... |
 | `antigravity-loki-logging` | Configure Grafana Loki for log aggregation and analysis. |
@@ -3169,7 +3370,10 @@ consistency, and correctness. Use after setu... |
 | `antigravity-loopy` | Discover, find, compare, audit, repair, adapt, craft, run, debrief, and prepare repeatable AI-agent ... |
 | `antigravity-lore` | Markdown project memory for AI agents. Use for decisions, architecture, conventions, monorepo scopes... |
 | `antigravity-loss-aversion-designer` | Compare gain and loss framing and describe credible costs of inaction when an offer needs urgency wi... |
+| `antigravity-lottie-animation` | Use for lottie animation requests such as “add a Lottie animation”, “play a .lottie or .json animati... |
 | `antigravity-lovable-cleanup` | Audits and strips Lovable scaffolding from Vite + React projects — removes lovable-tagger, swaps pla... |
+| `antigravity-love2d-core` | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp ... |
+| `antigravity-lower-thirds` | Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminde... |
 | `antigravity-luci` | Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts vi... |
 | `antigravity-lumify-odds` | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting split... |
 | `antigravity-lurkapi-ad-research` | Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via L... |
@@ -3229,6 +3433,8 @@ splash language, makepad script, m... |
 | `antigravity-malware-analyst` | Expert malware analyst specializing in defensive malware research, threat intelligence, and incident... |
 | `antigravity-manage-skills` | Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor... |
 | `antigravity-manifest` | Install and configure the Manifest observability plugin for your agents. Use when setting up telemet... |
+| `antigravity-manim` | Use for manim requests such as “make a math animation”, “animate an equation”. |
+| `antigravity-map-animation` | Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”. |
 | `antigravity-markdown-rendering` | Open Markdown reliably in cmux panes and recover from blank rendered surfaces. |
 | `antigravity-market-segments` | Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and produ... |
 | `antigravity-market-sizing-analysis` | Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceabl... |
@@ -3261,11 +3467,13 @@ splash language, makepad script, m... |
 | `antigravity-mcp-builder-ms` | Use this skill when building MCP servers to integrate external APIs or services, whether in Python (... |
 | `antigravity-mcp-config-guard` | Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages... |
 | `antigravity-mcp-dependency-drift-audit` | Statically audit MCP configs for mutable npm/npx package references before approval or CI, without e... |
+| `antigravity-mcp-ledger-blitz` | Audit MCP and agent skill manifests, check directory listings for duplicates and prepare a per-desti... |
 | `antigravity-mcp-registry-lint` | Lint an MCP Registry manifest before publication. |
 | `antigravity-mcp-server` | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a d... |
 | `antigravity-mcp-server-security` | Secure Model Context Protocol (MCP) servers with transport encryption, tool authorization, input val... |
 | `antigravity-mcp-tool-developer` | Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with T... |
 | `antigravity-mcp-wire-check` | Check MCP initialization and tool listing before integrating an endpoint. |
+| `antigravity-mcpmails-physical` | Quote USPS routes, verify addresses, proof designs, and mail physical postcards, letters, Certified ... |
 | `antigravity-md2video-audio` | Convert Markdown documents into narrated MP4 videos with synchronized visuals and voice narration. |
 | `antigravity-mdm-device-management` | Manage and secure company devices with MDM solutions |
 | `antigravity-mdpr-skill` | Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic re... |
@@ -3289,6 +3497,7 @@ splash language, makepad script, m... |
 | `antigravity-meta-tag-generator` | Meta Tag Generator. Use when working with page summary, URL and optional brand or social image. |
 | `antigravity-metasploit-framework` | ⚠️ AUTHORIZED USE ONLY > This skill is for educational purposes or authorized security assessments o... |
 | `antigravity-meteora-dlmm-pool-screening` | Screen and rank Meteora DLMM pools for LP quality using public Meteora APIs (fee/TVL, bin step, orga... |
+| `antigravity-micro-interaction` | Use for micro interaction requests such as “add a hover/press effect”, “animate a toggle or switch”. |
 | `antigravity-micro-saas-launcher` | Expert in launching small, focused SaaS products fast - the indie hacker approach to building profit... |
 | `antigravity-microservices-patterns` | Master microservices architecture patterns including service boundaries, inter-service communication... |
 | `antigravity-microsoft-azure-webjobs-extensions-authentication-events-dotnet` | Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authenticati... |
@@ -3344,10 +3553,15 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-monte-carlo-validation-notebook` | Generates SQL validation notebooks for dbt PR changes with before/after comparison queries. |
 | `antigravity-monthly-closing-statements` | Monthly closing register: period dates, cash/bank/party/inventory/TDS reconciliation flags, profit, ... |
 | `antigravity-moodle-external-api-development` | This skill guides you through creating custom external web service APIs for Moodle LMS, following Mo... |
+| `antigravity-motion-art-direction` | Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art dir... |
+| `antigravity-motion-assets` | Plans and generates the images and video clips an animated website needs with AI image and video mod... |
+| `antigravity-motion-background` | Use for motion background requests such as “add an animated background”, “build a mesh/gradient back... |
+| `antigravity-motion-pricing` | Use for motion pricing requests such as “quote a motion project”, “estimate this animation job”. |
 | `antigravity-movekit` | Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and bui... |
 | `antigravity-movie-coupon` | Fetch movie ticket coupons from platforms like Taopiaopiao and Maoyan. Returns coupon links and QR c... |
 | `antigravity-moyu` | Anti-over-engineering guardrail that activates when an AI coding agent expands scope, adds abstracti... |
 | `antigravity-mqtt5-session-recovery-testing` | Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture... |
+| `antigravity-mt5-backtest-ecn-auditor` | Audit local MetaTrader 5 Strategy Tester HTML reports for zero-commission bias, ECN fee drag, martin... |
 | `antigravity-mtls-configuration` | Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing z... |
 | `antigravity-muapi-media` | Generate images and videos with MuAPI's schema-driven asynchronous media API while protecting keys, ... |
 | `antigravity-multi-advisor` | Conselho de especialistas — consulta multiplos agentes do ecossistema em paralelo para analise multi... |
@@ -3550,6 +3764,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-overleaf-collaboration` | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Us... |
 | `antigravity-page-cro` | Analyze and optimize individual pages for conversion performance. |
 | `antigravity-page-speed-score-simulator` | Page Speed Score Simulator. Use when working with performance report or explicit hypothetical perfor... |
+| `antigravity-page-transition-animation` | Use for page transition animation requests such as “animate page or route transitions”, “add a page ... |
 | `antigravity-pagerduty-automation` | Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation ... |
 | `antigravity-pagespeed-enhancer` | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — ... |
 | `antigravity-paid-ads` | You are an expert performance marketer who verifies available authorized account access before takin... |
@@ -3561,6 +3776,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-parallel-search-mcp` | Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses ... |
 | `antigravity-parasite-and-pr` | Prepare review-ready press, community and social syndication drafts around a verified launch or benc... |
 | `antigravity-parcel-coupon` | Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping... |
+| `antigravity-particle-system` | Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks... |
 | `antigravity-party-ledger-reconciliation` | Party ledger reconciliation: party type, name and PAN/VAT, ledger against statement balance, differe... |
 | `antigravity-party-planning` | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyP... |
 | `antigravity-patch-diff-exploit` | Locate vulnerability fixes in vendor patches, diff binaries across versions, and build N-day PoCs. A... |
@@ -3595,10 +3811,14 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-personal-tool-builder` | Expert in building custom tools that solve your own problems first. The best products often start as... |
 | `antigravity-petty-cash-management` | Petty cash register: entry number, date and type, payee and purpose, cash in and out, running balanc... |
 | `antigravity-phase-gated-debugging` | Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root caus... |
+| `antigravity-phaser-arcade-physics` | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, gr... |
+| `antigravity-phaser-core` | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader... |
+| `antigravity-photo-slideshow` | Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”. |
 | `antigravity-photographing-software` | Create photographic software visuals by compositing real UI into device screens with a physical came... |
 | `antigravity-photopea-embedded-editor` | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, laye... |
 | `antigravity-php-pro` | Write idiomatic PHP code with generators, iterators, SPL data
 structures, and modern OOP features. U... |
+| `antigravity-physics-tuning` | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunne... |
 | `antigravity-pi-custom-model` | Register custom Pi Agent model slugs so saved OpenRouter variants resolve correctly. |
 | `antigravity-pi-delegate` | Delegate coding tasks to the Pi coding agent CLI (`pi`) only when the user explicitly requests it, w... |
 | `antigravity-pi-web-search` | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. |
@@ -3610,6 +3830,7 @@ structures, and modern OOP features. U... |
 | `antigravity-pipedrive-automation` | Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and p... |
 | `antigravity-pitch-psychologist` | Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when ... |
 | `antigravity-pixeltable` | Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-cal... |
+| `antigravity-pixijs-rendering` | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Containe... |
 | `antigravity-pkg-config-static-link-closure-testing` | Check emitted public and static library flags and verify a separate consumer links against a package... |
 | `antigravity-placecall` | Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, t... |
 | `antigravity-plaid-fintech` | Expert patterns for Plaid API integration including Link token flows, transactions sync, identity ve... |
@@ -3620,6 +3841,7 @@ structures, and modern OOP features. U... |
 | `antigravity-planning-and-task-breakdown` | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break wor... |
 | `antigravity-planning-with-files` | Work like Manus: Use persistent markdown files as your "working memory on disk." |
 | `antigravity-platform-engineering` | Build internal developer platforms (IDPs) with self-service infrastructure, golden paths, and develo... |
+| `antigravity-platformer` | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall ... |
 | `antigravity-playwright-java` | Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object ... |
 | `antigravity-playwright-skill` | Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow te... |
 | `antigravity-plc-program-design` | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix... |
@@ -3654,6 +3876,10 @@ structures, and modern OOP features. U... |
 | `antigravity-postmark-automation` | Automate Postmark email delivery tasks via Rube MCP (Composio): send templated emails, manage templa... |
 | `antigravity-postmortem-writing` | Comprehensive guide to writing effective, blameless postmortems that drive organizational learning a... |
 | `antigravity-power-user-cultivation` | When the user wants to identify and nurture developer advocates, build champion programs, or turn ac... |
+| `antigravity-powershell-json-timestamp-roundtrip` | Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicit... |
+| `antigravity-powershell-native-exit-propagation` | Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Prese... |
+| `antigravity-powershell-process-argument-list` | Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process argu... |
+| `antigravity-powershell-whatif-child-process` | Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execu... |
 | `antigravity-powershell-windows` | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
 | `antigravity-ppl-personal-crm` | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log inte... |
 | `antigravity-pptx-deck-creation` | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset g... |
@@ -3664,6 +3890,7 @@ structures, and modern OOP features. U... |
 | `antigravity-pre-ship-gate` | A ship gate that runs before any production deploy: checks the silent failure modes that make a depl... |
 | `antigravity-premium-3d-website` | Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, phys... |
 | `antigravity-presentation-deck` | Build an evidence-linked slide register after context-first intake. Use when an SME needs a presenta... |
+| `antigravity-presentation-video` | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into... |
 | `antigravity-price-psychology-strategist` | Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness witho... |
 | `antigravity-pricing` | When the user wants help with pricing decisions, packaging, or monetization strategy. |
 | `antigravity-pricing-strategy` | Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, ... |
@@ -3674,8 +3901,10 @@ structures, and modern OOP features. U... |
 | `antigravity-pro-launch` | Build an app or product from 0 to 1, taste-first, with phase gates: references, naming, style frames... |
 | `antigravity-pro-motion` | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film... |
 | `antigravity-probation-tracker` | Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score an... |
+| `antigravity-procedural-gen` | Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon la... |
 | `antigravity-product-analytics` | Adding analytics, session recordings, heatmaps, 'what did users do', Clarity or PostHog: behaviour a... |
 | `antigravity-product-decision-agent` | 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默... |
+| `antigravity-product-demo-video` | Use for product demo video requests such as “make a product demo video”, “create an app demo video”. |
 | `antigravity-product-description-generator` | Product Description Generator. Use when working with verified product features and intended buyer. |
 | `antigravity-product-design` | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprie... |
 | `antigravity-product-design-harness` | Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or... |
@@ -3708,6 +3937,7 @@ structures, and modern OOP features. U... |
 | `antigravity-prometheus-alert-rule-testing` | Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing st... |
 | `antigravity-prometheus-configuration` | Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules. |
 | `antigravity-prometheus-grafana` | Set up metrics collection and visualization with Prometheus and Grafana. |
+| `antigravity-promo-video` | Use for promo video requests such as “make a sale video”, “create a promo video”. |
 | `antigravity-promotion-upgrade-requests` | Promotion register: current and requested role and grade, justification, OKR and behaviour scores, t... |
 | `antigravity-prompt-caching` | Caching strategies for LLM prompts including Anthropic prompt caching, response caching, and CAG (Ca... |
 | `antigravity-prompt-engineer` | Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES... |
@@ -3722,6 +3952,7 @@ structures, and modern OOP features. U... |
 | `antigravity-protocol-reverse` | Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, ... |
 | `antigravity-protocol-reverse-engineering` | Comprehensive techniques for capturing, analyzing, and documenting network protocols for security re... |
 | `antigravity-prototype` | Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic... |
+| `antigravity-prototype-fast` | Builds a throwaway playable prototype in about an hour to answer one question, usually "is this mech... |
 | `antigravity-public-relations` | When the user wants help with public relations, earned media, press coverage, journalist outreach, o... |
 | `antigravity-publora-social-posting` | Draft, schedule or publish one post to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, B... |
 | `antigravity-pubmed-database` | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, ... |
@@ -3729,11 +3960,13 @@ structures, and modern OOP features. U... |
 | `antigravity-puppeteer-skill` | Generates Puppeteer scripts for browser automation, scraping, and PDF generation. Triggers on: "Pupp... |
 | `antigravity-purchase-accounting` | Purchase register: supplier, invoice, gross amount, VAT and TDS, net payable, ledger account and pay... |
 | `antigravity-push-skill-to-github` | Commit and push skill changes to the configured skills repository after review and validation. |
+| `antigravity-puzzle` | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solutio... |
 | `antigravity-puzzle-activity-planner` | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links |
 | `antigravity-pwn-chain` | Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, lib... |
 | `antigravity-pyarrow-parquet-datasets` | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition... |
 | `antigravity-pydantic-ai` | Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependenc... |
 | `antigravity-pydantic-models-py` | Create Pydantic models following the multi-model pattern for clean API contracts. |
+| `antigravity-pygame-core` | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop... |
 | `antigravity-pyiceberg-schema-field-identity` | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verif... |
 | `antigravity-pypict-skill` | Pairwise test generation |
 | `antigravity-pytest-skill` | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and ... |
@@ -3777,6 +4010,7 @@ structures, and modern OOP features. U... |
 | `antigravity-rclone-cli` | Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify... |
 | `antigravity-re-create` | Completely delete and rewrite a file or module from scratch when structural rot makes patching impos... |
 | `antigravity-rea-growth` | Analyze a company’s public growth and content through Treg, distinguish observations from hypotheses... |
+| `antigravity-rea-video` | Analyze an authorized reference video shot by shot, separating likely footage, effects, overlays, au... |
 | `antigravity-react-best-practices` | Comprehensive performance optimization guide for React and Next.js applications, adapted from Vercel... |
 | `antigravity-react-component-performance` | Diagnose slow React components and suggest targeted performance fixes. |
 | `antigravity-react-doctor-verified-cleanup` | Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm en... |
@@ -3814,6 +4048,17 @@ structures, and modern OOP features. U... |
 | `antigravity-redis-cli` | Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user... |
 | `antigravity-redteam-mindset` | Red-team operator discipline |
 | `antigravity-redteam-report-template` | Client-facing red-team deliverable format |
+| `antigravity-reel-breakdown` | Makes a 3D exploded-view animation for a reel. |
+| `antigravity-reel-dan-koe` | Makes Dan Koe style minimal black-and-white line art for a reel. |
+| `antigravity-reel-graph` | Makes a minimal line-graph animation for a reel. |
+| `antigravity-reel-kurzgesagt` | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. |
+| `antigravity-reel-low-poly` | Makes a PS1/N64-era low-poly 3D animation for a reel, in the style of "low poly shorts". |
+| `antigravity-reel-map-route` | Makes a 3D map animation for a reel. |
+| `antigravity-reel-minecraft` | Makes a Minecraft-style blocky voxel animation for a reel. |
+| `antigravity-reel-minimalistic-graphics` | Makes a minimal black-and-white line-art animation for a reel. |
+| `antigravity-reel-stick-figure` | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. |
+| `antigravity-reel-zach-3d-films` | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed ... |
+| `antigravity-reel-zach-d-films` | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed ... |
 | `antigravity-reelcue` | Score a video from a music reference: original score in that style, sound effects timed to on-screen... |
 | `antigravity-reference-builder` | Creates exhaustive technical references and API documentation. Generates comprehensive parameter lis... |
 | `antigravity-referral-program` | You are an expert in viral growth and referral marketing using only referral data and tools actually... |
@@ -3829,10 +4074,13 @@ structures, and modern OOP features. U... |
 | `antigravity-remotion-interactivity` | Structure Remotion markup for interactivity |
 | `antigravity-remotion-render` | Export a Remotion video |
 | `antigravity-remotion-to-hyperframes` | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and fra... |
+| `antigravity-remotion-video` | Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-dr... |
 | `antigravity-remove-animations` | Remove unnecessary interface motion while preserving final states, focus, layout, and animation-depe... |
 | `antigravity-render-automation` | Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools ... |
+| `antigravity-render-reel` | Render a product turntable or short showcase reel with controlled lighting, floor reflections and ti... |
 | `antigravity-renhua` | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书... |
 | `antigravity-repo-foundation` | Implement features, fixes, modules, contract migrations, and resumed work while preserving user edit... |
+| `antigravity-repo-launch-video` | Make a short launch or release video for a software project from its own repository. |
 | `antigravity-repo-maintainer` | Audit and repair repository hygiene across artifacts, dependencies, CI, docs, Git state, and code-qu... |
 | `antigravity-repo-native-refactor` | Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior... |
 | `antigravity-report-writing` | Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi |
@@ -3875,10 +4123,20 @@ AppState, persistence, theme switch... |
 | `antigravity-robius-widget-patterns` | CRITICAL: Use for Robius widget patterns. Triggers on:
 apply_over, TextOrImage, modal, 可复用, 模态,
 coll... |
+| `antigravity-roblox-characters` | Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custo... |
+| `antigravity-roblox-datastores` | Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs Set... |
+| `antigravity-roblox-luau` | Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript... |
+| `antigravity-roblox-networking` | Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server a... |
+| `antigravity-roblox-physics` | Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast... |
+| `antigravity-roblox-simulator-economy` | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, re... |
+| `antigravity-roblox-studio-workflow` | Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes ... |
+| `antigravity-roblox-ui` | Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, saf... |
 | `antigravity-robot-framework-skill` | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, Requ... |
 | `antigravity-robots-txt-creator` | Robots.txt Creator. Use when working with site origin and desired crawl rules. |
 | `antigravity-robots-txt-validator` | Robots.txt Validator. Use when working with robots.txt text, crawler and URLs to test. |
+| `antigravity-roguelike` | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progressi... |
 | `antigravity-routerbase-model-gateway` | Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, a... |
+| `antigravity-rpg` | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, da... |
 | `antigravity-ruby-pro` | Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specia... |
 | `antigravity-run-deep-swe` | Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter and mini-swe-agent. |
 | `antigravity-runapi-cli` | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. |
@@ -3953,6 +4211,7 @@ coll... |
 | `antigravity-sast-configuration` | Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for c... |
 | `antigravity-sast-scanning` | Perform static application security testing with tools like Semgrep, CodeQL, and SonarQube. |
 | `antigravity-satori` | Use supportive, non-diagnostic reflection informed by Satori's philosophical and psychological lense... |
+| `antigravity-save-systems` | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atom... |
 | `antigravity-sbom-supply-chain` | Generate, sign, and verify SBOMs and provenance attestations to secure the software supply chain. Us... |
 | `antigravity-scala-pro` | Master enterprise-grade Scala development with functional programming, distributed systems, and big ... |
 | `antigravity-scanning-tools` | Master essential security scanning tools for network discovery, vulnerability assessment, web applic... |
@@ -3973,6 +4232,8 @@ coll... |
 | `antigravity-scribiz` | Summarize authorized video or audio with Scribiz transcripts, timestamps, chapters and on-screen tex... |
 | `antigravity-scroll-3d-world` | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through dioram... |
 | `antigravity-scroll-experience` | Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, i... |
+| `antigravity-scroll-film` | Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product tu... |
+| `antigravity-sculta` | Use Sculta to model, inspect and export a parametric 3D part, check watertight geometry and produce ... |
 | `antigravity-sdk-dx` | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experi... |
 | `antigravity-seaborn` | Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use... |
 | `antigravity-search-preview-simulator` | Search Preview Simulator. Use when working with title, description and page URL. |
@@ -4072,6 +4333,8 @@ Plans content calendars and ident... |
 | `antigravity-sfxmint` | Find and add free CC0 sound effects to an app, game or video by event, set or description over a key... |
 | `antigravity-shacl-core-validation-regression-testing` | Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components... |
 | `antigravity-shadcn` | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for ... |
+| `antigravity-shader-glsl` | Use for shader glsl requests such as “write a fragment shader”, “make a GLSL gradient/noise/plasma b... |
+| `antigravity-shader-programming` | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim an... |
 | `antigravity-shader-programming-glsl` | Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering... |
 | `antigravity-shapers-x402` | Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SB... |
 | `antigravity-shark` | Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a... |
@@ -4089,6 +4352,8 @@ Plans content calendars and ident... |
 | `antigravity-shopify-firebase-app` | Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app o... |
 | `antigravity-shopify-review-triage` | Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeate... |
 | `antigravity-short` | Rewrite the previous response more briefly while preserving the substance. |
+| `antigravity-short-form-video` | Use for short form video requests such as “make a Reels/TikTok/YouTube Shorts video”, “build a short... |
+| `antigravity-shot-composition` | Use for shot composition requests such as “compose a frame”, “set up a grid”. |
 | `antigravity-show-the-change` | Explain a specific project change to non-programmers, with evidence and practical checks. |
 | `antigravity-signup-flow-cro` | You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, incr... |
 | `antigravity-silicon-cafe` | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent ne... |
@@ -4096,6 +4361,7 @@ Plans content calendars and ident... |
 | `antigravity-simplify-code` | Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes. |
 | `antigravity-since-cutoff` | Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff,... |
 | `antigravity-site-architecture` | Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. ... |
+| `antigravity-site-check` | Verifies a 3D or animated web page in real headless browsers before anyone else sees it. |
 | `antigravity-site-comparison-report-generator` | Site Comparison Report Generator. Use when working with two or more sites and the user's comparison ... |
 | `antigravity-sitemap-generator` | XML Sitemap Generator. Use when working with canonical public page URLs and optional real modificati... |
 | `antigravity-skeleton-first` | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gate... |
@@ -4153,6 +4419,7 @@ Plans content calendars and ident... |
 | `antigravity-soroban-oracle-data-feed-audit` | DeFi price oracle integration and safety audit register: heartbeat bounds, stale price threshold rev... |
 | `antigravity-soroban-storage-ttl-lifecycle` | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee... |
 | `antigravity-soroban-token-minter` | Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, ... |
+| `antigravity-soundtrack` | Use for soundtrack requests such as “add music to the animation”, “make the music in code”. |
 | `antigravity-soundza` | Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, o... |
 | `antigravity-source-document-filing` | Source document register: document type and number, party, amount, index key, storage location, rete... |
 | `antigravity-source-driven-development` | Grounds every implementation decision in official documentation. Use when you want authoritative, so... |
@@ -4203,6 +4470,7 @@ calculations
 | `antigravity-startup-metrics-framework` | Calculate startup metrics including CAC, LTV, payback, churn and revenue retention. Use for unit eco... |
 | `antigravity-state-machine` | Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so... |
 | `antigravity-statsmodels` | Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, in... |
+| `antigravity-steam-publish` | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, ... |
 | `antigravity-stellar-anchor-integration` | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit a... |
 | `antigravity-stellar-asset-clawback-compliance` | Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balanc... |
 | `antigravity-stellar-escrow-timelock` | Decentralized conditional escrow and timelock contract register: multi-signature release conditions,... |
@@ -4238,8 +4506,10 @@ calculations
 | `antigravity-suprsonic-web-data` | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verifi... |
 | `antigravity-surfaceloom-verify` | Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports whil... |
 | `antigravity-survey-generator` | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi H... |
+| `antigravity-survival-crafting` | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoi... |
 | `antigravity-suzhe-ui` | Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page... |
 | `antigravity-sveltekit` | Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and for... |
+| `antigravity-svg-animation` | Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”. |
 | `antigravity-swift-concurrency-expert` | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |
 | `antigravity-swiftui-expert-skill` | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performa... |
 | `antigravity-swiftui-liquid-glass` | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. |
@@ -4266,6 +4536,8 @@ calculations
 | `antigravity-takeout-coupon` | Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages fo... |
 | `antigravity-talivia-agent-kit` | Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website chan... |
 | `antigravity-talking-avatar-video` | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on... |
+| `antigravity-talking-head` | Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded vi... |
+| `antigravity-talking-head-b-roll` | Add b-roll motion graphics to a talking-head video. |
 | `antigravity-tanstack-query-expert` | Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale ... |
 | `antigravity-tapline-search-api` | Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON thr... |
 | `antigravity-task-archive` | Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-s... |
@@ -4320,9 +4592,11 @@ calculations
 | `antigravity-test-guard` | Review generated or changed test code against universal testing rules before it ships or is presente... |
 | `antigravity-test-harness` | Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified... |
 | `antigravity-testdriver-e2e-testing` | Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desk... |
+| `antigravity-testimonial-video` | Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”. |
 | `antigravity-testing-patterns` | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing uni... |
 | `antigravity-testing-qa` | Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, brows... |
 | `antigravity-testng-skill` | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configurat... |
+| `antigravity-text-message-animation` | Use for text message animation requests such as “make a fake text message video”, “animate an iMessa... |
 | `antigravity-text-to-html-converter` | Text to HTML Converter. Use when working with plain text and optional structure preferences. |
 | `antigravity-text-translator` | Text Translator. Use when working with source text and target language or locale. |
 | `antigravity-textme` | Text Claude from your phone — set up the njerschow/textme daemon so inbound iMessages drive a Claude... |
@@ -4338,16 +4612,21 @@ calculations
 | `antigravity-threejs-animation` | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use wh... |
 | `antigravity-threejs-fundamentals` | Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up... |
 | `antigravity-threejs-geometry` | Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when ... |
+| `antigravity-threejs-gltf-loading` | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and ... |
 | `antigravity-threejs-interaction` | Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling ... |
 | `antigravity-threejs-lighting` | Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring ... |
 | `antigravity-threejs-loaders` | Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models,... |
 | `antigravity-threejs-materials` | Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling mesh... |
+| `antigravity-threejs-materials-lighting` | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR... |
 | `antigravity-threejs-postprocessing` | Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effect... |
+| `antigravity-threejs-scene` | Builds real-time 3D websites in three.js from code alone, with no model files. |
+| `antigravity-threejs-scene-setup` | Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and... |
 | `antigravity-threejs-shaders` | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual e... |
 | `antigravity-threejs-skills` | Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests... |
 | `antigravity-threejs-textures` | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working ... |
 | `antigravity-tiktok-automation` | Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, a... |
 | `antigravity-tiktok-slideshows` | Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes... |
+| `antigravity-tiktok-video-lower-thirds` | Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds... |
 | `antigravity-time-ledger` | Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in... |
 | `antigravity-time-machine-recovery` | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations t... |
 | `antigravity-time-tracking` | Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice... |
@@ -4364,6 +4643,7 @@ calculations
 | `antigravity-tool-use-guardian` | Triage tool failures, validate responses and resume bounded workflows using replay-safe retries and ... |
 | `antigravity-tools-page-seo-optimizer` | Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers d... |
 | `antigravity-top-web-vulnerabilities` | Provide an illustrative, overlapping reference for common web application vulnerability patterns org... |
+| `antigravity-tower-defense` | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities,... |
 | `antigravity-track-management` | Use this skill when creating, managing, or working with Conductor tracks - the logical work units fo... |
 | `antigravity-traderspy-market-briefing` | Crypto market briefing from live TraderSpy data: majors, funding, open interest, top-trader lean, fr... |
 | `antigravity-traderspy-market-screener` | Scan the most-traded crypto futures pairs for up to 3 technical conditions in one TraderSpy call, co... |
@@ -4446,11 +4726,26 @@ calculations
 | `antigravity-uniprot-database` | Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL.... |
 | `antigravity-unit-testing-test-generate` | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case ... |
 | `antigravity-unity-ai-game-creator` | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene bluepr... |
+| `antigravity-unity-animation` | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, ... |
+| `antigravity-unity-build-pipeline` | Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.... |
+| `antigravity-unity-build-size` | Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textu... |
+| `antigravity-unity-csharp-scripting` | Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GU... |
 | `antigravity-unity-developer` | Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Maste... |
 | `antigravity-unity-ecs-patterns` | Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component Sys... |
+| `antigravity-unity-input-system` | Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, P... |
+| `antigravity-unity-navmesh` | Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMe... |
+| `antigravity-unity-physics` | Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer ... |
+| `antigravity-unity-scriptableobjects` | Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runt... |
+| `antigravity-unity-tilemap-2d` | Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Til... |
 | `antigravity-unpaid-intern` | Turn user-supplied work notes into a local Markdown brief, decision log and action list. |
 | `antigravity-unpolish-ai-writing` | Strip AI writing tells from a draft, then optionally add sparse seeded typos at researched human err... |
+| `antigravity-unreal-behavior-trees` | Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with... |
+| `antigravity-unreal-blueprints` | Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event... |
+| `antigravity-unreal-cpp-gameplay` | Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework,... |
 | `antigravity-unreal-engine-cpp-pro` | Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, ... |
+| `antigravity-unreal-enhanced-input` | Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IM... |
+| `antigravity-unreal-niagara` | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Bluep... |
+| `antigravity-unreal-packaging` | Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunU... |
 | `antigravity-unship` | Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary... |
 | `antigravity-unslop` | Post-process AI-generated text through the unslop CLI to strip AI writing patterns before publishing |
 | `antigravity-unslop-commit` | Rewrites commit messages so they sound like a careful human engineer wrote them. Strips AI/marketing... |
@@ -4528,6 +4823,7 @@ calculations
 | `antigravity-viboscope` | Psychological compatibility matching — find cofounders, collaborators, and friends with explicit con... |
 | `antigravity-video-annotator` | Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target mo... |
 | `antigravity-video-content-extractor` | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate struct... |
+| `antigravity-video-delivery-specs` | Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / You... |
 | `antigravity-video-router` | Route a video-production brief to generation, deterministic composition, supplied-footage editing, o... |
 | `antigravity-videodb` | Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spok... |
 | `antigravity-videodb-skills` | Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK. |
@@ -4538,6 +4834,7 @@ calculations
 | `antigravity-viral-video-teardown-remake` | Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on t... |
 | `antigravity-visibility-index-calculator` | Visibility Index Calculator. Use when working with keyword weights and rank-to-CTR mapping with rank... |
 | `antigravity-visual-emotion-engineer` | Create a visual direction brief for color, typography, imagery, and hierarchy when design must suppo... |
+| `antigravity-visual-novel` | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-any... |
 | `antigravity-vitest-skill` | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM... |
 | `antigravity-vizcom` | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. |
 | `antigravity-vllm-server` | Deploy and manage vLLM for high-throughput LLM inference. Configure continuous batching, tensor para... |
@@ -4547,6 +4844,7 @@ calculations
 | `antigravity-voice-ai-engine-development` | Build real-time conversational AI voice engines using async worker pipelines, streaming transcriptio... |
 | `antigravity-voice-cloning-studio` | Install and use the official AI Voice Cloning package, pinned by digest, for paid hosted work on the... |
 | `antigravity-voiceover-narration-studio` | Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work ... |
+| `antigravity-voxcpm-local-voice-design-clone` | Run OpenBMB/VoxCPM (Apache-2.0) and VoxCPM2 locally for 48 kHz multilingual Voice Design, controllab... |
 | `antigravity-vpn-setup` | Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote access and site-to-site connec... |
 | `antigravity-vps-server-management` | Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows. |
 | `antigravity-vs-and-alternatives` | Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scen... |
@@ -4573,6 +4871,7 @@ calculations
 | `antigravity-web-artifacts-builder` | Create React frontend artifacts and bundle a reviewed project into a shareable HTML file. |
 | `antigravity-web-design-guidelines` | Review files for compliance with Web Interface Guidelines. |
 | `antigravity-web-design-system` | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors wit... |
+| `antigravity-web-glassmorphism` | Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”. |
 | `antigravity-web-media-getter` | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returnin... |
 | `antigravity-web-performance-optimization` | Optimize website and web application performance including loading speed, Core Web Vitals, bundle si... |
 | `antigravity-web-project-brainstorming` | Masterclass framework for brainstorming web development projects and page designs. Outlines structur... |
@@ -4587,6 +4886,7 @@ calculations
 | `antigravity-webapp-testing` | To test local web applications, write native Python Playwright scripts. |
 | `antigravity-webdriverio-skill` | Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript. Supports local and TestMu... |
 | `antigravity-webflow-automation` | Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce ord... |
+| `antigravity-webgl-animation-threejs-animation` | Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL backgro... |
 | `antigravity-webly` | Publish a website or share files at a live URL in seconds with no account, then let the person claim... |
 | `antigravity-webmcp-lint` | Lint WebMCP registration evidence before deploying a page. |
 | `antigravity-webrouter-browser` | Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser ... |
@@ -4600,6 +4900,7 @@ calculations
 | `antigravity-whatsapp-automation` | Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload me... |
 | `antigravity-whatsapp-cloud-api` | Integracao com WhatsApp Business Cloud API (Meta). Mensagens, templates, webhooks HMAC-SHA256, autom... |
 | `antigravity-whisperx-diarized-captions` | Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker dia... |
+| `antigravity-whiteboard-animation` | Use for whiteboard animation requests such as “make a whiteboard animation”, “draw-on explainer”. |
 | `antigravity-why-did-this-post-flop` | Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ig... |
 | `antigravity-wifi-wireless` | Authorized wireless security assessment: Wi-Fi capture, WPA handshake analysis, rogue AP detection r... |
 | `antigravity-wiki-architect` | You are a documentation architect that produces structured wiki catalogues and onboarding guides fro... |
@@ -4638,6 +4939,7 @@ calculations
 | `antigravity-wp-acf-to-blocks` | Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks ... |
 | `antigravity-wp-guard` | Review generated or changed WordPress plugins, themes, and blocks for security, internationalization... |
 | `antigravity-wp-site-health-auditor` | Turns a WordPress Site Health report into a risk-tiered, backup-first fix plan with exact WP-CLI/PHP... |
+| `antigravity-wrapped-video` | Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review... |
 | `antigravity-wrike-automation` | Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, as... |
 | `antigravity-write-design-md` | Write or update a project's DESIGN.md from the colors, type, spacing and components it really uses, ... |
 | `antigravity-write-in-my-voice` | Draft a Twitter or LinkedIn post that sounds like the person asking, from posts they already wrote. ... |
@@ -4678,9 +4980,11 @@ calculations
 | `antigravity-yir-media` | Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote fir... |
 | `antigravity-youtube-automation` | Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get... |
 | `antigravity-youtube-full` | Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI —... |
+| `antigravity-youtube-intro-outro` | Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”. |
 | `antigravity-youtube-notetaker` | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a mark... |
 | `antigravity-youtube-seo` | Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch post... |
 | `antigravity-youtube-seo-optimizer` | Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, description... |
+| `antigravity-youtube-sponsor-discovery` | Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the pai... |
 | `antigravity-youtube-summarizer` | Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelli... |
 | `antigravity-youtube-transcript` | Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output. |
 | `antigravity-youtube-transcript-skills` | Fetch YouTube video transcripts, search videos/channels, browse channels, and extract playlists via ... |
