@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T06:18:07.159270",
-  "skill_count": 4948,
+  "last_updated": "2026-12-17T06:18:35.398594",
+  "skill_count": 4967,
   "sources_processed": 19,
   "skills": [
     {
@@ -4676,6 +4676,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-inspect-ai-regression-check",
+      "original_name": "inspect-ai-regression-check",
+      "description": "Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally make a replay for review.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-data-export-engine",
       "original_name": "data-export-engine",
       "description": "Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and status. Use for export audit trails.",
@@ -5348,6 +5356,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "antigravity-difftorule",
+      "original_name": "difftorule",
+      "description": "Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambiguity with Q(x), and gate 3-lane updates.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-constraint-driven-development",
       "original_name": "constraint-driven-development",
       "description": "Write the project quality bar as enforced CONSTRAINTS.md so agents stop quietly lowering it: coverage, performance, accessibility thresholds watched on every diff.",
@@ -5791,6 +5807,14 @@
       "name": "antigravity-dopamine-talk",
       "original_name": "dopamine-talk",
       "description": "Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct explanations or architecture ideas.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-blender-medical-animation",
+      "original_name": "blender-medical-animation",
+      "description": "Create educational 3D anatomy animations in Blender with Python, including exploded views, tracked labels, anatomical mesh checks and verified FFmpeg exports.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -6996,6 +7020,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-dollar-bill-texture-shader-figma",
+      "original_name": "dollar-bill-texture-shader-figma",
+      "description": "Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloche and selective or full-color prints.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-setup-matt-pocock-skills",
       "original_name": "setup-matt-pocock-skills",
       "description": "Configure this repo for the engineering skills \u2014 set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
@@ -7788,6 +7820,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-genie-4-live-world",
+      "original_name": "genie-4-live-world",
+      "description": "Build or migrate interactive Genie 4 worlds using Live Interactions, scoped browser tokens, WebRTC or WebSocket, keyboard controls and explicit session shutdown.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "antigravity-obsidian-bases",
       "original_name": "obsidian-bases",
       "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, filters, or formulas in Obsidian.",
@@ -7956,6 +7996,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-light-rsi",
+      "original_name": "light-rsi",
+      "description": "Keep acceptance criteria and review prompts with a project, then have fresh sessions check raw results across repeated rounds.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-azure-mgmt-mongodbatlas-dotnet",
       "original_name": "azure-mgmt-mongodbatlas-dotnet",
       "description": "Manage MongoDB Atlas Organizations as Azure ARM resources with unified billing through Azure Marketplace.",
@@ -7975,6 +8023,14 @@
       "name": "antigravity-email-sequence",
       "original_name": "email-sequence",
       "description": "You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and move people toward conversion.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-blender-supreme",
+      "original_name": "blender-supreme",
+      "description": "Coordinate Blender modeling, rigging, rendering and export with bpy or Blender MCP. Route tasks to local specialists and check evaluated mesh dimensions before delivery.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -9134,7 +9190,7 @@
     {
       "name": "antigravity-ejentum-reasoning-harness",
       "original_name": "ejentum-reasoning-harness",
-      "description": "MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each call returns an engineered scaffold (failure pattern, procedure, suppression vectors, falsification test) the agent ingests before generating.",
+      "description": "MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each call returns an engineered scaffold (failure pattern, procedure, suppression vectors, falsification test) for optional review.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10676,6 +10732,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-agentapigate-web-data-mcp",
+      "original_name": "agentapigate-web-data-mcp",
+      "description": "Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via AgentAPIGate's read-only MCP server.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-remotion-upgrade",
       "original_name": "remotion-upgrade",
       "description": "Plan a version-aligned Remotion upgrade across workspaces and identify rollback and render checks.",
@@ -11900,6 +11964,14 @@
       "license": "MIT-0"
     },
     {
+      "name": "antigravity-podcast-splitscreen-916-reframe",
+      "original_name": "podcast-splitscreen-916-reframe",
+      "description": "Convert 16:9 two-speaker podcasts into 1080x1920 (9:16) stacked split-screen Shorts locally via FFmpeg with distortion-free 1080x960 halves, 1-frame alignment proof, -14 LUFS loudness, and non-destructive (-n) writes.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-repo-native-refactor",
       "original_name": "repo-native-refactor",
       "description": "Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior, public contracts, and domain ownership.",
@@ -12484,6 +12556,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-astra-video-rough-cut-budget-guard",
+      "original_name": "astra-video-rough-cut-budget-guard",
+      "description": "Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing cliff, produce bounded rough-cut EDLs, cut directly from the high-res master non-destructively, and verify -14 LUFS & 9:16 safe zones.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-long-tail-keyword-generator",
       "original_name": "long-tail-keyword-generator",
       "description": "Long-Tail Keyword Generator. Use when working with seed topic and optional audience or use case.",
@@ -12607,6 +12687,14 @@
       "name": "antigravity-n8n-validation-expert",
       "original_name": "n8n-validation-expert",
       "description": "Expert guide for interpreting and fixing n8n validation errors.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-runware-media",
+      "original_name": "runware-media",
+      "description": "Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the price, get approval, submit once as an async task, poll and download.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -13615,6 +13703,14 @@
       "name": "antigravity-video-content-extractor",
       "original_name": "video-content-extractor",
       "description": "Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-og-social-card-audit",
+      "original_name": "og-social-card-audit",
+      "description": "Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512), relative og:image bugs, and oversized (>500 KB) LCP images offline before launch.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -15124,6 +15220,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-receipts",
+      "original_name": "receipts",
+      "description": "Review, rate, or honestly assess a coding project: verified how-done, remaining agent-hours, hell zone, and next steps.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-rust-tokio-interval-missed-ticks",
       "original_name": "rust-tokio-interval-missed-ticks",
       "description": "Choose and test Tokio interval behavior after missed ticks. Prevent unintended catch-up bursts and preserve the schedule required by the caller.",
@@ -16380,6 +16484,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-parlayapi-archive-coverage",
+      "original_name": "parlayapi-archive-coverage",
+      "description": "Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows without verified prices.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-screenstudio-alt",
       "original_name": "screenstudio-alt",
       "description": "Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthetic cursor, and 9:16 vertical export that follows the action \u2014 post-production for screen recordings from the CLI.",
@@ -16639,6 +16751,14 @@
       "name": "antigravity-odoo-purchase-workflow",
       "original_name": "odoo-purchase-workflow",
       "description": "Expert guide for Odoo Purchase: RFQ \u2192 PO \u2192 Receipt \u2192 Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-isometric-technical-svg",
+      "original_name": "isometric-technical-svg",
+      "description": "Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines and a fitted viewBox.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19620,6 +19740,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-takhrij",
+      "original_name": "takhrij",
+      "description": "Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij CLI or MCP.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-master-pitcher",
       "original_name": "master-pitcher",
       "description": "Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations.",
@@ -21612,6 +21740,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-gemini-api-cli",
+      "original_name": "gemini-api-cli",
+      "description": "Use the gemini-api shell client to preview Gemini requests, analyze files, transcribe recordings, generate media and inspect managed agent runs.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "antigravity-drawio-diagrams",
       "original_name": "drawio-diagrams",
       "description": "Use when creating, validating, or re-exporting editable .drawio architecture, DFD, sequence, and slide diagrams with non-crossing orthogonal routing and native CLI export.",
@@ -22447,6 +22583,14 @@
       "name": "antigravity-create-branch",
       "original_name": "create-branch",
       "description": "Create a git branch following Sentry naming conventions. Use when asked to \"create a branch\", \"new branch\", \"start a branch\", \"make a branch\", \"switch to a new branch\", or when starting new work on the default branch.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-browser-dst-fold-check",
+      "original_name": "browser-dst-fold-check",
+      "description": "Check whether a browser agenda distinguishes two bookings in the repeated hour when daylight saving time ends. Use when the same local time appears twice or a slot seems missing.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27914,6 +28058,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "antigravity-nidooffice",
+      "original_name": "nidooffice",
+      "description": "Create, read, audit, convert and edit local DOCX, XLSX, PPTX and PDF files via NidoOffice CLI and MCP without cloud uploads.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-boring-marketing-competitive-intel",
