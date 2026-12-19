@@ -4,11 +4,34 @@ A comprehensive, auto-updating collection of open-source Claude/AI agent skills 
 
 ## 🚀 Quick Start
 
-### Option 1: One-Command Setup
+### Option 1: Install one skill for a project
+
+Choose a directory from [the catalog](CATALOG.md). This example checks out only Little Canary and shows the skill before you install it.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-skills-collection.git
-cd claude-skills-collection
+git clone --depth=1 --filter=blob:none --sparse https://github.com/boisenoise/skills-collections.git
+cd skills-collections
+git sparse-checkout set skills/antigravity-little-canary
+cat skills/antigravity-little-canary/SKILL.md
+```
+
+From the collection checkout, copy the whole skill directory to a project you already have. Use the `name` from `SKILL.md` for its destination directory. This example includes the bundled license.
+
+```bash
+collection_dir="$PWD"
+(
+  cd "/path/to/your/project" &&
+  mkdir -p .claude/skills &&
+  test ! -e .claude/skills/little-canary &&
+  cp -R "$collection_dir/skills/antigravity-little-canary" .claude/skills/little-canary
+)
+```
+
+### Option 2: Full collection setup
+
+```bash
+git clone https://github.com/boisenoise/skills-collections.git
+cd skills-collections
 ./scripts/setup.sh
 ```
 
@@ -17,12 +40,12 @@ This will:
 - Organize them in a flat structure with source prefixes
 - Generate a catalog of all available skills
 
-### Option 2: Manual Setup
+### Option 3: Manual full collection setup
 
 ```bash
 # Clone this repo
-git clone https://github.com/YOUR_USERNAME/claude-skills-collection.git
-cd claude-skills-collection
+git clone https://github.com/boisenoise/skills-collections.git
+cd skills-collections
 
 # Install dependencies
 pip install pyyaml
@@ -34,21 +57,10 @@ python scripts/fetch_skills.py --clean
 cp -r skills/* ~/.claude/skills/
 ```
 
-### Option 3: Cherry-Pick Specific Skills
-
-After running setup, copy only the skills you want:
-
-```bash
-# Copy specific skills
-cp -r skills/superpowers-tdd ~/.claude/skills/
-cp -r skills/vercel-react-best-practices ~/.claude/skills/
-cp -r skills/anthropic-skill-creator ~/.claude/skills/
-```
-
 ## 📁 Repository Structure
 
 ```
-claude-skills-collection/
+skills-collections/
 ├── skills/                    # All collected skills (flat structure)
 │   ├── anthropic-*/          # Official Anthropic skills
 │   ├── superpowers-*/        # obra/superpowers ecosystem
@@ -100,7 +112,7 @@ This repository automatically updates daily via GitHub Actions:
 ### Keeping Your Local Copy Updated
 
 ```bash
-cd claude-skills-collection
+cd skills-collections
 git pull
 ./scripts/setup.sh
 cp -r skills/* ~/.claude/skills/
