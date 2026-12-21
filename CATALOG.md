@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-20 06:16 UTC*
+*Last updated: 2026-12-21 06:26 UTC*
 
-Total skills: **5011**
+Total skills: **5022**
 
 ## Skills by Source
 
@@ -1567,6 +1567,7 @@ Total skills: **5011**
 | `antigravity-ask-questions-if-underspecified` | Clarify requirements before implementing. Use when serious doubts arise. |
 | `antigravity-ask-sonner` | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, t... |
 | `antigravity-assay` | Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every... |
+| `antigravity-assembly-instructions` | Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connec... |
 | `antigravity-asset-inventory` | Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownersh... |
 | `antigravity-asset-it-management` | Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry... |
 | `antigravity-ast-grep-codemods` | Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call... |
@@ -1988,6 +1989,7 @@ pipelines, and system utilities.... |
 | `antigravity-break-ui` | Stress-test a component with realistic worst-case data through a development-only fixture toggle and... |
 | `antigravity-brendangregg-use-tsa` | Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA meth... |
 | `antigravity-brevo-automation` | Automate Brevo (formerly Sendinblue) email marketing operations through Composio's Brevo toolkit via... |
+| `antigravity-bridge-asset-identity` | Check an EVM token contract on each side of a proposed bridge. Use when two assets share a ticker or... |
 | `antigravity-broken-authentication` | Identify and exploit authentication and session management vulnerabilities in web applications. Brok... |
 | `antigravity-broken-link-finder` | Broken Link Finder. Use when working with page URL, HTML or a list of links. |
 | `antigravity-brooks-audit` | Architecture audit that maps module dependencies, checks layering integrity, and flags structural de... |
@@ -2159,6 +2161,7 @@ pipelines, and system utilities.... |
 | `antigravity-code-review-and-quality` | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by y... |
 | `antigravity-code-review-checklist` | Comprehensive checklist for conducting thorough code reviews covering functionality, security, perfo... |
 | `antigravity-code-review-excellence` | Review a defined code diff for correctness, security, performance and maintainability; report eviden... |
+| `antigravity-code-review-gate` | Run an evidence-based pull request review gate with a P0-P3 severity rubric, DB migration and flaky-... |
 | `antigravity-code-review-sensei` | Expert code reviewer that catches bugs, security issues, performance problems, and design flaws with... |
 | `antigravity-code-reviewer` | Elite code review expert specializing in modern AI-powered code |
 | `antigravity-code-showcase-core-components` | Apply the ChrisWiles code-showcase component and token conventions when the target project actually ... |
@@ -2470,6 +2473,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-distributed-debugging-debug-trace` | You are a debugging expert specializing in setting up comprehensive debugging environments, distribu... |
 | `antigravity-distributed-tracing` | Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices... |
 | `antigravity-ditto` | Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Cod... |
+| `antigravity-diypets-creator` | Create, rig and animate SVG desktop mascots through the DIYPets MCP server; use when a user wants a ... |
 | `antigravity-django-access-review` | Use when reviewing Django or DRF access control: trace authorization flows, IDOR risks, object permi... |
 | `antigravity-django-perf-review` | Django performance code review. Use when asked to "review Django performance", "find N+1 queries", "... |
 | `antigravity-django-pro` | Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web application... |
@@ -3113,7 +3117,9 @@ consistency, and correctness. Use after setu... |
 | `antigravity-identity-federation` | Authorized assessment of federated identity systems: SAML, OIDC, OAuth2 flows, SSO misconfiguration,... |
 | `antigravity-identity-mirror` | Map an audience's current and aspirational identity into credible messaging when copy needs stronger... |
 | `antigravity-idor-testing` | Provide systematic methodologies for identifying and exploiting Insecure Direct Object Reference (ID... |
+| `antigravity-ignav-flight-search` | Search live flight fares, 31-day cheapest-date calendars, IATA airports, and airline booking links v... |
 | `antigravity-ii-commons` | Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs. |
+| `antigravity-ikea-style-manual` | Create a printable IKEA-style visual booklet from an approved how-to using offline HTML, inline SVG,... |
 | `antigravity-illyism-intro` | Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader in... |
 | `antigravity-ilya-sutskever` | Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use q... |
 | `antigravity-image-alt-tag-generator` | Image Alt Tag Generator. Use when working with image or accurate image description and page context. |
@@ -3147,6 +3153,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-inngest` | Inngest expert for serverless-first background jobs, event-driven workflows, and durable execution w... |
 | `antigravity-input-systems` | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered... |
 | `antigravity-inspect-ai-regression-check` | Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by un... |
+| `antigravity-inspo-to-design` | Turn a product description plus optional inspo images and color/theme preferences into structured DE... |
 | `antigravity-instagram` | Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, ... |
 | `antigravity-instagram-automation` | Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insight... |
 | `antigravity-instagram-reels-45-loop-packaging` | Package a vertical clip for Instagram Reels locally with FFmpeg: cap at 15s, apply 0.25s start/end m... |
@@ -3415,7 +3422,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-lume` | Diagnose invisible LUME custom elements, camera placement and sizing in a web component scene. |
 | `antigravity-lumify-odds` | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting split... |
 | `antigravity-lurkapi-ad-research` | Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via L... |
-| `antigravity-lusor-phone` | Pick the right Lusor MCP tool to read app data from, run agent tasks on, or tap and type on the user... |
+| `antigravity-lusor-phone` | Pick the right Lusor MCP tool to read app data, search videos, run agent tasks, check a phone connec... |
 | `antigravity-m365-agents-dotnet` | Microsoft 365 Agents SDK for .NET. Build multichannel agents for Teams/M365/Copilot Studio with ASP.... |
 | `antigravity-m365-agents-py` | Microsoft 365 Agents SDK for Python. Build multichannel agents for Teams/M365/Copilot Studio with ai... |
 | `antigravity-m365-agents-ts` | Microsoft 365 Agents SDK for TypeScript/Node.js. |
@@ -4182,6 +4189,7 @@ structures, and modern OOP features. U... |
 | `antigravity-review-response-generator` | Review Response Generator. Use when working with review text and verified business context. |
 | `antigravity-review-swarm` | Parallel read-only multi-agent review of a current git diff or explicit file scope to find behaviora... |
 | `antigravity-revops` | Design and improve revenue operations, lead lifecycle rules, scoring, routing, handoffs, and CRM pro... |
+| `antigravity-rexphone` | Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud ... |
 | `antigravity-rich-elicitation` | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dim... |
 | `antigravity-riffkit` | Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an... |
 | `antigravity-risk-manager` | Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates exp... |
@@ -4744,6 +4752,7 @@ calculations
 | `antigravity-traffic-potential-calculator` | Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for m... |
 | `antigravity-train-sentence-transformers` | Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, simila... |
 | `antigravity-transactional-email` | Adding transactional or alert email, choosing a provider, 'sent twice', 'never arrived': app email s... |
+| `antigravity-transcriptfetch` | Fetch transcripts of YouTube, TikTok and Instagram videos and media file URLs (captions, or AI trans... |
 | `antigravity-transformers-js` | Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScrip... |
 | `antigravity-travel-health-analyzer` | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 |
 | `antigravity-travel-planner` | 旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;... |
@@ -4908,6 +4917,7 @@ calculations
 | `antigravity-vibe-delegate` | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, wh... |
 | `antigravity-vibe-security-guard` | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and N... |
 | `antigravity-vibe-shield` | Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs acro... |
+| `antigravity-vibecode-launch-audit` | Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, secur... |
 | `antigravity-vibecode-production-qa-validator` | 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon,... |
 | `antigravity-vibers-code-review` | Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, an... |
 | `antigravity-viboscope` | Psychological compatibility matching — find cofounders, collaborators, and friends with explicit con... |
@@ -5043,6 +5053,7 @@ calculations
 | `antigravity-writing-skills` | Use when creating, updating, or improving agent skills. |
 | `antigravity-x-apikey` | Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image g... |
 | `antigravity-x-article-publisher-skill` | Publish articles to X/Twitter |
+| `antigravity-x-phoenix-native-video-packager` | Package a local video with FFmpeg for X native upload: H.264 High 4.1, yuv420p, 30 fps, Lanczos down... |
 | `antigravity-x-twitter-scraper` | Use Xquik for X data workflows: tweet search, user lookup, follower export, media downloads, monitor... |
 | `antigravity-x402-bazaar-check` | Check x402 Bazaar discovery metadata before expecting a resource listing. |
 | `antigravity-x402-cors-and-tags-check` | Check that x402 CORS headers and resource tags fit client requirements. |
