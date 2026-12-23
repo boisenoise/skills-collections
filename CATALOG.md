@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-22 06:19 UTC*
+*Last updated: 2026-12-23 06:19 UTC*
 
-Total skills: **5038**
+Total skills: **5051**
 
 ## Skills by Source
 
@@ -1357,6 +1357,7 @@ Total skills: **5038**
 | `antigravity-agent-qa-authoring` | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preservin... |
 | `antigravity-agent-qa-debug-fix` | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code wit... |
 | `antigravity-agent-qa-result-triage` | Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence... |
+| `antigravity-agent-reach` | Read-only CLI and MCP skill for searching and reading YouTube transcripts, Reddit threads, GitHub is... |
 | `antigravity-agent-reels` | Find animation and video references on 1human, consult a human-agent shared library, and contribute ... |
 | `antigravity-agent-self-scheduling` | Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous t... |
 | `antigravity-agent-skill-guard` | Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catche... |
@@ -1805,6 +1806,7 @@ pipelines, and system utilities.... |
 | `antigravity-beatra` | Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on t... |
 | `antigravity-beatra-ai-video-studio` | Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-vide... |
 | `antigravity-beautiful-prose` | A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use... |
+| `antigravity-bebee-jobs-salaries` | Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job ... |
 | `antigravity-before-you-build` | Review product risk before coding by checking demand, alternatives, channels, switching costs, and f... |
 | `antigravity-behavioral-modes` | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt ... |
 | `antigravity-better-accessibility` | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announce... |
@@ -2196,6 +2198,7 @@ pipelines, and system utilities.... |
 | `antigravity-commit` | Prepare or create commits using Sentry-style message conventions when the repository requests them; ... |
 | `antigravity-community-building` | When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. |
 | `antigravity-company-email-accounts` | Mailbox and licence register: employee, account type, aliases, groups, tool, licence cost, 2FA and p... |
+| `antigravity-compare-ai-chats` | Compare the same prompt and files across signed-in AI web chats with OpenCLI, or check saved answers... |
 | `antigravity-competency-matrix` | Competency matrix of expected proficiency by job title and grade, with assessment method and linked ... |
 | `antigravity-competitive-landscape` | Comprehensive frameworks for analyzing competition, identifying differentiation opportunities, and d... |
 | `antigravity-competitor-ad-intelligence` | Research public competitor ads, analyze creative patterns and landing pages, and produce an evidence... |
@@ -2460,6 +2463,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-dialectic-citation-guard` | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hall... |
 | `antigravity-dialogue-systems` | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines,... |
 | `antigravity-diary` | Append a private daily project log. Use optional cross-project summaries, Notion sync or Obsidian ba... |
+| `antigravity-didyouread` | Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads ... |
 | `antigravity-diff-marketing` | Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social ... |
 | `antigravity-differential-review` | Security-focused code review for PRs, commits, and diffs. |
 | `antigravity-difftorule` | Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambi... |
@@ -2679,6 +2683,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-fedramp-compliance` | Implement FedRAMP requirements for federal cloud services. Configure NIST 800-53 controls and contin... |
 | `antigravity-feraterra-arena-trading` | Audit Polymarket (py-clob-client) and Hyperliquid (hyperliquid-python-sdk) trading bots against a lo... |
 | `antigravity-ffmpeg-lufs-voiceover-mastering` | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 lou... |
+| `antigravity-ffmpeg-screen-recording-zoom-polish` | Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoo... |
 | `antigravity-ffuf-claude-skill` | Web fuzzing with ffuf |
 | `antigravity-ffuf-web-fuzzing` | Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing wit... |
 | `antigravity-figma` | Import Figma assets, tokens, components and motion into editable HyperFrames videos with source and ... |
@@ -3039,6 +3044,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-huggingface-zerogpu` | AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. |
 | `antigravity-hugo-to-markdown` | Convert Hugo documentation sites and Hugo-managed content into standard Markdown. |
 | `antigravity-humanize-chinese` | Detect and rewrite AI-like Chinese text with a practical workflow for scoring, humanization, academi... |
+| `antigravity-humanless-wait-contract` | Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamp... |
 | `antigravity-hunt-api-misconfig` | Hunt API security misconfiguration |
 | `antigravity-hunt-aspnet` | Hunt ASP.NET-specific surface |
 | `antigravity-hunt-ato` | Hunt account takeover taxonomy |
@@ -3823,6 +3829,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-ot-ics` | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial pr... |
 | `antigravity-otc-fund-holding-period-check` | Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports... |
 | `antigravity-oursmeme-bnb-perp-mcp` | Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain c... |
+| `antigravity-outdated-advice-check` | Check a marketing, design, product or engineering plan for advice that has gone out of date, using d... |
 | `antigravity-outlier-research` | Find posts that beat their creator's own median, explain what the standouts share, and map those pat... |
 | `antigravity-outlook-automation` | Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Al... |
 | `antigravity-outlook-calendar-automation` | Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeti... |
@@ -3886,6 +3893,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-perq` | Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and ... |
 | `antigravity-personal-tool-builder` | Expert in building custom tools that solve your own problems first. The best products often start as... |
 | `antigravity-petty-cash-management` | Petty cash register: entry number, date and type, payee and purpose, cash in and out, running balanc... |
+| `antigravity-pg-incident` | Diagnose a PostgreSQL database that is slow, blocked or out of connections right now: find the root ... |
 | `antigravity-phase-gated-debugging` | Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root caus... |
 | `antigravity-phaser-arcade-physics` | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, gr... |
 | `antigravity-phaser-core` | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader... |
@@ -3936,6 +3944,7 @@ structures, and modern OOP features. U... |
 | `antigravity-polis-protocol-a-self-optimizing-city-of-agents` | Polis Protocol: A Self-Optimizing City of Agents |
 | `antigravity-ponder` | Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file ... |
 | `antigravity-popup-cro` | Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without... |
+| `antigravity-portable-writing-profile` | Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date ... |
 | `antigravity-posix-shell-pro` | Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in... |
 | `antigravity-post` | Make share-post image sets that look native: Xiaohongshu carousels, X images, covers, App Store post... |
 | `antigravity-post-quantum-crypto-audit` | Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify N... |
@@ -3971,6 +3980,7 @@ structures, and modern OOP features. U... |
 | `antigravity-premium-3d-website` | Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, phys... |
 | `antigravity-presentation-deck` | Build an evidence-linked slide register after context-first intake. Use when an SME needs a presenta... |
 | `antigravity-presentation-video` | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into... |
+| `antigravity-pressplot` | Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the ze... |
 | `antigravity-price-psychology-strategist` | Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness witho... |
 | `antigravity-pricing` | When the user wants help with pricing decisions, packaging, or monetization strategy. |
 | `antigravity-pricing-strategy` | Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, ... |
@@ -4203,6 +4213,7 @@ structures, and modern OOP features. U... |
 | `antigravity-rexphone` | Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud ... |
 | `antigravity-rich-elicitation` | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dim... |
 | `antigravity-riffkit` | Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an... |
+| `antigravity-riglint` | Audit AI coding agent rigs (CLAUDE.md, AGENTS.md, Cursor, Gemini, MCP configs, SKILL.md) for Context... |
 | `antigravity-risk-manager` | Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates exp... |
 | `antigravity-risk-metrics-calculation` | Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use wh... |
 | `antigravity-rizamo-social-publishing` | Publish, schedule and measure social media posts and answer comments through Rizamo's MCP server or ... |
@@ -4457,6 +4468,7 @@ Plans content calendars and ident... |
 | `antigravity-shot-composition` | Use for shot composition requests such as “compose a frame”, “set up a grid”. |
 | `antigravity-show-the-change` | Explain a specific project change to non-programmers, with evidence and practical checks. |
 | `antigravity-shuffle-social-calendar` | Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an own... |
+| `antigravity-siever-ci` | Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, ac... |
 | `antigravity-signup-flow-cro` | You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, incr... |
 | `antigravity-silicon-cafe` | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent ne... |
 | `antigravity-similarity-search-patterns` | Implement efficient similarity search with vector databases. Use when building semantic search, impl... |
@@ -4517,6 +4529,7 @@ Plans content calendars and ident... |
 | `antigravity-software-architecture` | Guide for quality focused software architecture. This skill should be used when users want to write ... |
 | `antigravity-solidity-security` | Master smart contract security best practices, vulnerability prevention, and secure Solidity develop... |
 | `antigravity-solidping` | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read result... |
+| `antigravity-soloknuckle` | Run Soloknuckle hygiene checks to find leaked secrets, risky code patterns, and missing quality gate... |
 | `antigravity-sop-company-wiki` | SOP and company wiki register: title, category, department, owner, version, priority and review date... |
 | `antigravity-sops-encryption` | Encrypt files and configs with Mozilla SOPS. |
 | `antigravity-soroban-contract-audit` | Soroban smart contract security audit register: authorization checks, panic pathways, integer overfl... |
