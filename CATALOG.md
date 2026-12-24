@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-23 06:19 UTC*
+*Last updated: 2026-12-24 06:19 UTC*
 
-Total skills: **5051**
+Total skills: **5067**
 
 ## Skills by Source
 
@@ -1095,7 +1095,7 @@ Total skills: **5051**
 | Skill | Description |
 |-------|-------------|
 | `brunoasm-Emu_bulk_upload_FMNH` | Help museum insect curators bulk upload specimen data to the Emu database. Maps any input format to ... |
-| `brunoasm-accounting` | Process receipts, track expenses in Google Sheets, reconcile records, and generate entertainment sup... |
+| `brunoasm-accounting` | Process receipts, track expenses in Google Sheets, reconcile records, code p-card charges in SmartDa... |
 | `brunoasm-biogeobears` | Set up and execute phylogenetic biogeographic analyses using BioGeoBEARS in R. Use when users reques... |
 | `brunoasm-document_ocr` | Convert scanned PDFs and document images into clean Markdown using docling for layout (figures, tabl... |
 | `brunoasm-extract_from_pdfs` | This skill should be used when extracting structured data from scientific PDFs for systematic review... |
@@ -1190,26 +1190,30 @@ Total skills: **5051**
 
 | Skill | Description |
 |-------|-------------|
-| `context-eng-advanced-evaluation` | This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwis... |
-| `context-eng-bdi-mental-states` | This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, int... |
-| `context-eng-compaction-control-profiling` | This skill should be used when deciding, for a specific model and workload, whether the harness or t... |
-| `context-eng-context-compression` | This skill should be used when long-running agent sessions need context compression, structured summ... |
-| `context-eng-context-degradation` | This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures... |
-| `context-eng-context-fundamentals` | This skill should be used to explain or reason about the foundational concepts of context engineerin... |
-| `context-eng-context-optimization` | This skill should be used for improving context efficiency: context budgeting, observation masking, ... |
-| `context-eng-evaluation` | This skill should be used when building agent evaluation systems: deterministic checks, regression s... |
-| `context-eng-filesystem-context` | This skill should be used when agent work needs file-backed context: durable scratchpads, tool-outpu... |
-| `context-eng-harness-engineering` | This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaf... |
-| `context-eng-hosted-agents` | This skill should be used when designing hosted or background agent infrastructure: sandboxed execut... |
-| `context-eng-instruction-surface-security` | Hardens agent runtimes against persistent prompt injection or unauthorized changes to instructions a... |
-| `context-eng-latent-briefing` | This skill should be used when the user asks to "share memory between agents", "KV cache compaction ... |
-| `context-eng-long-horizon-prompting` | This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-runnin... |
-| `context-eng-memory-systems` | This skill should be used for persistent semantic memory in agent systems: cross-session knowledge r... |
-| `context-eng-multi-agent-patterns` | This skill should be used when designing multi-agent systems that need context isolation, supervisor... |
-| `context-eng-project-development` | This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is t... |
-| `context-eng-self-improvement-loops` | This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimizat... |
-| `context-eng-self-managed-context` | This skill should be used when a model gets read-write control over its own live context window inst... |
-| `context-eng-tool-design` | This skill should be used for the tool-interface layer of an agent system specifically: writing tool... |
+| `context-eng-advanced-evaluation` | Calibrate an LLM judge for subjective criteria. Choose direct scoring or pairwise comparison, test f... |
+| `context-eng-bdi-mental-states` | Model an agent's beliefs, desires and intentions from RDF observations. Explain its commitments, rev... |
+| `context-eng-compaction-control-profiling` | Profile when a model compacts context across workloads and budgets. Measure timing, compression, arc... |
+| `context-eng-context-compression` | Compress a conversation into a shorter working summary. Preserve decisions, corrections, file change... |
+| `context-eng-context-degradation` | Diagnose and prevent recall failures in long contexts. Test instruction placement, lost-in-the-middl... |
+| `context-eng-context-fundamentals` | Explain how context windows and attention affect recall, what an agent can see at each turn, and whe... |
+| `context-eng-context-optimization` | Reduce token cost, latency or peak context size in an agent trace. Compare masking tool outputs, nar... |
+| `context-eng-evaluation` | Build an agent evaluation suite or scoring rubric. Define weighted criteria, test outcomes and side ... |
+| `context-eng-evidence-reconciliation` | Resolve conflicting agent reports, documents or tool results. Trace claims to independent observatio... |
+| `context-eng-filesystem-context` | Load context from files on demand. Move bulky prompt material, tool outputs and terminal logs into s... |
+| `context-eng-harness-engineering` | Design the controller for an autonomous research or experiment loop. Specify what workers may edit, ... |
+| `context-eng-hosted-agents` | Design or diagnose remote sandboxes for background coding agents. Decide when a warm worker is ready... |
+| `context-eng-instruction-surface-security` | Audit how persistent instructions and capabilities reach an agent. Design and test approval for chan... |
+| `context-eng-latent-briefing` | Evaluate KV cache compaction when workers replay an orchestrator's trajectory. Design or test an Att... |
+| `context-eng-long-horizon-prompting` | Write or review a launch prompt for a long-running autonomous agent or parallel research team. Defin... |
+| `context-eng-memory-systems` | Design and test cross-session memory for changing preferences, entities and relationships. Choose a ... |
+| `context-eng-mid-run-steering` | Handle a user correction, new constraint or cancellation while agents are working. Reuse unaffected ... |
+| `context-eng-multi-agent-patterns` | Decide whether to split work among agents. Choose a supervisor, peer handoffs or a hierarchy, then d... |
+| `context-eng-project-development` | Decide where an LLM belongs in a pipeline. Design structured outputs for downstream consumers, choos... |
+| `context-eng-retrieval-diagnostics` | Diagnose incomplete evidence in a RAG pipeline. Trace multi-hop support through access checks, index... |
+| `context-eng-runtime-continuity` | Prepare a handover or resume interrupted work. Check the working revision, verify which worker owns ... |
+| `context-eng-self-improvement-loops` | Turn recurring agent failures into bounded edits to the agent's own harness, workflow or context pol... |
+| `context-eng-self-managed-context` | Implement or train an agent to edit its own live context. Design the editable transcript, enforce ro... |
+| `context-eng-tool-design` | Design agent tool schemas, descriptions and error responses. Diagnose wrong calls, make recovery exp... |
 
 ### obra/superpowers
 
@@ -1547,6 +1551,7 @@ Total skills: **5051**
 | `antigravity-apple-notes-search` | Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-n... |
 | `antigravity-application-performance-performance-optimization` | Optimize end-to-end application performance with profiling, observability, and backend/frontend tuni... |
 | `antigravity-applicationinsights-web-ts` | Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsi... |
+| `antigravity-approved-job-receipt` | Use when a TypeScript app needs a human-approved Vercel AI SDK tool to start a long job and let its ... |
 | `antigravity-appstream-desktop-launchable-audit` | Compare declared AppStream desktop-id launchables with the desktop files staged for the same release... |
 | `antigravity-architect-review` | Master software architect specializing in modern architecture |
 | `antigravity-architecture` | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentat... |
@@ -1568,7 +1573,7 @@ Total skills: **5051**
 | `antigravity-ask-matt` | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. |
 | `antigravity-ask-questions-if-underspecified` | Clarify requirements before implementing. Use when serious doubts arise. |
 | `antigravity-ask-sonner` | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, t... |
-| `antigravity-assay` | Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every... |
+| `antigravity-assay` | Run an explicitly requested QA pass on a local web page with a preprovisioned assay CLI: a real brow... |
 | `antigravity-assembly-instructions` | Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connec... |
 | `antigravity-asset-inventory` | Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownersh... |
 | `antigravity-asset-it-management` | Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry... |
@@ -2524,6 +2529,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-drawio-diagrams` | Use when creating, validating, or re-exporting editable .drawio C4, DFD, UML sequence, ER/SQL DDL, a... |
 | `antigravity-drizzle-migration-conflict` | Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, jo... |
 | `antigravity-drizzle-orm-expert` | Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless... |
+| `antigravity-droidxray-debug` | Debug running Android apps live via DroidXRay's in-process MCP server: OkHttp live mocking, Room/SQL... |
 | `antigravity-dropbox-automation` | Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rub... |
 | `antigravity-dropthehassle-publish` | Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, ... |
 | `antigravity-dsh-deepread` | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge... |
@@ -2682,6 +2688,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-fedora-hyprland-installer` | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware de... |
 | `antigravity-fedramp-compliance` | Implement FedRAMP requirements for federal cloud services. Configure NIST 800-53 controls and contin... |
 | `antigravity-feraterra-arena-trading` | Audit Polymarket (py-clob-client) and Hyperliquid (hyperliquid-python-sdk) trading bots against a lo... |
+| `antigravity-ffmpeg-bgm-auto-duck-loop` | Loop any short background music track to match voiceover duration locally with FFmpeg: fade-in/fade-... |
 | `antigravity-ffmpeg-lufs-voiceover-mastering` | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 lou... |
 | `antigravity-ffmpeg-screen-recording-zoom-polish` | Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoo... |
 | `antigravity-ffuf-claude-skill` | Web fuzzing with ffuf |
@@ -2723,6 +2730,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-flowhunt-skill` | Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Cale... |
 | `antigravity-flutter-expert` | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. |
 | `antigravity-folder-specific-claude-and-agents-md` | Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working in that area. |
+| `antigravity-foliyo` | Create or update a Foliyo proposal, report or client handover, publish approved HTML with access con... |
 | `antigravity-food-database-query` | Food Database Query |
 | `antigravity-footval-follow-matches-and-tables` | Football scores, fixtures, match centres and league tables through FootVal: live and past results, a... |
 | `antigravity-footval-scout-and-rank-players` | Scout and rank footballers with FootVal: shortlists by league, position, age, foot and value; underv... |
@@ -2856,6 +2864,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-git-archive-attribute-verification` | Fix Git source archives that include excluded files or omit required ones. Test committed export att... |
 | `antigravity-git-brief` | Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local ... |
 | `antigravity-git-commit-message` | Generates conventional-commit messages from staged changes: type prefix + English imperative subject... |
+| `antigravity-git-evidence-cv` | Turn a developer's own git commits into CV bullets backed by code evidence. Use when asked to add re... |
 | `antigravity-git-hooks-automation` | Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code ... |
 | `antigravity-git-lfs-pointer-payload-audit` | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local pay... |
 | `antigravity-git-name-status-path-parsing` | Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change r... |
@@ -3208,6 +3217,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-itch-publish` | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channe... |
 | `antigravity-iterate-pr` | Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or c... |
 | `antigravity-itil-expert` | Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native gover... |
+| `antigravity-jarbird-cost-guard` | Compare live OpenRouter and JarBird model prices, flag top-up fee drag and long-context cost cliffs,... |
 | `antigravity-java-pro` | Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Ex... |
 | `antigravity-javascript-animation` | Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation w... |
 | `antigravity-javascript-mastery` | 33+ essential JavaScript concepts every developer should know, inspired by [33-js-concepts](https://... |
@@ -3235,6 +3245,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-k8s-manifest-generator` | Step-by-step guidance for creating production-ready Kubernetes manifests including Deployments, Serv... |
 | `antigravity-k8s-security-policies` | Guide for NetworkPolicy, RBAC, and Pod Security Admission/Standards (PodSecurityPolicy was removed i... |
 | `antigravity-kaizen` | Guide for continuous improvement, error proofing, and standardization. Use this skill when the user ... |
+| `antigravity-kdp-latex-book-typesetting` | Typeset a print-ready Amazon KDP paperback interior and cover from a manuscript using a licensed LaT... |
 | `antigravity-keenable-search-mcp` | Search the public web with site and date filters, and read pages with an extraction prompt, through ... |
 | `antigravity-keepmacawake` | Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepm... |
 | `antigravity-kernel-prompt` | Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, the... |
@@ -3518,7 +3529,7 @@ splash language, makepad script, m... |
 | `antigravity-markstream-vue2-cli` | Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, ... |
 | `antigravity-markstream-vue2-vite` | Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Compositio... |
 | `antigravity-marlin-bed-leveling` | Calibrates Marlin 2.x 3D printer firmware bed leveling: Unified Bed Leveling (UBL), Bilinear ABL, M4... |
-| `antigravity-martllm-media` | Generate images and videos through MartLLM's media API with live model discovery, a free price quote... |
+| `antigravity-martllm-media` | Choose MartLLM media endpoints, compare image, video, music and speech quotes, and submit approved r... |
 | `antigravity-master-pitcher` | Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a sc... |
 | `antigravity-matematico-tao` | Analyze code complexity, dependency graphs, concurrency and invariants using explicit mathematical a... |
 | `antigravity-mathguard` | Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection... |
@@ -3838,6 +3849,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-outreachgenie-list-audit` | Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text ... |
 | `antigravity-overleaf-collaboration` | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Us... |
 | `antigravity-packopt` | Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packag... |
+| `antigravity-packshot` | Turn a 3D model file (.glb, .stl, .3mf, .obj, .ply) into a studio product photo or turntable video w... |
 | `antigravity-page-cro` | Analyze and optimize individual pages for conversion performance. |
 | `antigravity-page-speed-score-simulator` | Page Speed Score Simulator. Use when working with performance report or explicit hypothetical perfor... |
 | `antigravity-page-transition-animation` | Use for page transition animation requests such as “animate page or route transitions”, “add a page ... |
@@ -3860,6 +3872,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-partspec` | Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP ser... |
 | `antigravity-party-ledger-reconciliation` | Party ledger reconciliation: party type, name and PAN/VAT, ledger against statement balance, differe... |
 | `antigravity-party-planning` | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyP... |
+| `antigravity-passkey-webauthn-implementation` | Implement and review Passkey (WebAuthn/FIDO2) registration, authentication, and account-recovery flo... |
 | `antigravity-patch-diff-exploit` | Locate vulnerability fixes in vendor patches, diff binaries across versions, and build N-day PoCs. A... |
 | `antigravity-payment-accounting` | Payment voucher register: payment number and date, paid to and purpose, mode, gross amount, TDS rate... |
 | `antigravity-payment-integration` | Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, a... |
@@ -4623,6 +4636,7 @@ calculations
 | `antigravity-supply-chain-attack-response` | Detect, respond to, and prevent software supply chain attacks on package registries, container image... |
 | `antigravity-supply-chain-risk-auditor` | Identifies dependencies at heightened risk of exploitation or takeover. Use when assessing supply ch... |
 | `antigravity-supply-chain-security` | Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, con... |
+| `antigravity-suprsonic-watch-video` | Look at a video from its link: time-stamped picture sheets the agent views itself, plus a time-stamp... |
 | `antigravity-suprsonic-web-data` | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verifi... |
 | `antigravity-surfaceloom-verify` | Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports whil... |
 | `antigravity-survey-generator` | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi H... |
@@ -4944,6 +4958,7 @@ calculations
 | `antigravity-vibe-code-auditor` | Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks. |
 | `antigravity-vibe-code-cleanup` | Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.).... |
 | `antigravity-vibe-delegate` | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, wh... |
+| `antigravity-vibe-game-publishing` | Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order a... |
 | `antigravity-vibe-security-guard` | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and N... |
 | `antigravity-vibe-shield` | Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs acro... |
 | `antigravity-vibecode-launch-audit` | Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, secur... |
@@ -5122,6 +5137,7 @@ calculations
 | `antigravity-youtube-summarizer` | Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelli... |
 | `antigravity-youtube-transcript` | Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output. |
 | `antigravity-youtube-transcript-skills` | Fetch YouTube video transcripts, search videos/channels, browse channels, and extract playlists via ... |
+| `antigravity-ypipe-open-medical-reasoning` | Inspect YPipe research module schemas, units and primary-source citations through MCP. Compare a loc... |
 | `antigravity-zambo` | Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, a... |
 | `antigravity-zapier-make-patterns` | No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-dev... |
 | `antigravity-zcode-delegate` | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orc... |

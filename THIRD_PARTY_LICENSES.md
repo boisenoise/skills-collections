@@ -2,7 +2,7 @@
 
 This repository aggregates skills from multiple sources. Each skill retains its original license.
 
-*Last updated: 2026-12-23 06:19 UTC*
+*Last updated: 2026-12-24 06:19 UTC*
 
 ## Source Repositories
 
@@ -131,7 +131,7 @@ This repository aggregates skills from multiple sources. Each skill retains its 
 | AGPL-3.0-only | 4 |
 | AGPL-3.0-or-later | 1 |
 | Apache License, Version 2.0 | 1 |
-| Apache-2.0 | 426 |
+| Apache-2.0 | 427 |
 | Apache-2.0 OR MIT | 1 |
 | Apache-2.0 license | 13 |
 | BSD license | 1 |
@@ -141,7 +141,7 @@ This repository aggregates skills from multiple sources. Each skill retains its 
 | Biopython License Agreement | 1 |
 | CC BY-NC-SA 4.0 | 1 |
 | CC-BY-3.0 | 1 |
-| CC-BY-4.0 | 738 |
+| CC-BY-4.0 | 743 |
 | CC-BY-NC-4.0 | 1 |
 | CC-BY-NC-SA-4.0 | 1 |
 | CC-BY-SA-4.0 | 18 |
@@ -153,7 +153,7 @@ This repository aggregates skills from multiple sources. Each skill retains its 
 | GPL-3.0-or-later | 2 |
 | GPLv3 license | 1 |
 | LicenseRef-Treg | 7 |
-| MIT | 3623 |
+| MIT | 3633 |
 | MIT License | 4 |
 | MIT OR Apache-2.0 | 1 |
 | MIT license | 27 |
