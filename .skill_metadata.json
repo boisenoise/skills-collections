@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T06:17:27.669025",
-  "skill_count": 5109,
+  "last_updated": "2026-12-27T06:17:33.099666",
+  "skill_count": 5120,
   "sources_processed": 19,
   "skills": [
     {
@@ -2772,6 +2772,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-cn-shorts-studio",
+      "original_name": "cn-shorts-studio",
+      "description": "Render 9:16 Chinese editorial tech shorts with jieba-wasm 2-line captions, Viterbi DP sync, pinyin-pro polyphone guards, -14 LUFS ducked mixing, and Douyin safe-zone QA.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-game-ai",
       "original_name": "game-ai",
       "description": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding.",
@@ -3039,6 +3047,14 @@
       "name": "antigravity-canvas-design",
       "original_name": "canvas-design",
       "description": "These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-runthere",
+      "original_name": "runthere",
+      "description": "Run heavy builds, test suites, training or data jobs on another machine the user owns with the runthere CLI, and bring the results back.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -11036,6 +11052,14 @@
       "license": "CC-BY-4.0"
     },
     {
+      "name": "antigravity-claude-ready",
+      "original_name": "claude-ready",
+      "description": "Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings after approval. Use when setting up Claude Code in a new or neglected repo.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-fedramp-compliance",
       "original_name": "fedramp-compliance",
       "description": "Implement FedRAMP requirements for federal cloud services. Configure NIST 800-53 controls and continuous monitoring. Use when providing cloud services to US federal agencies.",
@@ -11887,6 +11911,14 @@
       "name": "antigravity-interview-style-doc-building",
       "original_name": "interview-style-doc-building",
       "description": "Build structured strategy documents by asking one question at a time and patching the file.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-sparkray",
+      "original_name": "sparkray",
+      "description": "Call the SparkRay API safely: read live model schemas, fetch free USD quotes, require explicit approval, and run guarded image, video, audio, or chat tasks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -13606,7 +13638,7 @@
     {
       "name": "antigravity-kickinpon",
       "original_name": "kickinpon",
-      "description": "Review AI tool choices and compare ready-made Kickinpon workflows by platform, cost and reported compatibility before drafting a local plan.",
+      "description": "Compare Kickinpon workflows for platform compatibility, credential requirements and costs, then draft a local plan with alternatives and installation steps.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -15282,6 +15314,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-bump-tools-mcp",
+      "original_name": "bump-tools-mcp",
+      "description": "Run 36 deterministic audio mastering, LUFS metering, Track Report, stem prep, royalty CSV audit, DJ/guitar rig & MIDI tools via Bump.fm's remote MCP server.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-sales-automator",
@@ -23796,6 +23836,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-gsc-pap",
+      "original_name": "gsc-pap",
+      "description": "Answer search questions from the user's own Search Console, GA4, Bing Webmaster and PageSpeed data through the hosted GSC PAP MCP server.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-seo-hreflang",
       "original_name": "seo-hreflang",
       "description": "Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says \"hreflang\", \"i18n SEO\", \"international SEO\", \"multi-language\", \"multi-region\", or \"language tags\".\n",
@@ -23876,6 +23924,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-omnipdf",
+      "original_name": "omnipdf",
+      "description": "Typeset Markdown as a polished PDF with themes and publication checks. Merge PDFs with bookmarks, make scans searchable, extract tables, compress files and verify the result locally.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-miro-automation",
       "original_name": "miro-automation",
       "description": "Automate Miro tasks via Rube MCP (Composio): boards, items, sticky notes, frames, sharing, connectors. Always search tools first for current schemas.",
@@ -23919,6 +23975,14 @@
       "name": "antigravity-odoo-xml-views-builder",
       "original_name": "odoo-xml-views-builder",
       "description": "Expert at building Odoo XML views: Form, List, Kanban, Search, Calendar, and Graph. Generates correct XML for Odoo 14-17 with proper visibility syntax.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-explorable-labs",
+      "original_name": "explorable-labs",
+      "description": "Find and link to interactive primary-source labs across 33 disciplines (AI papers, SEC 10-K filings, patents, systems, cryptography, physics, circuits, statistics, and more) in EN/ZH/JA/KO via the read-only Explorable Press MCP server or curl.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25238,7 +25302,7 @@
     {
       "name": "antigravity-git-sync-push",
       "original_name": "git-sync-push",
-      "description": "Interactive Git review, commit, and push workflow with explicit human confirmation, secret screening, and notebook diff filtering. Only invoke when the user explicitly requests /git-sync-push.",
+      "description": "Interactive Git review, commit, and push workflow with explicit human confirmation, optional fast/auto modes, secret screening, and notebook diff filtering. Only invoke when the user explicitly requests /git-sync-push.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27100,6 +27164,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-pqc-radar",
+      "original_name": "pqc-radar",
+      "description": "Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT, cert expiry, and CI gates via CLI, Docker MCP, or zero-key Remote MCP.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-jev-memory",
       "original_name": "jev-memory",
       "description": "Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for prompt transmission, recurring charges and local preference storage.",
@@ -28834,6 +28906,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-gpu-rental-budget",
+      "original_name": "gpu-rental-budget",
+      "description": "Compare GPU rental quotes by total job cost before provisioning. Check whole-node rounding, time minimums, placement and whether an independent fallback fits a USD cap.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "CC-BY-4.0"
     },
     {
       "name": "antigravity-tmux",
@@ -31218,6 +31298,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
+    },
+    {
+      "name": "antigravity-global-hiring-eor-cost-audit",
+      "original_name": "global-hiring-eor-cost-audit",
+      "description": "Estimate 2027 employer payroll taxes, contractor misclassification exposure, January EOR invoice changes, and EOR-vs-subsidiary break-even across 139 countries using primary-source CC BY 4.0 datasets and read-only MCP tools.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "CC-BY-4.0"
     },
     {
       "name": "antigravity-markstream-angular",

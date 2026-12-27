@@ -1,8 +1,8 @@
 # Skills Catalog
 
-*Last updated: 2026-12-26 06:17 UTC*
+*Last updated: 2026-12-27 06:17 UTC*
 
-Total skills: **5109**
+Total skills: **5120**
 
 ## Skills by Source
 
@@ -2043,6 +2043,7 @@ pipelines, and system utilities.... |
 | `antigravity-bulletmind` | Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and... |
 | `antigravity-bullmq-specialist` | BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in No... |
 | `antigravity-bumblebee` | Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised package... |
+| `antigravity-bump-tools-mcp` | Run 36 deterministic audio mastering, LUFS metering, Track Report, stem prep, royalty CSV audit, DJ/... |
 | `antigravity-bun-development` | Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by [oven-sh/bun](https... |
 | `antigravity-burp-suite-testing` | Execute comprehensive web application security testing using Burp Suite's integrated toolset, includ... |
 | `antigravity-burpsuite-project-parser` | Searches and explores Burp Suite project files (.burp) from the command line. Use when searching res... |
@@ -2130,6 +2131,7 @@ pipelines, and system utilities.... |
 | `antigravity-claude-in-chrome-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome_... |
 | `antigravity-claude-monitor` | Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, ver... |
 | `antigravity-claude-motion-mcp` | Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE... |
+| `antigravity-claude-ready` | Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings after approval. Use... |
 | `antigravity-claude-scientific-skills` | Scientific research and analysis skills |
 | `antigravity-claude-settings-audit` | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting... |
 | `antigravity-claude-speed-reader` | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
@@ -2165,6 +2167,7 @@ pipelines, and system utilities.... |
 | `antigravity-cloudish` | Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live U... |
 | `antigravity-cmake-install-relocatability-testing` | Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds indepen... |
 | `antigravity-cmux` | Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows. |
+| `antigravity-cn-shorts-studio` | Render 9:16 Chinese editorial tech shorts with jieba-wasm 2-line captions, Viterbi DP sync, pinyin-p... |
 | `antigravity-co-marketing` | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership o... |
 | `antigravity-cockney` | Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything r... |
 | `antigravity-cocomem` | Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on thi... |
@@ -2655,6 +2658,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-explain-like-socrates` | Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help un... |
 | `antigravity-explainer-video` | Use for explainer video requests such as “make an explainer video”, “a 30-second explainer”. |
 | `antigravity-exploded-view` | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged explo... |
+| `antigravity-explorable-labs` | Find and link to interactive primary-source labs across 33 disciplines (AI papers, SEC 10-K filings,... |
 | `antigravity-expo-animation` | Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a ... |
 | `antigravity-expo-api-routes` | Guidelines for creating API routes in Expo Router with EAS Hosting |
 | `antigravity-expo-brownfield` | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentio... |
@@ -2894,7 +2898,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-git-pr-workflows-pr-enhance` | Improve pull request descriptions, reviewability, change scope, and supporting validation evidence. |
 | `antigravity-git-pushing` | Safely stage, commit, and push intended git changes with conventional commit messages. Use for ordin... |
 | `antigravity-git-submodule-release-archive-coverage` | Compare delivered source-release member hashes with a required inventory captured from each exact pi... |
-| `antigravity-git-sync-push` | Interactive Git review, commit, and push workflow with explicit human confirmation, secret screening... |
+| `antigravity-git-sync-push` | Interactive Git review, commit, and push workflow with explicit human confirmation, optional fast/au... |
 | `antigravity-git-tree-path-portability-audit` | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout ch... |
 | `antigravity-git-workflow` | Implement Git branching strategies, PR workflows, and release management patterns. |
 | `antigravity-git-workflow-and-versioning` | Structures git workflow practices. Use when making any code change. Use when committing, branching, ... |
@@ -2914,6 +2918,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-givagent` | Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard)... |
 | `antigravity-glasser` | Search, inspect, and run third-party data APIs through one CLI when the environment has no suitable ... |
 | `antigravity-global-chat-agent-discovery` | Discover and compare MCP servers and AI agents using Global Chat's cross-protocol directory and MCP ... |
+| `antigravity-global-hiring-eor-cost-audit` | Estimate 2027 employer payroll taxes, contractor misclassification exposure, January EOR invoice cha... |
 | `antigravity-gltf-accessor-buffer-span-audit` | Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SC... |
 | `antigravity-gltf-animation-sampler-timing-audit` | Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLI... |
 | `antigravity-gltf-extension-consumer-compatibility-review` | Compare glTF extension declarations and a target consumer's captured supported extensions before del... |
@@ -2967,6 +2972,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-googlesheets-automation` | Automate Google Sheets operations (read, write, format, filter, manage spreadsheets) via Rube MCP (C... |
 | `antigravity-gpt-taste` | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography... |
 | `antigravity-gpu-kubernetes-operations` | Operate GPU-backed Kubernetes clusters for AI inference and training with scheduling, autoscaling, n... |
+| `antigravity-gpu-rental-budget` | Compare GPU rental quotes by total job cost before provisioning. Check whole-node rounding, time min... |
 | `antigravity-gpu-server-management` | Set up and manage NVIDIA GPU servers for AI workloads |
 | `antigravity-graceful-shutdown` | Implement graceful shutdown for servers and workers: drain connections, finish in-flight work, relea... |
 | `antigravity-grafana-dashboards` | Create and manage production-ready Grafana dashboards for comprehensive system observability. |
@@ -2986,6 +2992,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-growth-loops` | Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, ref... |
 | `antigravity-grpc-golang` | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designi... |
 | `antigravity-gsap-web` | Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”. |
+| `antigravity-gsc-pap` | Answer search questions from the user's own Search Console, GA4, Bing Webmaster and PageSpeed data t... |
 | `antigravity-guardrail-hooks` | An agent keeps breaking a rule ('it did it again', 'make this impossible', 'add a hook', 'my hook di... |
 | `antigravity-guest-post-price-check` | Price a guest post on a given site across link-building marketplaces before buying, and find sites b... |
 | `antigravity-guest-posting-opportunity-finder` | Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list. |
@@ -3282,7 +3289,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-keyword-roi-calculator` | Keyword ROI Calculator. Use when working with traffic estimate, conversion rate, value per conversio... |
 | `antigravity-keyword-share-estimator` | Keyword Share Estimator. Use when working with comparable visibility values for your domain and sele... |
 | `antigravity-keyword-suggestion-tool` | Keyword Suggestion Tool. Use when working with seed topic. |
-| `antigravity-kickinpon` | Review AI tool choices and compare ready-made Kickinpon workflows by platform, cost and reported com... |
+| `antigravity-kickinpon` | Compare Kickinpon workflows for platform compatibility, credential requirements and costs, then draf... |
 | `antigravity-kimi-delegate` | Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user explicitly requests it, while... |
 | `antigravity-kinetic-typography` | Use for kinetic typography requests such as “animate a headline”, “make a kinetic typography video”. |
 | `antigravity-klaviyo-automation` | Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign message... |
@@ -3814,6 +3821,7 @@ BotClient, OpenAI, SSE streaming, AI chat, m... |
 | `antigravity-ola-animation` | Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state. |
 | `antigravity-ollama-stack` | Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning for private development enviro... |
 | `antigravity-omentir-linkedin-outreach` | Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft ... |
+| `antigravity-omnipdf` | Typeset Markdown as a polished PDF with themes and publication checks. Merge PDFs with bookmarks, ma... |
 | `antigravity-omp-delegate` | Delegate coding tasks to Oh My Pi (`omp`) only when the user explicitly requests it, while the orche... |
 | `antigravity-on-call-handoff-patterns` | Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliabl... |
 | `antigravity-on-page-seo-audit-checker` | On-Page SEO Audit Checker. Use when working with page URL or HTML and target reader task. |
@@ -4017,6 +4025,7 @@ structures, and modern OOP features. U... |
 | `antigravity-powershell-windows` | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
 | `antigravity-ppl-personal-crm` | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log inte... |
 | `antigravity-pptx-deck-creation` | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset g... |
+| `antigravity-pqc-radar` | Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT,... |
 | `antigravity-pr-merge-champion` | Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-re... |
 | `antigravity-pr-writer` | Create pull requests following Sentry's engineering practices. |
 | `antigravity-pre-boarding` | Pre-boarding checklist: task, employee and department, owner, category, joining and due dates, docum... |
@@ -4293,6 +4302,7 @@ coll... |
 | `antigravity-runapi-cli` | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. |
 | `antigravity-runaway-guard` | Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension al... |
 | `antigravity-runbook-creation` | Create operational runbooks and standard operating procedures. Document troubleshooting guides and r... |
+| `antigravity-runthere` | Run heavy builds, test suites, training or data jobs on another machine the user owns with the runth... |
 | `antigravity-runware-media` | Generate images, videos, audio and 3D through the Runware API: read the model's public schema and pr... |
 | `antigravity-rust-arc-swap-snapshot-reads` | Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and veri... |
 | `antigravity-rust-async-patterns` | Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use... |
@@ -4590,6 +4600,7 @@ Plans content calendars and ident... |
 | `antigravity-source-document-filing` | Source document register: document type and number, party, amount, index key, storage location, rete... |
 | `antigravity-source-driven-development` | Grounds every implementation decision in official documentation. Use when you want authoritative, so... |
 | `antigravity-spark-optimization` | Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use ... |
+| `antigravity-sparkray` | Call the SparkRay API safely: read live model schemas, fetch free USD quotes, require explicit appro... |
 | `antigravity-spec-driven-development` | Creates specs before coding. Use when starting a new project, feature, or significant change and no ... |
 | `antigravity-spec-driven-loop` | Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate ... |
 | `antigravity-spec-to-code-compliance` | Verifies code implements exactly what documentation specifies for blockchain audits. Use when compar... |
