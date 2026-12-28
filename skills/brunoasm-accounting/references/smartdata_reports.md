@@ -57,7 +57,9 @@ traceback with no JSON on stdout. That is the only "the command failed" signal.
 
 The international transaction fee is **1% of the posted USD amount, rounded
 half-up to the cent**. It posts as its own transaction, described
-`INTERNATIONAL TRANSACTION`, with blank location and country.
+`INTERNATIONAL TRANSACTION`, with blank location and country. In an export
+made after the fee was coded, its business justification comes first:
+`Team meal fee:INTERNATIONAL TRANSACTION`. The parser handles both.
 
 Read the actual fee from the report whenever one covers the charge. Compute 1%
 instead when the charge has not posted yet, or when the report covers it but

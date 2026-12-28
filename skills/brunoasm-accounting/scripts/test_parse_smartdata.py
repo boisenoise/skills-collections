@@ -19,7 +19,7 @@ import openpyxl
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from _smartdata_fixtures import build_mime_report, build_workbook, pad, txn  # noqa: E402
+from _smartdata_fixtures import DEFAULT_TXNS, build_mime_report, build_workbook, pad, txn  # noqa: E402
 from parse_smartdata import (  # noqa: E402
     _clean,
     _number,
@@ -86,6 +86,18 @@ def test_fee_rows_have_blank_country():
                 if t["description"] == "INTERNATIONAL TRANSACTION"]
         assert len(fees) == 2
         assert all(f["country"] == "" for f in fees)
+
+
+def test_coded_fee_with_justification_prefix_is_still_a_fee():
+    coded = [list(row) for row in DEFAULT_TXNS]
+    for row in coded:
+        if row[2] == "INTERNATIONAL TRANSACTION":
+            row[2] = "Field trip meal, incl. fee (Fund):INTERNATIONAL TRANSACTION"
+    with tempfile.TemporaryDirectory() as tmp:
+        plain = parse_report(build_workbook(Path(tmp) / "a.xlsx"))
+        prefixed = parse_report(build_workbook(Path(tmp) / "b.xlsx", txn_rows=coded))
+        assert prefixed == plain
+        assert len(prefixed["fees"]) == 2
 
 
 def test_statement_period_read_from_metadata():

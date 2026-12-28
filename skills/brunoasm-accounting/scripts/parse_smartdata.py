@@ -25,7 +25,8 @@ Traps this module exists to absorb:
   * Numeric cells are whitespace-padded strings; summary figures also carry
     thousands separators.
   * Fee rows have Description == "INTERNATIONAL TRANSACTION" with blank
-    Location and Country.
+    Location and Country. Once the fee has been coded, the export puts its
+    business justification in front: "Team meal fee:INTERNATIONAL TRANSACTION".
 """
 
 import argparse
@@ -88,6 +89,14 @@ def statement_period(ws):
     return ""
 
 
+def _description(value, country):
+    """The merchant descriptor, without the justification put before a fee's."""
+    text = _clean(value)
+    if not _clean(country) and text.endswith(":" + FEE_DESCRIPTION):
+        return FEE_DESCRIPTION
+    return text
+
+
 def parse_transactions(ws):
     """Return the transaction rows, skipping Level-3 addendum detail."""
     header_row = find_header_row(ws)
@@ -101,7 +110,7 @@ def parse_transactions(ws):
         transactions.append({
             "posting_date": _clean(cells[0]),
             "transaction_date": _clean(cells[1]),
-            "description": _clean(cells[2]),
+            "description": _description(cells[2], cells[4]),
             "location": _clean(cells[3]),
             "country": _clean(cells[4]),
             "original_amount": _number(cells[5]),
