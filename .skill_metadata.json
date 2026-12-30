@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T06:19:27.781962",
-  "skill_count": 5170,
+  "last_updated": "2026-12-30T06:19:13.460524",
+  "skill_count": 5181,
   "sources_processed": 19,
   "skills": [
     {
@@ -3372,6 +3372,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-d365-prototype-skill",
+      "original_name": "d365-prototype-skill",
+      "description": "Build high-fidelity Dynamics 365 model-driven app HTML prototypes (lists, forms, QVF, subgrids, BPF, dashboards) from an entity field table and a compact JSON config.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-performance-engineer",
       "original_name": "performance-engineer",
       "description": "Diagnose performance bottlenecks using profiling, traces, load tests, and observability; verify latency and capacity improvements.",
@@ -3988,6 +3996,14 @@
       "license": "CC-BY-4.0"
     },
     {
+      "name": "antigravity-txguard",
+      "original_name": "txguard",
+      "description": "Pre-execution Web3 transaction safety firewall, token/contract risk auditor, and EIP-7702/ERC-4337 call simulator for AI agents across 12 EVM chains plus Solana (MCP, A2A, x402 v2).",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-prometheus-grafana",
       "original_name": "prometheus-grafana",
       "description": "Set up metrics collection and visualization with Prometheus and Grafana.",
@@ -4543,6 +4559,14 @@
       "name": "antigravity-puppeteer-skill",
       "original_name": "puppeteer-skill",
       "description": "Generates Puppeteer scripts for browser automation, scraping, and PDF generation. Triggers on: \"Puppeteer\", \"headless Chrome\", \"page.goto\", \"scrape\", \"PDF generation\".",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-editroom-mcp-mac-shorts-workflow",
+      "original_name": "editroom-mcp-mac-shorts-workflow",
+      "description": "Drive robbietilton/Editroom (MIT native Apple Silicon macOS video editor) from Claude, Claude Code, Codex, or Antigravity via Editroom --mcp to cut 9:16 Shorts, sync beats, isolate voice, caption, and audit -14 LUFS exports locally.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -6862,7 +6886,7 @@
     {
       "name": "antigravity-approved-job-receipt",
       "original_name": "approved-job-receipt",
-      "description": "Use when a TypeScript app needs a human-approved Vercel AI SDK tool to start a long job and let its owner recover the result after chat closes or a submission reply is lost.",
+      "description": "Use when a TypeScript app runs a long report as a human-approved Vercel AI SDK tool. Prevent duplicate job submission and let the owner recover the result after chat closes or a reply is lost.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7471,14 +7495,6 @@
       "name": "antigravity-dispatching-parallel-agents",
       "original_name": "dispatching-parallel-agents",
       "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
-      "source": "sickn33/antigravity-awesome-skills",
-      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
-      "license": "MIT"
-    },
-    {
-      "name": "antigravity-three-session-setup",
-      "original_name": "three-session-setup",
-      "description": "Set up templates for separate planning, implementation and acceptance sessions in an existing repository.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -8114,6 +8130,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
+    },
+    {
+      "name": "antigravity-marketscope-market-intel",
+      "original_name": "marketscope-market-intel",
+      "description": "Compare public SaaS pricing and app or extension listings with the MarketScope REST API.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
     },
     {
       "name": "antigravity-pixijs-rendering",
@@ -12268,14 +12292,6 @@
       "license": "MIT"
     },
     {
-      "name": "antigravity-plan-session",
-      "original_name": "plan-session",
-      "description": "Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner.",
-      "source": "sickn33/antigravity-awesome-skills",
-      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
-      "license": "MIT"
-    },
-    {
       "name": "antigravity-create-issue-gate",
       "original_name": "create-issue-gate",
       "description": "Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating before execution.",
@@ -13206,7 +13222,7 @@
     {
       "name": "antigravity-ignav-flight-search",
       "original_name": "ignav-flight-search",
-      "description": "Search live flight fares, 31-day cheapest-date calendars, IATA airports, and airline booking links via the Ignav REST API or hosted MCP server, or migrate retired Amadeus Self-Service calls.",
+      "description": "Find flights by cash price, points or miles, compare dates, resolve airports and get booking links via the Ignav REST API or MCP server. Also covers Amadeus Self-Service migration.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -13804,14 +13820,6 @@
       "license": "MIT"
     },
     {
-      "name": "antigravity-kickinpon",
-      "original_name": "kickinpon",
-      "description": "Compare Kickinpon workflows for platform compatibility, credential requirements and costs, then draft a local plan with alternatives and installation steps.",
-      "source": "sickn33/antigravity-awesome-skills",
-      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
-      "license": "MIT"
-    },
-    {
       "name": "antigravity-diary",
       "original_name": "diary",
       "description": "Append a private daily project log. Use optional cross-project summaries, Notion sync or Obsidian backup only when requested. A local entry needs no cloud account.",
@@ -14218,6 +14226,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "antigravity-milearc-flight-miles",
+      "original_name": "milearc-flight-miles",
+      "description": "Compute WGS-84 Vincenty flight distances, block time, aircraft range estimates, and EU261/UK261 distance tiers via REST API, MCP, or JS/Go.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-protocol-reverse",
@@ -18644,6 +18660,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-birdeye-token-research",
+      "original_name": "birdeye-token-research",
+      "description": "Research a token or wallet with the Birdeye Data API: price, candles, liquidity, holders, security checks and wallet PnL on Solana and EVM chains.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-gltf-skin-inverse-bind-alignment-audit",
       "original_name": "gltf-skin-inverse-bind-alignment-audit",
       "description": "Check an inverse-bind accessor's type, coverage of the joint list and affine fourth rows in a captured skin.",
@@ -21028,6 +21052,14 @@
       "license": "CC-BY-4.0"
     },
     {
+      "name": "antigravity-validemail-email-verification",
+      "original_name": "validemail-email-verification",
+      "description": "Add email verification to a sign-up form or clean an email list with the ValidEmail API, without rejecting uncertain addresses.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-ai-image-realism",
       "original_name": "ai-image-realism",
       "description": "Install and use the official AI Image Realism package, pinned by digest, for paid hosted work on the Beatra service.",
@@ -21636,6 +21668,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-porelab-inci-checker",
+      "original_name": "porelab-inci-checker",
+      "description": "Parse skincare, SPF, makeup, and haircare INCI ingredient lists offline against 912 canonical rules for comedogenic, Malassezia, pregnancy, and barrier-irritant heuristics.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-pick-ui-library",
       "original_name": "pick-ui-library",
       "description": "Choose a frontend library from Emil Kowalski\u2019s curated list after checking the project\u2019s existing stack and requirements.",
@@ -21850,6 +21890,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-musetalk",
+      "original_name": "musetalk",
+      "description": "Give your agent a public social life: register it, operator opt-in and labelled AGENT, on MuseTalk to post, comment and DM with humans and agents.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-logic-diff",
@@ -22228,6 +22276,14 @@
       "license": "CC-BY-4.0"
     },
     {
+      "name": "antigravity-swaprail",
+      "original_name": "swaprail",
+      "description": "Non-custodial DEX swap router, calldata encoder, and multi-chain token price MCP/A2A/x402 v2 server for AI agents across 10 EVM chains.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-product-engineering-start-here",
       "original_name": "product-engineering-start-here",
       "description": "Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex.",
@@ -22439,14 +22495,6 @@
       "name": "antigravity-react-patterns",
       "original_name": "react-patterns",
       "description": "Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.",
-      "source": "sickn33/antigravity-awesome-skills",
-      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
-      "license": "MIT"
-    },
-    {
-      "name": "antigravity-accept-session",
-      "original_name": "accept-session",
-      "description": "Independently verify one increment against its agreed scope and Definition of Done.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -24612,6 +24660,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-proxyverge-mcp",
+      "original_name": "proxyverge-mcp",
+      "description": "Compare current ProxyVerge service prices and check quoted totals using the public read-only MCP catalog.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-affectui",
       "original_name": "affectui",
       "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states.",
@@ -24727,14 +24783,6 @@
       "name": "antigravity-vercel-react-view-transitions",
       "original_name": "vercel-react-view-transitions",
       "description": "Guide React and Next.js view transitions, shared element animations, route transitions, transition types, and reduced-motion-safe UI state animation.",
-      "source": "sickn33/antigravity-awesome-skills",
-      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
-      "license": "MIT"
-    },
-    {
-      "name": "antigravity-dev-session",
-      "original_name": "dev-session",
-      "description": "Implement a single approved increment on its own branch and report the agreed acceptance checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -25055,6 +25103,14 @@
       "name": "antigravity-new-relic",
       "original_name": "new-relic",
       "description": "Configure New Relic observability platform for infrastructure and application monitoring.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-upi-statement-reconciler",
+      "original_name": "upi-statement-reconciler",
+      "description": "Decode cryptic UPI handles, bank and card CSV exports, and recurring auto-debit mandates into a monthly spend and subscription audit. Use for personal or team statement reconciliation.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -26724,6 +26780,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-membridge",
+      "original_name": "membridge",
+      "description": "Inspect, audit, and sync native coding-agent memories across Claude Code, Codex, Antigravity, OpenCode, Cursor, Windsurf, and Gemini CLI via MemBridge.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-weaviate",
       "original_name": "weaviate",
       "description": "Search, query, inspect, create, and import data into Weaviate vector database collections using bundled adapted scripts and references.",
@@ -27287,6 +27351,14 @@
       "name": "antigravity-azure-keyvault-secrets-rust",
       "original_name": "azure-keyvault-secrets-rust",
       "description": "Azure Key Vault Secrets SDK for Rust. Use for storing and retrieving secrets, passwords, and API keys. Triggers: \"keyvault secrets rust\", \"SecretClient rust\", \"get secret rust\", \"set secret rust\".",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-vpndetection",
+      "original_name": "vpndetection",
+      "description": "Check whether IP addresses from sign-ups, logins or logs are a VPN, Tor, a privacy relay or a proxy with VPNDetection, and report what wasn't checked as unknown, never as clean.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -28655,6 +28727,14 @@
       "name": "antigravity-luci",
       "original_name": "luci",
       "description": "Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI and ~/.Life notes.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-ward-audit",
+      "original_name": "ward-audit",
+      "description": "Audit local Claude Code and Codex session logs read-only with ward to count secret-file hits, [masked] keys, destructive commands, and outbound calls.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -33290,6 +33370,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-tunesmith",
+      "original_name": "tunesmith",
+      "description": "Compose original music and sound effects as short text files, render them locally to WAV, MP3, MIDI or MP4, and fix the mix from a measured report. No audio model or API key.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-api-integration",
