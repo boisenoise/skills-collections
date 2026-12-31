@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T06:19:13.460524",
+  "last_updated": "2026-12-31T06:19:39.409524",
   "skill_count": 5181,
   "sources_processed": 19,
   "skills": [
@@ -27150,7 +27150,7 @@
     {
       "name": "antigravity-image-generator",
       "original_name": "image-generator",
-      "description": "Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, or perform any image generation/editing task.",
+      "description": "Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, or perform any image generation/editing task.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -32814,7 +32814,7 @@
     {
       "name": "antigravity-azure-mgmt-weightsandbiases-dotnet",
       "original_name": "azure-mgmt-weightsandbiases-dotnet",
-      "description": "Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability.",
+      "description": "Review existing .NET integrations with the retired Azure.ResourceManager.WeightsAndBiases SDK, including Azure Marketplace resources and SSO. Use for legacy maintenance and migration planning.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"

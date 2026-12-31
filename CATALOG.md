@@ -1,6 +1,6 @@
 # Skills Catalog
 
-*Last updated: 2026-12-30 06:19 UTC*
+*Last updated: 2026-12-31 06:19 UTC*
 
 Total skills: **5181**
 
@@ -1746,7 +1746,7 @@ Total skills: **5181**
 | `antigravity-azure-mgmt-fabric-dotnet` | Azure Resource Manager SDK for Fabric in .NET. |
 | `antigravity-azure-mgmt-fabric-py` | Azure Fabric Management SDK for Python. Use for managing Microsoft Fabric capacities and resources. |
 | `antigravity-azure-mgmt-mongodbatlas-dotnet` | Manage MongoDB Atlas Organizations as Azure ARM resources with unified billing through Azure Marketp... |
-| `antigravity-azure-mgmt-weightsandbiases-dotnet` | Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketpla... |
+| `antigravity-azure-mgmt-weightsandbiases-dotnet` | Review existing .NET integrations with the retired Azure.ResourceManager.WeightsAndBiases SDK, inclu... |
 | `antigravity-azure-microsoft-playwright-testing-ts` | Run Playwright tests at scale with cloud-hosted browsers and integrated Azure portal reporting. |
 | `antigravity-azure-monitor-audit` | Route Azure Activity Logs and resource diagnostics to Log Analytics. Use for Azure Monitor diagnosti... |
 | `antigravity-azure-monitor-ingestion-java` | Azure Monitor Ingestion SDK for Java. Send custom logs to Azure Monitor via Data Collection Rules (D... |
@@ -3198,7 +3198,7 @@ consistency, and correctness. Use after setu... |
 | `antigravity-illyism-intro` | Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader in... |
 | `antigravity-ilya-sutskever` | Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use q... |
 | `antigravity-image-alt-tag-generator` | Image Alt Tag Generator. Use when working with image or accurate image description and page context. |
-| `antigravity-image-generator` | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this... |
+| `antigravity-image-generator` | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image). Use this skill w... |
 | `antigravity-image-ocr` | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when... |
 | `antigravity-image-studio` | Escolha um gerador de imagens disponível conforme o estilo solicitado, as permissões e o orçamento. ... |
 | `antigravity-imagen` | AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI... |
