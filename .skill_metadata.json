@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T06:19:55.707651",
-  "skill_count": 5223,
+  "last_updated": "2027-01-02T06:17:14.049169",
+  "skill_count": 5240,
   "sources_processed": 19,
   "skills": [
     {
@@ -2046,7 +2046,7 @@
     {
       "name": "antigravity-unreal-packaging",
       "original_name": "unreal-packaging",
-      "description": "Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading.",
+      "description": "Packages and ships Unreal Engine 5 (5.8 examples with 5.9 notes) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -2294,7 +2294,7 @@
     {
       "name": "antigravity-threejs-gltf-loading",
       "original_name": "threejs-gltf-loading",
-      "description": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones.",
+      "description": "Loads glTF/GLB models into three.js r188 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -2934,7 +2934,7 @@
     {
       "name": "antigravity-unreal-enhanced-input",
       "original_name": "unreal-enhanced-input",
-      "description": "Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys.",
+      "description": "Unreal Engine 5 (5.8 examples with 5.9 notes) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -3494,7 +3494,7 @@
     {
       "name": "antigravity-unity-build-size",
       "original_name": "unity-build-size",
-      "description": "Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers.",
+      "description": "Finds and shrinks what makes a Unity 6.3 or 6.7 build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -5068,6 +5068,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-unslop-dashboard",
+      "original_name": "unslop-dashboard",
+      "description": "Restyle existing dashboards and kanban boards with Fintrack components while preserving every metric, status, navigation item and action.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-blender-neon-retrofuturism",
       "original_name": "blender-neon-retrofuturism",
       "description": "Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes.",
@@ -5262,7 +5270,7 @@
     {
       "name": "antigravity-threejs-materials-lighting",
       "original_name": "threejs-materials-lighting",
-      "description": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping.",
+      "description": "Lights and shades three.js r188 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -5740,6 +5748,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-kokoro-82m-local-shorts-voiceover",
+      "original_name": "kokoro-82m-local-shorts-voiceover",
+      "description": "Run hexgrad/kokoro (Apache-2.0, 82M params) locally on laptops for fast zero-subscription YouTube Shorts voiceovers, then concatenate and master 24 kHz WAVs to 48 kHz -14 LUFS via FFmpeg.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-agentcost-local",
       "original_name": "agentcost-local",
       "description": "Audit local Codex, Claude Code, and Antigravity usage logs offline to estimate API-equivalent USD costs, compare subscriptions, monitor live spend, or export redacted reports.",
@@ -6052,6 +6068,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-bangla-humanizer",
+      "original_name": "bangla-humanizer",
+      "description": "Rewrite robotic Bengali AI text and Banglish into natural Bangladeshi Bangla (bn-BD) across casual, professional, and formal registers.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-yann-lecun",
       "original_name": "yann-lecun",
       "description": "Persona fict\u00edcia inspirada em temas p\u00fablicos associados a Yann LeCun, para di\u00e1logo criativo sobre redes neurais e aprendizagem preditiva.",
@@ -6158,7 +6182,7 @@
     {
       "name": "antigravity-godot-csharp",
       "original_name": "godot-csharp",
-      "description": "C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript.",
+      "description": "C# and .NET in Godot 4.8: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -6694,7 +6718,7 @@
     {
       "name": "antigravity-transactional-email",
       "original_name": "transactional-email",
-      "description": "Adding transactional or alert email, choosing a provider, 'sent twice', 'never arrived': app email sent once, never lost, with one-click unsubscribe.",
+      "description": "Design or troubleshoot transactional email with a durable outbox, duplicate detection, provider reconciliation and one-click unsubscribe.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -7503,6 +7527,14 @@
       "name": "antigravity-turn-this-into-a-thread",
       "original_name": "turn-this-into-a-thread",
       "description": "Turn a long idea, transcript, article or draft into a Twitter thread where every tweet stands alone. Use when someone asks for a thread or to break long writing into tweets.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-blotato-post-scheduler",
+      "original_name": "blotato-post-scheduler",
+      "description": "Schedule a finished post to social accounts connected in Blotato through its hosted MCP server. Shows the exact plan and waits for a yes before anything is sent.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -8326,7 +8358,7 @@
     {
       "name": "antigravity-claude-api",
       "original_name": "claude-api",
-      "description": "Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`/`claude_agent_sdk`, or user asks to use Claude API, Anthropic SDKs, or Agent SDK. DO NOT TRIGGER when: code imports `openai`/other AI SDK, general programming, or ML/data-science tasks.",
+      "description": "Build and review apps that use the Claude API, Anthropic SDKs or Claude Agent SDK, including multi-provider integrations.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Complete terms in LICENSE.txt"
@@ -10398,7 +10430,7 @@
     {
       "name": "antigravity-godot-signals-groups",
       "original_name": "godot-signals-groups",
-      "description": "Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts.",
+      "description": "Godot 4.8 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -10551,6 +10583,14 @@
       "name": "antigravity-ios-appstore-preflight",
       "original_name": "ios-appstore-preflight",
       "description": "Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-alice-and-bot",
+      "original_name": "alice-and-bot",
+      "description": "Build cross-owner E2E encrypted agent rooms, self-hosted website chat widgets, and room access controls via the Alice&Bot Node.js SDK or pinned MCP server.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -10766,7 +10806,7 @@
     {
       "name": "antigravity-godot-gdscript-headless-testing",
       "original_name": "godot-gdscript-headless-testing",
-      "description": "Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges.",
+      "description": "Runs Godot 4.8 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -12196,6 +12236,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-a1lane-social-publishing",
+      "original_name": "a1lane-social-publishing",
+      "description": "Draft, schedule, and publish social posts and videos across 12 platforms plus 8 community connectors via A1 Lane MCP, with per-destination delivery receipts.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-chartquery-mcp",
       "original_name": "chartquery-mcp",
       "description": "Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQuery's MCP server. Use when the user chooses ChartQuery.",
@@ -13108,6 +13156,14 @@
       "license": "CC-BY-4.0"
     },
     {
+      "name": "antigravity-openingsfirst-job-search",
+      "original_name": "openingsfirst-job-search",
+      "description": "Find new jobs read from US and India employers' own career pages through OpeningsFirst's MCP server, check a posting and compare pay. Account needed; paid after a free first run.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-huggingface-tool-builder",
       "original_name": "huggingface-tool-builder",
       "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated.",
@@ -13948,6 +14004,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-ecommerce-image-whitebg-slicer-preflight",
+      "original_name": "ecommerce-image-whitebg-slicer-preflight",
+      "description": "Preflight e-commerce product images for opaque RGB(255,255,255) borders, transparent PNG halo edges, ICC/EXIF/XMP hygiene, and bounded detail-page slicing.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-agentic-test-audit",
       "original_name": "agentic-test-audit",
       "description": "Audit a pytest suite: surviving mutants and untested code, flaky, order-dependent and slow tests, and removal candidates checked on held-out mutants. Report-only.",
@@ -14150,7 +14214,7 @@
     {
       "name": "antigravity-ui-design",
       "original_name": "ui-design",
-      "description": "Mandatory for any product's screens, a builder's too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look.",
+      "description": "Use when designing product screens, planning a UI kit or reviewing layouts, colour, type, accessibility and component states.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -14510,7 +14574,7 @@
     {
       "name": "antigravity-godot-physics",
       "original_name": "godot-physics",
-      "description": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6).",
+      "description": "Godot 4.8 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6).",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -14530,6 +14594,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-lifecycle",
+      "original_name": "lifecycle",
+      "description": "Keep AI agents executing bounded, authorized work without idle stalling while enforcing explicit approval gates, handoff logs, and anti-bot compliance.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-agent-qa-result-triage",
@@ -14956,6 +15028,14 @@
       "license": "AGPL-3.0"
     },
     {
+      "name": "antigravity-oss-contributor",
+      "original_name": "oss-contributor",
+      "description": "Pre-flight workflow for high-signal open-source pull requests using Git and gh CLI: exact-repo collision checks, policy vetting, surgical diffs, and verification.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-linkedin-profile-optimizer",
       "original_name": "linkedin-profile-optimizer",
       "description": "High-intent expert for LinkedIn profile checks and SEO optimization. Silently audits and rewrites profiles, delivering only the finished, ready-to-paste result.",
@@ -15167,6 +15247,14 @@
       "name": "antigravity-why-did-this-post-flop",
       "original_name": "why-did-this-post-flop",
       "description": "Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored. Use when someone asks why a post did badly or got no engagement.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "antigravity-agentpulse-office-mcp",
+      "original_name": "agentpulse-office-mcp",
+      "description": "Generate native editable .pptx, safe .xlsx, Word .docx with OMML math, API specs, and data dictionaries locally via zero-dependency MCP tools.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -16084,6 +16172,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-planlock-guardrails",
+      "original_name": "planlock-guardrails",
+      "description": "Enforce Git-tracked approved product plans, protected-file hashes, test-tamper checks, static import drift detection, and verifiable launch receipts before merge.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-social-metadata-hardening",
       "original_name": "social-metadata-hardening",
       "description": "Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more. Covers OG tags, Twitter cards, absolute image URLs, and debugging.",
@@ -16366,7 +16462,7 @@
     {
       "name": "antigravity-unity-physics",
       "original_name": "unity-physics",
-      "description": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts.",
+      "description": "Unity 6.3 and 6.7 physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -16494,7 +16590,7 @@
     {
       "name": "antigravity-unreal-niagara",
       "original_name": "unreal-niagara",
-      "description": "Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim.",
+      "description": "Unreal Engine 5 (5.8 examples with 5.9 notes) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -17252,6 +17348,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-serialized-episode-production",
+      "original_name": "serialized-episode-production",
+      "description": "Produce and publish recurring narrated audio or video episodes with voice, narration-quality, and account preflight checks before release.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-ax-extract-workflow",
       "original_name": "ax-extract-workflow",
       "description": "Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when asked how X was built.",
@@ -17750,7 +17854,7 @@
     {
       "name": "antigravity-godot-gdscript",
       "original_name": "godot-gdscript",
-      "description": "GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code.",
+      "description": "GDScript 2.0 for Godot 4.8: static typing, @export and @onready, await and coroutines, and porting 3.x code.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -18918,7 +19022,7 @@
     {
       "name": "antigravity-godot-ui-control",
       "original_name": "godot-ui-control",
-      "description": "Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check.",
+      "description": "Godot 4.8 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -19454,7 +19558,7 @@
     {
       "name": "antigravity-code-review",
       "original_name": "code-review",
-      "description": "'Review this', 'find bugs', 'is this fix safe': review code for defects that matter, correctness first, each finding refuted before it's reported.",
+      "description": "'Review this', 'find bugs', 'is this fix safe': review code for defects that matter, correctness first, each finding checked against counterevidence before reporting.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -19942,7 +20046,7 @@
     {
       "name": "antigravity-anti-slop-design",
       "original_name": "anti-slop-design",
-      "description": "Autonomous Principal Design Technologist. Cures vibe-coded software from AI frontend slop using curated token archetypes and 7-axis quality gating.",
+      "description": "Audit and refactor interface hierarchy, color tokens, interactive states and responsive layouts using four palettes and seven review criteria.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -20510,7 +20614,7 @@
     {
       "name": "antigravity-unreal-cpp-gameplay",
       "original_name": "unreal-cpp-gameplay",
-      "description": "Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds.",
+      "description": "Unreal Engine 5 (5.8 examples with 5.9 notes) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -20687,6 +20791,14 @@
       "name": "antigravity-google-analytics-automation",
       "original_name": "google-analytics-automation",
       "description": "Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key events. Always search tools first for current schemas.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "antigravity-flagrelease-entrance-flagos",
+      "original_name": "flagrelease-entrance-flagos",
+      "description": "Orchestrate multi-chip LLM deployment, environment smoke and run-status checks and benchmarks inside a GPU container, with gates and a final report.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -21828,6 +21940,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-reverse-dcf",
+      "original_name": "reverse-dcf",
+      "description": "Work backwards from a stock price to the growth it implies, then stress-test that growth. Use when asked what expectations are priced into a stock or to run a reverse DCF / implied-growth analysis.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-markstream-vue",
       "original_name": "markstream-vue",
       "description": "Integrate markstream-vue into plain Vue 3 with renderer modes, code and DOM choices, streaming state, virtualization, optional peers, and scoped components.",
@@ -22118,7 +22238,7 @@
     {
       "name": "antigravity-threejs-scene-setup",
       "original_name": "threejs-scene-setup",
-      "description": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer.",
+      "description": "Sets up and debugs a plain three.js r188 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -22726,7 +22846,7 @@
     {
       "name": "antigravity-godot-3d-essentials",
       "original_name": "godot-3d-essentials",
-      "description": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check.",
+      "description": "Godot 4.8 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -22766,7 +22886,7 @@
     {
       "name": "antigravity-godot-tilemap",
       "original_name": "godot-tilemap",
-      "description": "Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime.",
+      "description": "Godot 4.8 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -23094,7 +23214,7 @@
     {
       "name": "antigravity-godot-export",
       "original_name": "godot-export",
-      "description": "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers.",
+      "description": "Exports Godot 4.8 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -24830,7 +24950,7 @@
     {
       "name": "antigravity-godot-shaders",
       "original_name": "godot-shaders",
-      "description": "Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting.",
+      "description": "Godot 4.8 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -25114,6 +25234,14 @@
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "CC-BY-4.0"
+    },
+    {
+      "name": "antigravity-story-short-video-pipeline",
+      "original_name": "story-short-video-pipeline",
+      "description": "End-to-end serialized story short-video pipeline: topic ledger, script, scene images, image-to-video, narration, subtitles, publishing.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
     },
     {
       "name": "antigravity-who-pays-agents",
@@ -25974,7 +26102,7 @@
     {
       "name": "antigravity-godot-2d-movement",
       "original_name": "godot-2d-movement",
-      "description": "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test.",
+      "description": "Godot 4.8 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with landing checks.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -26422,7 +26550,7 @@
     {
       "name": "antigravity-didyouread",
       "original_name": "didyouread",
-      "description": "Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads and follows all project context every session.",
+      "description": "Use when the user types 'didyouread' or 'didyouread refresh', or asks to set up or refresh a START HERE file so the AI reads and follows all project context every session.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -27574,7 +27702,7 @@
     {
       "name": "antigravity-godot-multiplayer",
       "original_name": "godot-multiplayer",
-      "description": "Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test.",
+      "description": "Godot 4.8 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -28628,6 +28756,14 @@
       "license": "MIT"
     },
     {
+      "name": "antigravity-bilingual-picture-book-publishing",
+      "original_name": "bilingual-picture-book-publishing",
+      "description": "Produce a bilingual illustrated picture book with narration and publish ebook and paperback editions with consistency and preflight checks.",
+      "source": "sickn33/antigravity-awesome-skills",
+      "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
+      "license": "MIT"
+    },
+    {
       "name": "antigravity-affectui",
       "original_name": "affectui",
       "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states.",
@@ -28942,7 +29078,7 @@
     {
       "name": "antigravity-longbridge-market-data",
       "original_name": "longbridge-market-data",
-      "description": "Real-time quotes, K-line charts, order book, trade ticks, intraday capital flow, market sentiment temperature, trading session schedule, security lists, exchange rates, and IPO calendar for HK/US/A-share/SG via Longbridge. Also covers ADR premium and FX carry frameworks.",
+      "description": "Read Longbridge quotes, K-lines, order books, trades, capital flows, IPO calendars and FX data. Check market coverage and entitlements before comparing listings or estimating FX carry.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "MIT"
@@ -30342,7 +30478,7 @@
     {
       "name": "antigravity-unreal-blueprints",
       "original_name": "unreal-blueprints",
-      "description": "Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers.",
+      "description": "Unreal Engine 5 (5.8 examples with 5.9 notes) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -30886,7 +31022,7 @@
     {
       "name": "antigravity-unreal-behavior-trees",
       "original_name": "unreal-behavior-trees",
-      "description": "Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController.",
+      "description": "Unreal Engine 5 (5.8 examples with 5.9 notes) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
@@ -33390,7 +33526,7 @@
     {
       "name": "antigravity-godot-resources",
       "original_name": "godot-resources",
-      "description": "Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading.",
+      "description": "Godot 4.8 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading.",
       "source": "sickn33/antigravity-awesome-skills",
       "source_url": "https://github.com/sickn33/antigravity-awesome-skills",
       "license": "Apache-2.0"
